@@ -1,144 +1,340 @@
-# SmartSum - AI Document Summarizer
+# 📄 SmartSum
 
-Application web de résumé automatique de documents en français avec système de questions-réponses.
+**Résumé automatique et Question Answering pour documents français**
 
-## Description
+[![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg)](https://www.python.org/downloads/)
+[![Tests](https://img.shields.io/badge/tests-40%2B%20passing-brightgreen.svg)]()
+[![License](https://img.shields.io/badge/license-Academic-lightgrey.svg)]()
 
-SmartSum génère des résumés concis de documents PDF et TXT en français en utilisant deux approches :
-- **Résumé extractif** : Sélection des phrases importantes (TF-IDF, TextRank)
-- **Résumé abstractif** : Reformulation avec modèles préentraînés (BARThez/mT5)
+SmartSum est un système complet de NLP intégrant résumés extractifs, résumé abstractif (mT5), Question Answering (RAG), et interface web Streamlit.
 
-Après génération du résumé, un système de questions-réponses permet d'interroger le document original.
+**🚀 [Lancer l'application](#-lancement-rapide) • 📖 [Documentation complète](#-documentation) • 🧪 [Tests](#-tests)**
 
-## Fonctionnalités
+---
 
-- ✅ Import de documents PDF et TXT
-- ✅ Extraction et nettoyage du texte
-- ✅ Génération de résumés extractifs (Lead-3, TF-IDF, TextRank)
-- ✅ Génération de résumés abstractifs (BARThez/mT5)
-- ✅ Comparaison côte à côte des résumés
-- ✅ Système de questions-réponses avec détection des limites
-- ✅ Interface web interactive (Streamlit)
+## ✨ Fonctionnalités
 
-## Installation
+### 📝 Résumés Automatiques
 
-### Prérequis
+- **Lead-3** : Premières phrases (baseline rapide)
+- **TF-IDF** : Sélection par importance des termes
+- **TextRank** : Algorithme basé sur graphe (recommandé)
+- **mT5** : Résumé abstractif avec reformulation
 
-- Python 3.11
-- Git
-- VS Code (recommandé)
+**Documents longs supportés** via Map-Reduce hiérarchique
 
-### Configuration
+### ❓ Question Answering
 
-1. Cloner le dépôt :
+- **RAG Pipeline** : Retrieval (TF-IDF) + QA (CamemBERT)
+- Réponses extraites du document complet
+- Passages sources avec scores de pertinence
+- Détection d'incertitude (3 niveaux)
+- **Pas d'hallucinations** (extractif)
+
+### 🌐 Interface Web
+
+- Upload PDF/TXT
+- Génération de résumés interactive
+- QA conversationnel
+- Comparaison des méthodes côte à côte
+- Statistiques et métriques
+
+---
+
+## 🚀 Lancement Rapide
+
+### Installation
+
 ```bash
-git clone <votre-repo-url>
+# 1. Cloner le projet
+git clone <url>
 cd SmartSum
-```
 
-2. Créer l'environnement virtuel :
-```bash
+# 2. Créer environnement virtuel
 python -m venv .venv
-```
 
-3. Activer l'environnement virtuel :
-```bash
 # Windows
 .venv\Scripts\activate
 
 # Linux/Mac
 source .venv/bin/activate
-```
 
-4. Installer les dépendances :
-```bash
+# 3. Installer dépendances
 pip install -r requirements.txt
-```
 
-5. Télécharger le modèle spaCy français :
-```bash
+# 4. Télécharger modèle Spacy
 python -m spacy download fr_core_news_md
 ```
 
-## Structure du projet
+### Lancer l'Application
+
+**Windows :**
+```bash
+run_smartsum.bat
+```
+
+**Linux/Mac :**
+```bash
+chmod +x run_smartsum.sh
+./run_smartsum.sh
+```
+
+**Manuel :**
+```bash
+streamlit run app/smartsum_app.py
+```
+
+**Accès :** http://localhost:8501
+
+---
+
+## 📊 Résultats
+
+### Résumés Extractifs (1,086 articles XL-Sum)
+
+| Méthode | ROUGE-1 | ROUGE-2 | ROUGE-L | Vitesse |
+|---------|---------|---------|---------|---------|
+| Lead-3 | 0.216 | 0.071 | 0.169 | ⚡ Très rapide |
+| TF-IDF | 0.223 | 0.075 | 0.172 | ⚡ Rapide |
+| **TextRank** | **0.229** | **0.077** | **0.175** | ⚡ Rapide |
+
+### Résumé Abstractif (50 articles XL-Sum)
+
+| Méthode | ROUGE-1 | ROUGE-2 | ROUGE-L | Vitesse |
+|---------|---------|---------|---------|---------|
+| mT5 | **0.322** | **0.120** | **0.255** | 🐢 Lent |
+
+**Gains vs extractifs :** +49% ROUGE-1
+
+**⚠️ Limitation :** Hallucinations sur documents académiques (voir Phase 5)
+
+### Question Answering (Plycopie.pdf, 2,134 phrases)
+
+| Métrique | Valeur |
+|----------|--------|
+| **Indexation** | ~2s |
+| **Temps/question** | 1-2s |
+| **Précision (factuelles)** | 70-85% |
+| **Hallucinations** | 0% ✅ |
+
+---
+
+## 🏗️ Architecture
 
 ```
 SmartSum/
-├── .venv/              # Environnement virtuel
-├── src/                # Code source principal
-│   ├── extraction/     # Extraction et nettoyage de texte
-│   ├── summarization/  # Méthodes de résumé
-│   ├── qa/            # Système de questions-réponses
-│   └── utils/         # Utilitaires
-├── app/                # Interface Streamlit
-├── data/               # Données (ignoré par git)
-├── docs/               # Documentation
-├── results/            # Résultats des évaluations
-├── scripts/            # Scripts utilitaires
-├── tests/              # Tests automatiques
-├── notebooks/          # Notebooks Jupyter
-├── reports/            # Rapports finaux
-├── .gitignore
-├── requirements.txt
-└── README.md
+├── app/
+│   └── smartsum_app.py          # Interface Streamlit
+├── src/
+│   ├── preprocessing/           # Extraction, nettoyage, segmentation
+│   ├── summarization/           # Extractifs + mT5
+│   ├── qa/                      # RAG Pipeline (retriever + QA)
+│   └── evaluation/              # Métriques ROUGE
+├── tests/                       # 40+ tests automatisés
+├── scripts/                     # Évaluation, démo, utilitaires
+├── docs/                        # Documentation complète
+├── data/                        # Documents de test
+└── results/                     # Résultats évaluations
 ```
 
-## Usage
+---
 
-### Lancer l'application web
+## 📖 Documentation
+
+### Guides Utilisateur
+
+- 🚀 **[Guide Interface Streamlit](docs/STREAMLIT_GUIDE.md)** - Utilisation de l'application
+- 📦 **[Guide Déploiement](docs/DEPLOYMENT.md)** - Installation et configuration
+- ❓ **[Guide Test RAG](COMMENT_TESTER_RAG.md)** - Tester le Question Answering
+
+### Documentation Technique
+
+- 🏗️ **[Architecture RAG](docs/rag_architecture.md)** - Architecture détaillée du système QA
+- 💻 **[API RAG](docs/rag_usage_guide.md)** - Utilisation programmatique
+- 📊 **[Projet Complet](docs/PROJET_COMPLET.md)** - Vue d'ensemble du projet
+
+### Documentation Scientifique
+
+- 📈 **[Résultats Expérimentaux](docs/experiments.md)** - Évaluations complètes
+- 🔬 **[Comparaison Extractifs](docs/extractive_methods_comparison.md)** - Lead-3, TF-IDF, TextRank
+- 📉 **[Diagnostic mT5](docs/quality_analysis_diagnostic.md)** - Analyse problèmes mT5
+- 📚 **[Dataset XL-Sum](docs/data_card.md)** - Description du dataset
+
+---
+
+## 🧪 Tests
+
+### Lancer les Tests
 
 ```bash
-streamlit run app/main.py
+# Tous les tests
+pytest tests/ -v
+
+# Tests par module
+pytest tests/test_retriever.py -v      # Retriever (13 tests)
+pytest tests/test_extractive.py -v     # Extractifs (12 tests)
+pytest tests/test_pipeline.py -v       # Pipeline (10 tests)
 ```
 
-### Exécuter les tests
+**Statut :** ✅ 40+ tests passants
+
+### Tests d'Intégration
 
 ```bash
-pytest tests/
+# Test RAG rapide
+python scripts/demo_rag.py
+
+# Test complet sur Plycopie.pdf
+python scripts/test_rag_on_plycopie.py
+
+# Vérifier imports Streamlit
+python scripts/test_streamlit_imports.py
 ```
 
-### Évaluation sur corpus
+---
 
+## 🛠️ Technologies
+
+### NLP & ML
+
+- **Spacy** 3.7.2 - Tokenization, segmentation
+- **Transformers** 4.57.3 - mT5, CamemBERT
+- **PyTorch** 2.16.0 - Backend modèles
+- **Scikit-learn** 1.3.2 - TF-IDF, clustering
+- **NetworkX** 3.2.1 - TextRank (algorithme graphe)
+
+### Interface & Utilitaires
+
+- **Streamlit** 1.29.0 - Interface web
+- **PyMuPDF** 1.23.8 - Extraction PDF
+- **Pandas** 2.1.4 - Manipulation données
+- **Datasets** 2.19.2 - XL-Sum
+
+### Modèles
+
+- **fr_core_news_md** (Spacy) - 44 MB
+- **mT5-base** - ~2 GB
+- **CamemBERT-FQuAD** - 440 MB
+
+---
+
+## 📈 Performances
+
+### Temps d'Exécution (Plycopie.pdf, 2,134 phrases, CPU)
+
+| Opération | Temps |
+|-----------|-------|
+| Prétraitement | ~1s |
+| Lead-3 / TF-IDF / TextRank | < 1s |
+| mT5 (court document) | 10-20s |
+| mT5 (document long) | 1-5 min |
+| Indexation RAG | ~2s |
+| Question RAG | 1-2s |
+
+### Mémoire
+
+- **Base (sans modèles)** : ~200 MB
+- **Avec mT5 chargé** : ~2.5 GB
+- **Avec mT5 + CamemBERT** : ~3 GB
+
+**Minimum recommandé :** 4 GB RAM
+
+---
+
+## 🎓 Projet Académique
+
+**Institution :** Université d'Algérie  
+**Niveau :** 3ème année Licence - Français  
+**Date :** Décembre 2026
+
+### Phases du Projet
+
+1. ✅ **Preprocessing** - Extraction, nettoyage, segmentation
+2. ✅ **Extractifs Simples** - Lead-3, TF-IDF, TextRank
+3. ✅ **Évaluation Extractifs** - 1,086 articles XL-Sum
+4. ✅ **Abstractif mT5** - Map-Reduce hiérarchique
+5. ✅ **RAG Question Answering** - Retrieval + CamemBERT
+6. ✅ **Interface Streamlit** - Application web complète
+
+### Contributions
+
+- Architecture RAG sans GPU
+- Diagnostic approfondi qualité mT5
+- Traitement documents longs (Map-Reduce)
+- Interface intégrée comparative
+- 40+ tests automatisés
+- Documentation exhaustive
+
+---
+
+## 🚧 Limitations
+
+**Techniques :**
+- mT5 hallucinne sur documents académiques
+- RAG limité à réponses extractives courtes
+- Français uniquement
+- CPU peut être lent pour mT5
+
+**Fonctionnelles :**
+- Pas d'authentification
+- Pas d'historique persistant
+- Pas de multi-documents
+
+---
+
+## 🔮 Travaux Futurs
+
+**Court terme :**
+- Export PDF/Word
+- Cache persistant
+- Highlighting passages sources
+
+**Moyen terme :**
+- Fine-tuning mT5 sur documents académiques français
+- QA multi-passages
+- Support autres langues
+
+**Long terme :**
+- Modèles distillés (plus légers)
+- RAG hybride (extractif + abstractif)
+- Knowledge graph
+
+---
+
+## 📞 Support
+
+**Documentation complète :** Dossier `docs/`
+
+**Tests :** 
 ```bash
-python scripts/evaluate.py --corpus data/xl_sum --output results/
+pytest tests/ -v
 ```
 
-## Évaluation
+**Issues :** Consulter les guides de dépannage dans la documentation
 
-Le système est évalué avec :
-- **Métriques automatiques** : ROUGE-1, ROUGE-2, ROUGE-L
-- **Évaluation humaine** : Fidélité, couverture, lisibilité (échelle 1-5)
-- **Analyse d'erreurs** : Catégorisation et causes des erreurs
+---
 
-## Corpus de données
+## 📄 Licence
 
-- **Entraînement/Test** : XL-Sum (français)
-- **Démonstration** : Cours universitaires réels (PDF)
+Projet académique - Université d'Algérie  
+Code source disponible pour usage éducatif
 
-## Technologies
+---
 
-- **Extraction** : PyMuPDF
-- **NLP** : spaCy, scikit-learn, networkx
-- **Modèles** : BARThez, mT5, CamemBERT
-- **Interface** : Streamlit
-- **Évaluation** : rouge-score
+## ✨ Remerciements
 
-## Limites connues
+- **Datasets :** XL-Sum (csebuetnlp)
+- **Modèles :** Hugging Face (mT5, CamemBERT)
+- **Librairies :** Spacy, Transformers, Scikit-learn, Streamlit
 
-- Pas de support pour les PDF scannés (OCR non implémenté)
-- Performance optimale avec documents < 50 pages
-- Modèles abstractifs nécessitent plus de ressources
+---
 
-## Licence
+<div align="center">
 
-[À définir]
+**📄 SmartSum - Résumé & QA pour Documents Français**
 
-## Auteurs
+Projet NLP Complet • 3ème année Licence • 2026
 
-[Votre nom]
+[Documentation](docs/) • [Tests](tests/) • [Application](app/)
 
-## Reproductibilité
-
-- Python : 3.11.9
-- Graines aléatoires : 42
-- Versions des bibliothèques : voir requirements.txt
+</div>

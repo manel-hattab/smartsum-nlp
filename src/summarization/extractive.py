@@ -10,16 +10,17 @@ import networkx as nx
 nlp = spacy.load("fr_core_news_md")
 
 
-def lead3_summarize(text: str) -> str:
+def lead3_summarize(text: str, num_sentences: int = 3) -> str:
     """
     Génère un résumé extractif en sélectionnant
-    les trois premières phrases du texte.
+    les premières phrases du texte.
 
     Args:
         text: Texte original en français.
+        num_sentences: Nombre de phrases à inclure (par défaut 3).
 
     Returns:
-        Résumé composé des trois premières phrases.
+        Résumé composé des premières phrases.
     """
 
     if not text or not text.strip():
@@ -33,7 +34,7 @@ def lead3_summarize(text: str) -> str:
         if sentence.text.strip()
     ]
 
-    summary = " ".join(sentences[:3])
+    summary = " ".join(sentences[:num_sentences])
 
     return summary
 
