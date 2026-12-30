@@ -325,8 +325,6 @@ pytest tests/ -v
 
 **📄 SmartSum - Résumé & QA pour Documents Français**
 
-Projet NLP Complet • 2026
-
 [Tests](tests/) • [Application](app/)
 
 </div>
