@@ -4,7 +4,6 @@
 
 [![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg)](https://www.python.org/downloads/)
 [![Tests](https://img.shields.io/badge/tests-40%2B%20passing-brightgreen.svg)]()
-[![License](https://img.shields.io/badge/license-Academic-lightgrey.svg)]()
 
 SmartSum est un système complet de NLP intégrant résumés extractifs, résumé abstractif (BARThez), Question Answering (RAG), et interface web Streamlit.
 
@@ -241,11 +240,7 @@ python scripts/test_streamlit_imports.py
 
 ---
 
-## 🎓 Projet Académique
-
-**Institution :** Université d'Algérie  
-**Niveau :** 3ème année Licence - Français  
-**Date :** Décembre 2026
+## 🎓 Développement
 
 ### Phases du Projet
 
@@ -318,13 +313,6 @@ pytest tests/ -v
 
 ---
 
-## 📄 Licence
-
-Projet académique - Université d'Algérie  
-Code source disponible pour usage éducatif
-
----
-
 ## ✨ Remerciements
 
 - **Datasets :** XL-Sum (csebuetnlp)
@@ -337,8 +325,8 @@ Code source disponible pour usage éducatif
 
 **📄 SmartSum - Résumé & QA pour Documents Français**
 
-Projet NLP Complet • 3ème année Licence • 2026
+Projet NLP Complet • 2026
 
-[Documentation](docs/) • [Tests](tests/) • [Application](app/)
+[Tests](tests/) • [Application](app/)
 
 </div>
