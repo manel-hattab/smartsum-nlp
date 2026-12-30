@@ -94,9 +94,10 @@ class DocumentRetriever:
                 lowercase=True,
                 ngram_range=(1, 2),
                 max_df=0.85,
-                min_df=2,
-                max_features=5000
-            )
+                min_df=1,
+                max_features=5000,
+                sublinear_tf=True
+    )
         
         self.chunk_vectors = self.vectorizer.fit_transform(chunk_texts)
         

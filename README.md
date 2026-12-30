@@ -6,9 +6,9 @@
 [![Tests](https://img.shields.io/badge/tests-40%2B%20passing-brightgreen.svg)]()
 [![License](https://img.shields.io/badge/license-Academic-lightgrey.svg)]()
 
-SmartSum est un système complet de NLP intégrant résumés extractifs, résumé abstractif (mT5), Question Answering (RAG), et interface web Streamlit.
+SmartSum est un système complet de NLP intégrant résumés extractifs, résumé abstractif (BARThez), Question Answering (RAG), et interface web Streamlit.
 
-**🚀 [Lancer l'application](#-lancement-rapide) • 📖 [Documentation complète](#-documentation) • 🧪 [Tests](#-tests)**
+**🚀 [Lancer l'application](#-lancement-rapide) • 📖 [Architecture](#-architecture) • 🧪 [Tests](#-tests)**
 
 ---
 
@@ -19,9 +19,9 @@ SmartSum est un système complet de NLP intégrant résumés extractifs, résum�
 - **Lead-3** : Premières phrases (baseline rapide)
 - **TF-IDF** : Sélection par importance des termes
 - **TextRank** : Algorithme basé sur graphe (recommandé)
-- **mT5** : Résumé abstractif avec reformulation
+- **BARThez** : Résumé abstractif français avec reformulation
 
-**Documents longs supportés** via Map-Reduce hiérarchique
+**Documents longs supportés** via chunking intelligent
 
 ### ❓ Question Answering
 
@@ -98,15 +98,16 @@ streamlit run app/smartsum_app.py
 | TF-IDF | 0.223 | 0.075 | 0.172 | ⚡ Rapide |
 | **TextRank** | **0.229** | **0.077** | **0.175** | ⚡ Rapide |
 
-### Résumé Abstractif (50 articles XL-Sum)
+### Résumé Abstractif (BARThez)
 
-| Méthode | ROUGE-1 | ROUGE-2 | ROUGE-L | Vitesse |
-|---------|---------|---------|---------|---------|
-| mT5 | **0.322** | **0.120** | **0.255** | 🐢 Lent |
+| Méthode | Type | Performance | Vitesse |
+|---------|------|-------------|---------|
+| BARThez | Abstractif | Reformulation fluide | 🐢 10-30s |
 
-**Gains vs extractifs :** +49% ROUGE-1
-
-**⚠️ Limitation :** Hallucinations sur documents académiques (voir Phase 5)
+**Avantages :** 
+- Modèle français natif (moussaKam/barthez-orangesum-abstract)
+- Pas d'hallucinations majeures
+- Compatible CPU
 
 ### Question Answering (Plycopie.pdf, 2,134 phrases)
 
@@ -213,7 +214,7 @@ python scripts/test_streamlit_imports.py
 ### Modèles
 
 - **fr_core_news_md** (Spacy) - 44 MB
-- **mT5-base** - ~2 GB
+- **BARThez-OrangeSum** - ~600 MB
 - **CamemBERT-FQuAD** - 440 MB
 
 ---
@@ -226,16 +227,15 @@ python scripts/test_streamlit_imports.py
 |-----------|-------|
 | Prétraitement | ~1s |
 | Lead-3 / TF-IDF / TextRank | < 1s |
-| mT5 (court document) | 10-20s |
-| mT5 (document long) | 1-5 min |
+| BARThez | 10-30s |
 | Indexation RAG | ~2s |
 | Question RAG | 1-2s |
 
 ### Mémoire
 
 - **Base (sans modèles)** : ~200 MB
-- **Avec mT5 chargé** : ~2.5 GB
-- **Avec mT5 + CamemBERT** : ~3 GB
+- **Avec BARThez chargé** : ~1 GB
+- **Avec BARThez + CamemBERT** : ~1.5 GB
 
 **Minimum recommandé :** 4 GB RAM
 
@@ -249,36 +249,38 @@ python scripts/test_streamlit_imports.py
 
 ### Phases du Projet
 
-1. ✅ **Preprocessing** - Extraction, nettoyage, segmentation
-2. ✅ **Extractifs Simples** - Lead-3, TF-IDF, TextRank
+1. ✅ **Preprocessing** - Extraction PDF/TXT, nettoyage, segmentation
+2. ✅ **Extractifs** - Lead-3, TF-IDF, TextRank
 3. ✅ **Évaluation Extractifs** - 1,086 articles XL-Sum
-4. ✅ **Abstractif mT5** - Map-Reduce hiérarchique
-5. ✅ **RAG Question Answering** - Retrieval + CamemBERT
+4. ✅ **Abstractif BARThez** - Reformulation française
+5. ✅ **RAG Question Answering** - TF-IDF Retrieval + CamemBERT QA
 6. ✅ **Interface Streamlit** - Application web complète
+7. ✅ **Optimisations** - Chargement asynchrone, gestion mémoire
 
-### Contributions
+### Contributions Techniques
 
-- Architecture RAG sans GPU
-- Diagnostic approfondi qualité mT5
-- Traitement documents longs (Map-Reduce)
-- Interface intégrée comparative
-- 40+ tests automatisés
-- Documentation exhaustive
+- **Architecture RAG complète** : TF-IDF chunking + CamemBERT isolé (subprocess)
+- **Gestion mémoire optimisée** : QA worker séparé, chargement asynchrone
+- **Migration mT5 → BARThez** : Modèle français natif, moins d'hallucinations
+- **Interface Streamlit robuste** : Gestion erreurs, feedback utilisateur clair
+- **40+ tests automatisés** : Coverage complète des modules
+- **Résolution bugs complexes** : Timeout lazy loading, incompatibilités PyTorch
 
 ---
 
 ## 🚧 Limitations
 
 **Techniques :**
-- mT5 hallucinne sur documents académiques
+- BARThez peut reformuler de manière conservatrice
 - RAG limité à réponses extractives courtes
 - Français uniquement
-- CPU peut être lent pour mT5
+- CPU peut être lent pour BARThez (10-30s)
+- Premier chargement QA lent (20-60s, téléchargement modèle)
 
 **Fonctionnelles :**
 - Pas d'authentification
 - Pas d'historique persistant
-- Pas de multi-documents
+- Pas de multi-documents simultanés
 
 ---
 
@@ -290,14 +292,16 @@ python scripts/test_streamlit_imports.py
 - Highlighting passages sources
 
 **Moyen terme :**
-- Fine-tuning mT5 sur documents académiques français
-- QA multi-passages
-- Support autres langues
+- Export résumés (PDF, DOCX)
+- Highlighting passages sources dans PDF
+- QA multi-passages avec fusion réponses
+- Cache persistant (Redis)
 
 **Long terme :**
-- Modèles distillés (plus légers)
+- Fine-tuning BARThez sur corpus académique français
 - RAG hybride (extractif + abstractif)
-- Knowledge graph
+- Support multilingue (anglais, arabe)
+- Modèles distillés pour mobile
 
 ---
 

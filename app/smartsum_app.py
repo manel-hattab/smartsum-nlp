@@ -125,23 +125,26 @@ def get_abstractive_model():
 
 @st.cache_resource
 def get_rag_pipeline():
-    """Cache le pipeline RAG (without loading the QA model yet)."""
+    """Cache le pipeline RAG."""
     try:
         print("Initializing RAG pipeline...")
         rag = RAGPipeline(
             chunk_size=3,
             overlap=1,
             top_k_retrieval=3,
-            confidence_threshold=0.1
+            confidence_threshold=0.35
         )
         print("RAG pipeline initialized successfully")
-        # DO NOT pre-load model here - it times out in cached functions
         return rag
+
     except Exception as e:
         import traceback
         error_details = traceback.format_exc()
         print(f"ERROR initializing RAG: {error_details}")
-        st.error(f"❌ Erreur lors de l'initialisation du RAG: {type(e).__name__}: {e}")
+        st.error(
+            f"❌ Erreur lors de l'initialisation du RAG: "
+            f"{type(e).__name__}: {e}"
+        )
         return None
 
 
