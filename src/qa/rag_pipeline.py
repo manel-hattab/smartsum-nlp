@@ -14,6 +14,7 @@ import unicodedata
 from src.preprocessing.pipeline import preprocess_document
 from src.qa.retriever import DocumentRetriever
 from src.qa.qa_model import QuestionAnswerer
+from src.preprocessing.sentence_splitter import split_sentences
 
 
 class RAGPipeline:
@@ -58,6 +59,88 @@ class RAGPipeline:
         )
 
         return re.sub(r"\s+", " ", text).strip()
+
+    # Mots interrogatifs : une question qui en contient un n'est pas une question oui/non
+    _WH_WORDS = {
+        "qui", "que", "qu", "quoi", "quel", "quelle", "quels", "quelles",
+        "quand", "ou", "comment", "pourquoi", "combien",
+        "lequel", "laquelle", "lesquels", "lesquelles",
+    }
+
+    # Mots courants ignorés quand on compare une question à une phrase
+    _STOPWORDS = {
+        "dans", "pour", "avec", "sont", "etre", "elle", "elles", "cette",
+        "ces", "plus", "comme", "aussi", "tout", "tous", "leur", "leurs",
+        "entre", "sans", "sous", "vers", "donc", "mais", "ainsi", "fait",
+    }
+
+    @classmethod
+    def is_yes_no_question(cls, question: str) -> bool:
+        """Détecte une question fermée (réponse oui/non) : « peuvent-elles ... ? »."""
+
+        normalized = cls.normalize(question)
+        words = re.findall(r"[a-z]+", normalized)
+
+        if not words:
+            return False
+
+        if normalized.startswith("est-ce qu"):
+            return True
+
+        if any(word in cls._WH_WORDS for word in words[:3]):
+            return False
+
+        return bool(
+            re.search(r"\b[a-z]+-(?:t-)?(?:il|elle|ils|elles|on)\b", normalized)
+        )
+
+    @classmethod
+    def best_sentence(cls, question: str, passages: List[str]) -> Optional[str]:
+        """Retourne la phrase des passages qui partage le plus de mots avec la question."""
+
+        question_words = {
+            word for word in re.findall(r"[a-z]+", cls.normalize(question))
+            if len(word) > 3 and word not in cls._STOPWORDS
+        }
+
+        best, best_score = None, 0
+
+        for passage in passages:
+            for sentence in split_sentences(passage):
+                sentence_words = set(re.findall(r"[a-z]+", cls.normalize(sentence)))
+                score = len(question_words & sentence_words)
+
+                if score > best_score:
+                    best, best_score = sentence, score
+
+        return best if best_score >= 2 else None
+
+    @staticmethod
+    def _clean_answer(text: str) -> str:
+        """Retire les espaces et la ponctuation parasite aux extrémités."""
+        return text.strip().strip(",;: ")
+
+    @staticmethod
+    def _sentence_around(context: str, start: int, end: int) -> str:
+        """Retourne la phrase du passage qui contient la réponse extraite."""
+
+        left = max(
+            context.rfind(". ", 0, start),
+            context.rfind("! ", 0, start),
+            context.rfind("? ", 0, start),
+        )
+        left = left + 2 if left != -1 else 0
+
+        rights = [
+            index for index in (
+                context.find(". ", end),
+                context.find("! ", end),
+                context.find("? ", end),
+            ) if index != -1
+        ]
+        right = min(rights) + 1 if rights else len(context)
+
+        return context[left:right].strip()
 
     def index_document(self, file_path: str):
         """Prétraite et indexe un document."""
@@ -189,6 +272,28 @@ class RAGPipeline:
                     ]
                 }
 
+        # 2b. Questions fermées (oui/non) : un modèle d'extraction ne peut pas
+        # répondre par oui ou non, on montre la phrase la plus pertinente.
+        if retrieved_chunks and self.is_yes_no_question(question):
+
+            sentence = self.best_sentence(
+                question,
+                [chunk["text"] for chunk in retrieved_chunks]
+            )
+
+            if sentence is not None:
+                return {
+                    "question": question,
+                    "answer": None,
+                    "answer_type": "yes_no",
+                    "evidence": sentence,
+                    "confidence": 0.0,
+                    "has_answer": False,
+                    "reason": "Question fermée (oui/non).",
+                    "retrieved_passages": formatted_passages,
+                    "all_candidate_answers": []
+                }
+
         # 3. Vérification des passages récupérés
         if not retrieved_chunks:
             return {
@@ -254,9 +359,16 @@ class RAGPipeline:
                 "all_candidate_answers": candidate_answers
             }
 
+        evidence = self._sentence_around(
+            valid_answer.get("context", ""),
+            valid_answer.get("start", 0),
+            valid_answer.get("end", 0)
+        )
+
         return {
             "question": question,
-            "answer": valid_answer["answer"],
+            "answer": self._clean_answer(valid_answer["answer"]),
+            "evidence": evidence,
             "confidence": valid_answer["score"],
             "has_answer": True,
             "reason": None,
