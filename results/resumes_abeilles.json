@@ -1,0 +1,272 @@
+{
+  "corpus": "abeilles",
+  "documents": 8,
+  "scores": {
+    "Lead": {
+      "rouge1": 0.3792289856354363,
+      "rouge2": 0.2146994073443113,
+      "rougeL": 0.3309473051730754,
+      "ecart_lead_rouge1": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "TF-IDF": {
+      "rouge1": 0.31017495197823064,
+      "rouge2": 0.09237561373419424,
+      "rougeL": 0.2152608242772177,
+      "ecart_lead_rouge1": [
+        -0.06905403365720557,
+        -0.20191448243364973,
+        0.08318104575114756
+      ]
+    },
+    "TextRank": {
+      "rouge1": 0.37472440016020514,
+      "rouge2": 0.18386294380892737,
+      "rougeL": 0.2719226021097669,
+      "ecart_lead_rouge1": [
+        -0.0045045854752311515,
+        -0.13098572594816954,
+        0.1207289380644135
+      ]
+    },
+    "BARThez": {
+      "rouge1": 0.2670599820163563,
+      "rouge2": 0.10166975881261595,
+      "rougeL": 0.21636144485351017,
+      "ecart_lead_rouge1": [
+        -0.11216900361907994,
+        -0.23978114031174336,
+        0.023816610210961108
+      ]
+    }
+  },
+  "details": [
+    {
+      "document": 1,
+      "reference": "L'abeille domestique est un insecte qui vit en groupe, se nourrit de nectar et de pollen et pique seulement pour se défendre. Son corps a trois parties, six pattes, quatre ailes et cinq yeux.",
+      "Lead": {
+        "resume": "L'abeille domestique est un insecte volant qui vit en groupe. Son nom scientifique est Apis mellifera, ce qui signifie « abeille qui porte le miel ».",
+        "rouge1": 0.3666666666666667,
+        "rouge2": 0.27586206896551724,
+        "rougeL": 0.3666666666666667
+      },
+      "TF-IDF": {
+        "resume": "Elle est connue dans le monde entier parce qu'elle produit du miel et parce qu'elle aide les plantes à se reproduire. Le pollen est une poudre riche en protéines, qui sert surtout à nourrir les jeunes larves.",
+        "rouge1": 0.16216216216216214,
+        "rouge2": 0.0,
+        "rougeL": 0.08108108108108107
+      },
+      "TextRank": {
+        "resume": "L'abeille possède cinq yeux. L'abeille se nourrit de nectar et de pollen.",
+        "rouge1": 0.44897959183673464,
+        "rouge2": 0.3404255319148936,
+        "rougeL": 0.36734693877551017
+      },
+      "BARThez": {
+        "resume": "Après avoir piqué un être humain, l'ouvrière meurt, car son dard reste accroché dans la peau.",
+        "rouge1": 0.11538461538461539,
+        "rouge2": 0.0,
+        "rougeL": 0.07692307692307693
+      }
+    },
+    {
+      "document": 2,
+      "reference": "Une colonie réunit une reine, des milliers d'ouvrières et des faux bourdons dans une ruche. Les alvéoles de cire servent à stocker la nourriture et à élever les jeunes, et la température reste proche de 35 degrés.",
+      "Lead": {
+        "resume": "Les abeilles vivent ensemble dans une colonie. En été, une colonie compte environ 50 000 abeilles.",
+        "rouge1": 0.18518518518518517,
+        "rouge2": 0.07692307692307693,
+        "rougeL": 0.11111111111111109
+      },
+      "TF-IDF": {
+        "resume": "La colonie est formée de trois types d'abeilles : la reine, les ouvrières et les faux bourdons. Les alvéoles servent à stocker le miel et le pollen, mais aussi à élever les jeunes abeilles.",
+        "rouge1": 0.5555555555555555,
+        "rouge2": 0.22857142857142856,
+        "rougeL": 0.4444444444444444
+      },
+      "TextRank": {
+        "resume": "Les abeilles vivent ensemble dans une colonie. La colonie est formée de trois types d'abeilles : la reine, les ouvrières et les faux bourdons.",
+        "rouge1": 0.4516129032258065,
+        "rouge2": 0.13333333333333333,
+        "rougeL": 0.22580645161290325
+      },
+      "BARThez": {
+        "resume": "Dans la nature, les abeilles sauvages vivent souvent dans le creux d'un arbre.",
+        "rouge1": 0.15384615384615385,
+        "rouge2": 0.0,
+        "rougeL": 0.11538461538461539
+      }
+    },
+    {
+      "document": 3,
+      "reference": "La reine est la mère de la colonie et peut pondre jusqu'à 2 000 œufs par jour. Nourrie de gelée royale, elle peut vivre cinq ans et quitte parfois la ruche au printemps avec une partie des ouvrières.",
+      "Lead": {
+        "resume": "La reine est la mère de toute la colonie. Son rôle principal est de pondre des œufs.",
+        "rouge1": 0.42857142857142866,
+        "rouge2": 0.22222222222222218,
+        "rougeL": 0.35714285714285715
+      },
+      "TF-IDF": {
+        "resume": "La gelée royale est une substance blanche produite par les jeunes ouvrières. La vieille reine part alors avec une partie des ouvrières pour former une nouvelle colonie.",
+        "rouge1": 0.3939393939393939,
+        "rouge2": 0.15625,
+        "rougeL": 0.27272727272727276
+      },
+      "TextRank": {
+        "resume": "Au printemps, elle peut pondre jusqu'à 2 000 œufs par jour. La reine est plus longue que les autres abeilles.",
+        "rouge1": 0.5,
+        "rouge2": 0.41379310344827586,
+        "rougeL": 0.3333333333333333
+      },
+      "BARThez": {
+        "resume": "La reine est la reine de la colonie. Elle peut pondre jusqu'à 2 000 œufs par jour.",
+        "rouge1": 0.5964912280701755,
+        "rouge2": 0.509090909090909,
+        "rougeL": 0.5614035087719298
+      }
+    },
+    {
+      "document": 4,
+      "reference": "Les ouvrières changent de métier pendant leur vie : nettoyeuses, nourrices, constructrices, gardiennes puis butineuses. Les butineuses indiquent la position des fleurs grâce à une danse.",
+      "Lead": {
+        "resume": "Les ouvrières sont les abeilles les plus nombreuses de la ruche. Ce sont toutes des femelles.",
+        "rouge1": 0.2926829268292683,
+        "rouge2": 0.05128205128205127,
+        "rougeL": 0.24390243902439027
+      },
+      "TF-IDF": {
+        "resume": "Une ouvrière née en automne peut vivre plusieurs mois, car elle travaille moins pendant l'hiver. Le savant autrichien Karl von Frisch a expliqué le sens de cette danse.",
+        "rouge1": 0.14814814814814817,
+        "rouge2": 0.0,
+        "rougeL": 0.07407407407407408
+      },
+      "TextRank": {
+        "resume": "Les ouvrières sont les abeilles les plus nombreuses de la ruche. Une ouvrière née en été vit environ six semaines.",
+        "rouge1": 0.2666666666666666,
+        "rouge2": 0.04651162790697675,
+        "rougeL": 0.22222222222222224
+      },
+      "BARThez": {
+        "resume": "Les faux bourdons sont les mâles de la colonie. Ils n'ont pas de dard et ils ne récoltent pas de nectar.",
+        "rouge1": 0.1702127659574468,
+        "rouge2": 0.0,
+        "rougeL": 0.1276595744680851
+      }
+    },
+    {
+      "document": 5,
+      "reference": "Les abeilles fabriquent le miel avec le nectar des fleurs, en y ajoutant des enzymes et en faisant évaporer l'eau. Ce miel leur sert de réserve pour l'hiver.",
+      "Lead": {
+        "resume": "Le miel est fabriqué à partir du nectar des fleurs. La butineuse aspire le nectar avec sa langue.",
+        "rouge1": 0.2916666666666667,
+        "rouge2": 0.17391304347826086,
+        "rougeL": 0.20833333333333334
+      },
+      "TF-IDF": {
+        "resume": "Les ouvrières ferment alors l'alvéole avec un petit couvercle de cire appelé opercule. Les abeilles fabriquent du miel pour préparer l'hiver, car il n'y a presque plus de fleurs pendant cette saison.",
+        "rouge1": 0.36923076923076925,
+        "rouge2": 0.09523809523809523,
+        "rougeL": 0.2153846153846154
+      },
+      "TextRank": {
+        "resume": "Le miel est fabriqué à partir du nectar des fleurs. Les abeilles fabriquent du miel pour préparer l'hiver, car il n'y a presque plus de fleurs pendant cette saison.",
+        "rouge1": 0.45901639344262296,
+        "rouge2": 0.20338983050847456,
+        "rougeL": 0.29508196721311475
+      },
+      "BARThez": {
+        "resume": "Les abeilles fabriquent du miel pour préparer l'hiver, car il n'y a presque plus de fleurs pendant cette saison.",
+        "rouge1": 0.39215686274509803,
+        "rouge2": 0.12244897959183673,
+        "rougeL": 0.27450980392156865
+      }
+    },
+    {
+      "document": 6,
+      "reference": "En transportant le pollen d'une fleur à une autre, les abeilles permettent aux plantes de produire des fruits et des graines. Environ trois quarts des cultures alimentaires dépendent des pollinisateurs.",
+      "Lead": {
+        "resume": "La pollinisation est le transport du pollen d'une fleur à une autre. Elle permet aux plantes de produire des fruits et des graines.",
+        "rouge1": 0.6181818181818182,
+        "rouge2": 0.5283018867924527,
+        "rougeL": 0.6181818181818182
+      },
+      "TF-IDF": {
+        "resume": "Environ trois quarts des cultures alimentaires dans le monde dépendent au moins en partie des pollinisateurs. Des agriculteurs installent des ruches près de leurs vergers pour obtenir de meilleures récoltes.",
+        "rouge1": 0.45901639344262296,
+        "rouge2": 0.20338983050847456,
+        "rougeL": 0.29508196721311475
+      },
+      "TextRank": {
+        "resume": "La pollinisation est le transport du pollen d'une fleur à une autre. Quand une abeille se pose sur une fleur, des grains de pollen se collent à ses poils.",
+        "rouge1": 0.32786885245901637,
+        "rouge2": 0.20338983050847456,
+        "rougeL": 0.29508196721311475
+      },
+      "BARThez": {
+        "resume": "Les bourdons, les papillons et certaines mouches participent aussi au travail des abeilles.",
+        "rouge1": 0.18181818181818182,
+        "rouge2": 0.0,
+        "rougeL": 0.13636363636363635
+      }
+    },
+    {
+      "document": 7,
+      "reference": "Les colonies d'abeilles disparaissent à cause du varroa, du frelon asiatique, des pesticides et du manque de fleurs. Ces dangers s'ajoutent souvent les uns aux autres.",
+      "Lead": {
+        "resume": "Depuis plusieurs années, beaucoup de colonies d'abeilles disparaissent. Ce problème a plusieurs causes, et ces causes s'ajoutent souvent les unes aux autres.",
+        "rouge1": 0.5,
+        "rouge2": 0.27999999999999997,
+        "rougeL": 0.4615384615384615
+      },
+      "TF-IDF": {
+        "resume": "Il attend les abeilles devant l'entrée de la ruche, puis il les capture pour nourrir ses larves. En 2018, l'Union européenne a interdit l'usage en plein air de trois insecticides dangereux pour les abeilles.",
+        "rouge1": 0.12307692307692308,
+        "rouge2": 0.0,
+        "rougeL": 0.12307692307692308
+      },
+      "TextRank": {
+        "resume": "Le deuxième danger est le frelon asiatique. Le troisième danger vient des pesticides utilisés dans les champs.",
+        "rouge1": 0.22222222222222224,
+        "rouge2": 0.09302325581395349,
+        "rougeL": 0.22222222222222224
+      },
+      "BARThez": {
+        "resume": "Les abeilles sont de plus en plus nombreuses à quitter leur ruche. Les apiculteurs sont en danger.",
+        "rouge1": 0.22222222222222224,
+        "rouge2": 0.0,
+        "rougeL": 0.17777777777777778
+      }
+    },
+    {
+      "document": 8,
+      "reference": "L'apiculteur élève les abeilles, les calme avec un enfumoir et récolte le miel au printemps et à la fin de l'été. Chacun peut aider les abeilles en plantant des fleurs et en évitant les pesticides.",
+      "Lead": {
+        "resume": "L'apiculteur est la personne qui élève des abeilles. Il surveille la santé des colonies et il récolte le miel.",
+        "rouge1": 0.3508771929824562,
+        "rouge2": 0.1090909090909091,
+        "rougeL": 0.2807017543859649
+      },
+      "TF-IDF": {
+        "resume": "Il place ensuite les rayons dans un extracteur, une machine qui tourne très vite pour faire sortir le miel. Il est utile de planter des fleurs riches en nectar, comme la lavande, le thym et le trèfle.",
+        "rouge1": 0.2702702702702703,
+        "rouge2": 0.05555555555555555,
+        "rougeL": 0.21621621621621623
+      },
+      "TextRank": {
+        "resume": "L'apiculteur est la personne qui élève des abeilles. L'apiculteur laisse toujours une partie du miel aux abeilles.",
+        "rouge1": 0.3214285714285714,
+        "rouge2": 0.037037037037037035,
+        "rougeL": 0.21428571428571427
+      },
+      "BARThez": {
+        "resume": "Chacun peut aider les abeilles avec des gestes simples.",
+        "rouge1": 0.30434782608695654,
+        "rouge2": 0.1818181818181818,
+        "rougeL": 0.26086956521739135
+      }
+    }
+  ]
+}

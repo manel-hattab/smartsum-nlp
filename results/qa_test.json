@@ -1,0 +1,227 @@
+{
+  "partie": "test",
+  "bonnes_reponses": "18/20",
+  "absences_detectees": "9/10",
+  "details": [
+    {
+      "question": "Combien d'ailes a l'abeille ?",
+      "reponses": [
+        "quatre"
+      ],
+      "obtenu": "quatre",
+      "correct": true
+    },
+    {
+      "question": "Quelle couleur l'abeille ne distingue-t-elle pas ?",
+      "reponses": [
+        "rouge"
+      ],
+      "obtenu": "rouge",
+      "correct": true
+    },
+    {
+      "question": "Qu'est-ce que le nectar ?",
+      "reponses": [
+        "liquide sucré"
+      ],
+      "obtenu": "nectar des fleurs",
+      "correct": false
+    },
+    {
+      "question": "Pourquoi l'ouvrière meurt-elle après avoir piqué un être humain ?",
+      "reponses": [
+        "dard reste accroché"
+      ],
+      "obtenu": "son dard reste accroché dans la peau",
+      "correct": true
+    },
+    {
+      "question": "Combien d'abeilles y a-t-il dans une colonie en hiver ?",
+      "reponses": [
+        "10 000"
+      ],
+      "obtenu": "quinze kilos",
+      "correct": false
+    },
+    {
+      "question": "Quelle est la température au centre de la ruche ?",
+      "reponses": [
+        "35"
+      ],
+      "obtenu": "35 degrés",
+      "correct": true
+    },
+    {
+      "question": "Où s'installent les abeilles sauvages ?",
+      "reponses": [
+        "creux d'un arbre"
+      ],
+      "obtenu": "dans le creux d'un arbre",
+      "correct": true
+    },
+    {
+      "question": "Combien d'œufs la reine peut-elle pondre par jour ?",
+      "reponses": [
+        "2 000"
+      ],
+      "obtenu": "2 000",
+      "correct": true
+    },
+    {
+      "question": "Combien de temps peut vivre la reine ?",
+      "reponses": [
+        "cinq ans"
+      ],
+      "obtenu": "jusqu'à cinq ans",
+      "correct": true
+    },
+    {
+      "question": "Qui produit la gelée royale ?",
+      "reponses": [
+        "ouvrières"
+      ],
+      "obtenu": "les jeunes ouvrières",
+      "correct": true
+    },
+    {
+      "question": "Qui a expliqué le sens de la danse des abeilles ?",
+      "reponses": [
+        "Karl von Frisch"
+      ],
+      "obtenu": "Karl von Frisch",
+      "correct": true
+    },
+    {
+      "question": "En quelle année Karl von Frisch a-t-il reçu le prix Nobel ?",
+      "reponses": [
+        "1973"
+      ],
+      "obtenu": "1973",
+      "correct": true
+    },
+    {
+      "question": "Quel est le rôle des faux bourdons ?",
+      "reponses": [
+        "s'accoupler"
+      ],
+      "obtenu": "s'accoupler avec une jeune reine",
+      "correct": true
+    },
+    {
+      "question": "Comment s'appelle le couvercle de cire qui ferme l'alvéole ?",
+      "reponses": [
+        "opercule"
+      ],
+      "obtenu": "opercule",
+      "correct": true
+    },
+    {
+      "question": "De combien de miel une colonie a-t-elle besoin pour passer l'hiver ?",
+      "reponses": [
+        "quinze kilos"
+      ],
+      "obtenu": "quinze kilos",
+      "correct": true
+    },
+    {
+      "question": "À qui ne faut-il pas donner de miel ?",
+      "reponses": [
+        "bébés"
+      ],
+      "obtenu": "bébés de moins d'un an",
+      "correct": true
+    },
+    {
+      "question": "Comment le pollen du maïs est-il transporté ?",
+      "reponses": [
+        "vent"
+      ],
+      "obtenu": "par le vent",
+      "correct": true
+    },
+    {
+      "question": "Quand le frelon asiatique est-il arrivé en France ?",
+      "reponses": [
+        "2004"
+      ],
+      "obtenu": "2004",
+      "correct": true
+    },
+    {
+      "question": "Que porte l'apiculteur pour se protéger des piqûres ?",
+      "reponses": [
+        "combinaison"
+      ],
+      "obtenu": "une combinaison, un voile et des gants",
+      "correct": true
+    },
+    {
+      "question": "Quelle est la date de la Journée mondiale des abeilles ?",
+      "reponses": [
+        "20 mai"
+      ],
+      "obtenu": "20 mai",
+      "correct": true
+    },
+    {
+      "question": "Quelle est la capitale de la France ?",
+      "reponses": [],
+      "obtenu": null,
+      "correct": true
+    },
+    {
+      "question": "Qui a gagné la Coupe du monde en 2018 ?",
+      "reponses": [],
+      "obtenu": null,
+      "correct": true
+    },
+    {
+      "question": "Qui a peint la Joconde ?",
+      "reponses": [],
+      "obtenu": null,
+      "correct": true
+    },
+    {
+      "question": "Combien de planètes compte le système solaire ?",
+      "reponses": [],
+      "obtenu": null,
+      "correct": true
+    },
+    {
+      "question": "Quel est le numéro de téléphone de l'auteur ?",
+      "reponses": [],
+      "obtenu": null,
+      "correct": true
+    },
+    {
+      "question": "Quel est le prix d'un pot de miel ?",
+      "reponses": [],
+      "obtenu": "Le miel est filtré, puis il est mis en pots. L'apiculteur laisse toujours une partie du miel aux abeilles. Chacun peut aider les abeilles avec des gestes simples",
+      "correct": false
+    },
+    {
+      "question": "Combien pèse une abeille ?",
+      "reponses": [],
+      "obtenu": null,
+      "correct": true
+    },
+    {
+      "question": "Combien d'apiculteurs y a-t-il en France ?",
+      "reponses": [],
+      "obtenu": null,
+      "correct": true
+    },
+    {
+      "question": "Quel est le nom du maire de la ville ?",
+      "reponses": [],
+      "obtenu": null,
+      "correct": true
+    },
+    {
+      "question": "Quelle est la durée de vie d'un frelon asiatique ?",
+      "reponses": [],
+      "obtenu": null,
+      "correct": true
+    }
+  ]
+}

@@ -1,330 +1,137 @@
-# 📄 SmartSum
+# SmartSum
 
-**Résumé automatique et Question Answering pour documents français**
+SmartSum est une application web qui aide à lire un document français. On importe un fichier PDF ou TXT, puis on peut :
 
-[![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg)](https://www.python.org/downloads/)
-[![Tests](https://img.shields.io/badge/tests-40%2B%20passing-brightgreen.svg)]()
+- **le résumer** avec une méthode extractive ou abstractive, en version courte, moyenne ou longue ;
+- **comparer** les 4 méthodes de résumé côte à côte ;
+- **noter** chaque résumé de 1 à 5 ;
+- **poser des questions** dans un chat. La réponse vient toujours du document, et l'application le dit quand elle ne trouve pas l'information.
 
-SmartSum est un système complet de NLP intégrant résumés extractifs, résumé abstractif (BARThez), Question Answering (RAG), et interface web Streamlit.
+Projet de semestre NLP, 5ème année, 2026-2027.
 
-**🚀 [Lancer l'application](#-lancement-rapide) • 📖 [Architecture](#-architecture) • 🧪 [Tests](#-tests)**
+## Installation
 
----
+Il faut Python 3.11 et une connexion internet.
 
-## ✨ Fonctionnalités
-
-### 📝 Résumés Automatiques
-
-- **Lead-3** : Premières phrases (baseline rapide)
-- **TF-IDF** : Sélection par importance des termes
-- **TextRank** : Algorithme basé sur graphe (recommandé)
-- **BARThez** : Résumé abstractif français avec reformulation
-
-**Documents longs supportés** via chunking intelligent
-
-### ❓ Question Answering
-
-- **RAG Pipeline** : Retrieval (TF-IDF) + QA (CamemBERT)
-- Réponses extraites du document complet
-- Passages sources avec scores de pertinence
-- Détection d'incertitude (3 niveaux)
-- **Pas d'hallucinations** (extractif)
-
-### 🌐 Interface Web
-
-- Upload PDF/TXT
-- Génération de résumés interactive
-- QA conversationnel
-- Comparaison des méthodes côte à côte
-- Statistiques et métriques
-
----
-
-## 🚀 Lancement Rapide
-
-### Installation
-
-```bash
-# 1. Cloner le projet
-git clone <url>
-cd SmartSum
-
-# 2. Créer environnement virtuel
+```
+git clone https://github.com/manel-hattab/smartsum-nlp.git
+cd smartsum-nlp
 python -m venv .venv
-
-# Windows
 .venv\Scripts\activate
-
-# Linux/Mac
-source .venv/bin/activate
-
-# 3. Installer dépendances
 pip install -r requirements.txt
-
-# 4. Télécharger modèle Spacy
-python -m spacy download fr_core_news_md
 ```
 
-### Lancer l'Application
+Sous Linux ou Mac, la quatrième ligne devient `source .venv/bin/activate`.
 
-**Windows :**
-```bash
-run_smartsum.bat
+## Lancer l'application
+
 ```
-
-**Linux/Mac :**
-```bash
-chmod +x run_smartsum.sh
-./run_smartsum.sh
-```
-
-**Manuel :**
-```bash
 streamlit run app/smartsum_app.py
 ```
 
-**Accès :** http://localhost:8501
+Sous Windows, on peut aussi double-cliquer sur `run_smartsum.bat`.
 
----
+L'application s'ouvre sur http://localhost:8501. Le bouton **Essayer avec l'exemple** charge un petit cours sur les abeilles. Le premier résumé BARThez et la première question sont plus lents, car les modèles sont téléchargés à ce moment-là.
 
-## 📊 Résultats
+## Comment ça marche
 
-### Résumés Extractifs (1,086 articles XL-Sum)
+1. **Lecture** (`src/preprocessing.py`) : extraire le texte, enlever les en-têtes et les pieds de page, découper en phrases avec spaCy.
+2. **Résumé extractif** (`src/extractive.py`) : garder des phrases du document.
+   - *Lead* prend les premières phrases. C'est la baseline, le point de comparaison le plus simple.
+   - *TF-IDF* prend les phrases qui contiennent les mots importants.
+   - *TextRank* prend les phrases qui ressemblent le plus aux autres.
+3. **Résumé abstractif** (`src/abstractive.py`) : le modèle [BARThez](https://huggingface.co/moussaKam/barthez-orangesum-abstract) reformule le texte avec ses propres phrases. Un document long est résumé partie par partie.
+4. **Questions** (`src/qa.py`) :
+   - TF-IDF cherche les 3 passages les plus proches de la question ;
+   - [CamemBERT](https://huggingface.co/etalab-ia/camembert-base-squadFR-fquad-piaf) extrait la réponse de ces passages ;
+   - si les passages parlent d'autre chose ou si la confiance est inférieure à 30 %, l'application répond que l'information est absente.
+5. **Avis** (`src/ratings.py`) : enregistrer les notes des utilisateurs et calculer les moyennes.
 
-| Méthode | ROUGE-1 | ROUGE-2 | ROUGE-L | Vitesse |
-|---------|---------|---------|---------|---------|
-| Lead-3 | 0.216 | 0.071 | 0.169 | ⚡ Très rapide |
-| TF-IDF | 0.223 | 0.075 | 0.172 | ⚡ Rapide |
-| **TextRank** | **0.229** | **0.077** | **0.175** | ⚡ Rapide |
+Les deux modèles sont utilisés tels quels, sans entraînement supplémentaire.
 
-### Résumé Abstractif (BARThez)
-
-| Méthode | Type | Performance | Vitesse |
-|---------|------|-------------|---------|
-| BARThez | Abstractif | Reformulation fluide | 🐢 10-30s |
-
-**Avantages :** 
-- Modèle français natif (moussaKam/barthez-orangesum-abstract)
-- Pas d'hallucinations majeures
-- Compatible CPU
-
-### Question Answering (Plycopie.pdf, 2,134 phrases)
-
-| Métrique | Valeur |
-|----------|--------|
-| **Indexation** | ~2s |
-| **Temps/question** | 1-2s |
-| **Précision (factuelles)** | 70-85% |
-| **Hallucinations** | 0% ✅ |
-
----
-
-## 🏗️ Architecture
+## Organisation du projet
 
 ```
-SmartSum/
-├── app/
-│   └── smartsum_app.py          # Interface Streamlit
-├── src/
-│   ├── preprocessing/           # Extraction, nettoyage, segmentation
-│   ├── summarization/           # Extractifs + mT5
-│   ├── qa/                      # RAG Pipeline (retriever + QA)
-│   └── evaluation/              # Métriques ROUGE
-├── tests/                       # 40+ tests automatisés
-├── scripts/                     # Évaluation, démo, utilitaires
-├── docs/                        # Documentation complète
-├── data/                        # Documents de test
-└── results/                     # Résultats évaluations
+app/smartsum_app.py     interface Streamlit
+src/                    code : lecture, résumés, questions, avis, évaluation
+scripts/                les deux scripts d'évaluation
+data/corpus/            document d'exemple, résumés de référence, questions
+results/                résultats des évaluations et avis des utilisateurs
+tests/                  tests automatiques
 ```
 
----
+## Données
 
-## 📖 Documentation
+**Cours sur les abeilles** (`data/corpus/`) : 8 pages, 1 603 mots, 8 chapitres. Le texte, les 8 résumés de référence et les 50 questions ont été créés pour ce projet. C'est un corpus volontairement simple.
 
-### Guides Utilisateur
+**XL-Sum, partie française** : articles de BBC Afrique avec leur résumé. Le jeu de données est téléchargé automatiquement depuis [Hugging Face](https://huggingface.co/datasets/csebuetnlp/xlsum). Licence CC BY-NC-SA 4.0 : usage non commercial, en citant la source (Hasan et al., 2021). Le fichier `results/resumes_xlsum.json` contient des extraits de ces articles, sous la même licence.
 
-- 🚀 **[Guide Interface Streamlit](docs/STREAMLIT_GUIDE.md)** - Utilisation de l'application
-- 📦 **[Guide Déploiement](docs/DEPLOYMENT.md)** - Installation et configuration
-- ❓ **[Guide Test RAG](COMMENT_TESTER_RAG.md)** - Tester le Question Answering
+## Résultats
 
-### Documentation Technique
+### Résumés
 
-- 🏗️ **[Architecture RAG](docs/rag_architecture.md)** - Architecture détaillée du système QA
-- 💻 **[API RAG](docs/rag_usage_guide.md)** - Utilisation programmatique
-- 📊 **[Projet Complet](docs/PROJET_COMPLET.md)** - Vue d'ensemble du projet
+ROUGE compare les mots du résumé produit à ceux du résumé de référence : 0 = rien en commun, 1 = identique.
 
-### Documentation Scientifique
+| Méthode | Abeilles (8 chapitres) R-1 / R-2 / R-L | XL-Sum (100 articles) R-1 / R-2 / R-L |
+|---|---|---|
+| Lead (baseline) | **0.379 / 0.215 / 0.331** | 0.249 / **0.095** / 0.185 |
+| TF-IDF | 0.310 / 0.092 / 0.215 | 0.215 / 0.055 / 0.136 |
+| TextRank | 0.375 / 0.184 / 0.272 | 0.228 / 0.069 / 0.165 |
+| BARThez | 0.267 / 0.102 / 0.216 | **0.267** / 0.093 / **0.205** |
 
-- 📈 **[Résultats Expérimentaux](docs/experiments.md)** - Évaluations complètes
-- 🔬 **[Comparaison Extractifs](docs/extractive_methods_comparison.md)** - Lead-3, TF-IDF, TextRank
-- 📉 **[Diagnostic mT5](docs/quality_analysis_diagnostic.md)** - Analyse problèmes mT5
-- 📚 **[Dataset XL-Sum](docs/data_card.md)** - Description du dataset
+- Sur les articles de presse, BARThez a le meilleur ROUGE-1, mais son avance sur Lead est trop petite pour être sûre : +0.018, intervalle de confiance à 95 % de -0.010 à +0.046.
+- TF-IDF est nettement moins bon que Lead sur la presse.
+- Sur les abeilles, Lead et TextRank sont presque à égalité. Avec 8 chapitres seulement, aucun écart de ROUGE-1 avec Lead n'est sûr.
+- Lead est difficile à battre, car un article ou un chapitre commence souvent par l'essentiel.
 
----
+Les longueurs (2 phrases pour les méthodes extractives, un seul petit résumé pour BARThez) ont été choisies sur la partie validation de XL-Sum, pas sur les données du tableau.
 
-## 🧪 Tests
+**Un bon score ne garantit pas un résumé vrai.** Imposer une longueur minimale à BARThez donnait un ROUGE-1 un peu meilleur en validation (0.287 au lieu de 0.275, sur 48 articles). Mais en lisant les résumés du cours, on voyait plus d'erreurs. Par exemple, BARThez écrivait que le miel « doit être donné aux bébés de moins d'un an », alors que le cours dit le contraire. Ce réglage a donc été retiré.
 
-### Lancer les Tests
+### Questions sur le cours des abeilles
 
-```bash
-# Tous les tests
-pytest tests/ -v
+| Questions | Réponse présente dans le document | Réponse absente du document |
+|---|---|---|
+| Réglage (20) | 13 / 14 bonnes réponses | 6 / 6 absences détectées |
+| **Test (30)** | **18 / 20 bonnes réponses** | **9 / 10 absences détectées** |
 
-# Tests par module
-pytest tests/test_retriever.py -v      # Retriever (13 tests)
-pytest tests/test_extractive.py -v     # Extractifs (12 tests)
-pytest tests/test_pipeline.py -v       # Pipeline (10 tests)
+Les seuils ont été réglés seulement sur les questions de réglage. Le premier passage du test donnait 17 / 20. Deux bugs ont ensuite été corrigés, sans changer les seuils : la lecture du PDF coupait une phrase en deux (le score est passé à 18 / 20), et le contrôle d'absence ne reconnaissait pas certains mots, comme « carbone » (aucun effet sur ce test).
+
+### Refaire les mesures
+
+```
+python scripts/evaluate_qa.py reglage
+python scripts/evaluate_qa.py
+python scripts/evaluate_summaries.py
+python scripts/evaluate_summaries.py xlsum
 ```
 
-**Statut :** ✅ 40+ tests passants
+La dernière commande prend 10 à 15 minutes sans carte graphique. Pour un essai rapide : `python scripts/evaluate_summaries.py xlsum 20`.
 
-### Tests d'Intégration
+### Avis des utilisateurs
 
-```bash
-# Test RAG rapide
-python scripts/demo_rag.py
+ROUGE ne dit pas si un résumé est vrai. Dans l'application, l'utilisateur peut donc noter chaque résumé de 1 à 5 :
 
-# Test complet sur Plycopie.pdf
-python scripts/test_rag_on_plycopie.py
+- **fidélité** : est-ce que tout est vrai ?
+- **couverture** : les idées importantes sont-elles là ?
+- **lisibilité** : est-ce clair et bien écrit ?
 
-# Vérifier imports Streamlit
-python scripts/test_streamlit_imports.py
+Les avis sont enregistrés dans `results/avis_utilisateurs.csv` (date, nom du document, méthode, longueur et notes, sans le texte). La page **Comparer** affiche la moyenne de chaque méthode. **Pour l'instant, il y a trop peu d'avis pour tirer une conclusion.**
+
+## Limites
+
+- **BARThez peut se tromper.** Dans le résumé long du cours, il écrit qu'une ouvrière née en été « peut vivre plusieurs mois ». Le cours dit six semaines : ce sont les ouvrières nées en automne qui vivent plusieurs mois. L'application affiche un avertissement.
+- **BARThez oublie des idées.** Sur le chapitre 4, il ne parle que des faux bourdons, pas des métiers des ouvrières.
+- **Le chat peut se tromper.** À la question « Combien d'abeilles y a-t-il dans une colonie en hiver ? », il répond « quinze kilos », qui est une quantité de miel.
+- **Le chat ne répond pas par oui ou non.** Il montre le passage le plus proche.
+- **Chaque question est indépendante.** Le chat ne comprend pas « et elle ? » après une première question.
+- **Les documents longs et complexes restent difficiles.** Les scores ci-dessus valent pour un cours simple, pas pour tous les documents.
+- **Les PDF scannés ne sont pas lus**, car ce sont des images.
+
+## Tests
+
+```
+python -m pytest
 ```
 
----
-
-## 🛠️ Technologies
-
-### NLP & ML
-
-- **Spacy** 3.7.2 - Tokenization, segmentation
-- **Transformers** 4.57.3 - mT5, CamemBERT
-- **PyTorch** 2.16.0 - Backend modèles
-- **Scikit-learn** 1.3.2 - TF-IDF, clustering
-- **NetworkX** 3.2.1 - TextRank (algorithme graphe)
-
-### Interface & Utilitaires
-
-- **Streamlit** 1.29.0 - Interface web
-- **PyMuPDF** 1.23.8 - Extraction PDF
-- **Pandas** 2.1.4 - Manipulation données
-- **Datasets** 2.19.2 - XL-Sum
-
-### Modèles
-
-- **fr_core_news_md** (Spacy) - 44 MB
-- **BARThez-OrangeSum** - ~600 MB
-- **CamemBERT-FQuAD** - 440 MB
-
----
-
-## 📈 Performances
-
-### Temps d'Exécution (Plycopie.pdf, 2,134 phrases, CPU)
-
-| Opération | Temps |
-|-----------|-------|
-| Prétraitement | ~1s |
-| Lead-3 / TF-IDF / TextRank | < 1s |
-| BARThez | 10-30s |
-| Indexation RAG | ~2s |
-| Question RAG | 1-2s |
-
-### Mémoire
-
-- **Base (sans modèles)** : ~200 MB
-- **Avec BARThez chargé** : ~1 GB
-- **Avec BARThez + CamemBERT** : ~1.5 GB
-
-**Minimum recommandé :** 4 GB RAM
-
----
-
-## 🎓 Développement
-
-### Phases du Projet
-
-1. ✅ **Preprocessing** - Extraction PDF/TXT, nettoyage, segmentation
-2. ✅ **Extractifs** - Lead-3, TF-IDF, TextRank
-3. ✅ **Évaluation Extractifs** - 1,086 articles XL-Sum
-4. ✅ **Abstractif BARThez** - Reformulation française
-5. ✅ **RAG Question Answering** - TF-IDF Retrieval + CamemBERT QA
-6. ✅ **Interface Streamlit** - Application web complète
-7. ✅ **Optimisations** - Chargement asynchrone, gestion mémoire
-
-### Contributions Techniques
-
-- **Architecture RAG complète** : TF-IDF chunking + CamemBERT isolé (subprocess)
-- **Gestion mémoire optimisée** : QA worker séparé, chargement asynchrone
-- **Migration mT5 → BARThez** : Modèle français natif, moins d'hallucinations
-- **Interface Streamlit robuste** : Gestion erreurs, feedback utilisateur clair
-- **40+ tests automatisés** : Coverage complète des modules
-- **Résolution bugs complexes** : Timeout lazy loading, incompatibilités PyTorch
-
----
-
-## 🚧 Limitations
-
-**Techniques :**
-- BARThez peut reformuler de manière conservatrice
-- RAG limité à réponses extractives courtes
-- Français uniquement
-- CPU peut être lent pour BARThez (10-30s)
-- Premier chargement QA lent (20-60s, téléchargement modèle)
-
-**Fonctionnelles :**
-- Pas d'authentification
-- Pas d'historique persistant
-- Pas de multi-documents simultanés
-
----
-
-## 🔮 Travaux Futurs
-
-**Court terme :**
-- Export PDF/Word
-- Cache persistant
-- Highlighting passages sources
-
-**Moyen terme :**
-- Export résumés (PDF, DOCX)
-- Highlighting passages sources dans PDF
-- QA multi-passages avec fusion réponses
-- Cache persistant (Redis)
-
-**Long terme :**
-- Fine-tuning BARThez sur corpus académique français
-- RAG hybride (extractif + abstractif)
-- Support multilingue (anglais, arabe)
-- Modèles distillés pour mobile
-
----
-
-## 📞 Support
-
-**Documentation complète :** Dossier `docs/`
-
-**Tests :** 
-```bash
-pytest tests/ -v
-```
-
-**Issues :** Consulter les guides de dépannage dans la documentation
-
----
-
-## ✨ Remerciements
-
-- **Datasets :** XL-Sum (csebuetnlp)
-- **Modèles :** Hugging Face (mT5, CamemBERT)
-- **Librairies :** Spacy, Transformers, Scikit-learn, Streamlit
-
----
-
-<div align="center">
-
-**📄 SmartSum - Résumé & QA pour Documents Français**
-
-[Tests](tests/) • [Application](app/)
-
-</div>
+Les tests utilisent de faux modèles pour rester rapides et fonctionner sans téléchargement.

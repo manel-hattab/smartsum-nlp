@@ -1,0 +1,2848 @@
+{
+  "corpus": "xlsum",
+  "documents": 100,
+  "scores": {
+    "Lead": {
+      "rouge1": 0.2493734425521585,
+      "rouge2": 0.09527136650865939,
+      "rougeL": 0.18489476532369534,
+      "ecart_lead_rouge1": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "TF-IDF": {
+      "rouge1": 0.21482285097859843,
+      "rouge2": 0.05467281347040778,
+      "rougeL": 0.1360161159437813,
+      "ecart_lead_rouge1": [
+        -0.03455059157356014,
+        -0.06082440556210471,
+        -0.010166309869800263
+      ]
+    },
+    "TextRank": {
+      "rouge1": 0.22819225720441047,
+      "rouge2": 0.06895770726596497,
+      "rougeL": 0.16521612756745127,
+      "ecart_lead_rouge1": [
+        -0.021181185347748106,
+        -0.04507785085404809,
+        0.000467619223863805
+      ]
+    },
+    "BARThez": {
+      "rouge1": 0.2674966777798169,
+      "rouge2": 0.09289334232024998,
+      "rougeL": 0.2054074652052867,
+      "ecart_lead_rouge1": [
+        0.018123235227658428,
+        -0.009717970676988295,
+        0.0458398820339797
+      ]
+    }
+  },
+  "details": [
+    {
+      "document": 1,
+      "reference": "Michelle Obama a lancé une attaque cinglante contre le président américain Donald Trump alors que les démocrates se préparent à couronner Joe Biden comme leur candidat à la Maison Blanche.",
+      "Lead": {
+        "resume": "Michelle Obama \"Donald Trump n'est pas le bon président pour notre pays\" , a déclaré l'ancienne première dame des États-Unis dans un message enregistré diffusé lors de la convention des démocrates.",
+        "rouge1": 0.28571428571428564,
+        "rouge2": 0.06557377049180328,
+        "rougeL": 0.15873015873015872
+      },
+      "TF-IDF": {
+        "resume": "Alors que leur inclusion a permis à l'équipe de Biden de revendiquer une large coalition, certains démocrates se sont plaints que les républicains aient utilisé un temps précieux qui aurait pu profiter à des orateurs progressistes ou à des étoiles montantes moins connues. Mercredi, son choix de vice-présidente, Mme Harris, fille de parents immigrés d'Inde et de Jamaïque, acceptera sa nomination en tant que première femme de couleur à être colistière sur un ticket présidentiel d'un grand parti.",
+        "rouge1": 0.19642857142857145,
+        "rouge2": 0.05454545454545455,
+        "rougeL": 0.10714285714285712
+      },
+      "TextRank": {
+        "resume": "Mme Obama a poursuivi : \"Donald Trump n'est pas le bon président pour notre pays. M. Kasich a soutenu M. Biden en disant \"",
+        "rouge1": 0.26415094339622636,
+        "rouge2": 0.0784313725490196,
+        "rougeL": 0.18867924528301885
+      },
+      "BARThez": {
+        "resume": "L'ancienne première dame des États-Unis, Michelle Obama, a déclaré lundi que Donald Trump \"n'est pas le bon président pour notre pays\" lors d'une convention républicaine qui s'est tenue à Mankato, dans le Minnesota.",
+        "rouge1": 0.29411764705882354,
+        "rouge2": 0.09090909090909091,
+        "rougeL": 0.17647058823529413
+      }
+    },
+    {
+      "document": 2,
+      "reference": "Les Lions Indomptables du Cameroun ont été humiliés dans leur hôtel à Bruxelles, à l'occasion du match amical disputé mercredi contre la Guinée pour non-paiement de factures à leur hôtel.",
+      "Lead": {
+        "resume": "Hugo Broos et ses joueurs après avoir battu l'Egypte 2 à 1 en finale de la CAN 2017 au Gabon (illustration) L'entraineur Hugo Bross, très en colère après la défaite des champions d'Afrique contre la Guinée (1-2), a dénoncé plusieurs dysfonctionnements dans la gestion des lions indomptables.",
+        "rouge1": 0.21686746987951808,
+        "rouge2": 0.07407407407407407,
+        "rougeL": 0.12048192771084337
+      },
+      "TF-IDF": {
+        "resume": "L'entraineur Hugo Bross, très en colère après la défaite des champions d'Afrique contre la Guinée (1-2), a dénoncé plusieurs dysfonctionnements dans la gestion des lions indomptables. Les joueurs qui préparent le match d'aujourd'hui et qui ne reçoivent pas leur repas de midi, et des gens qui sont là dans leur fauteuil pendant dix jours et qui ne foutent rien, ça on ne peut pas l'accepter\", poursuit-il.",
+        "rouge1": 0.22857142857142856,
+        "rouge2": 0.07766990291262135,
+        "rougeL": 0.11428571428571428
+      },
+      "TextRank": {
+        "resume": "Encore une fois, je trouve un manque de transparence et ce n'est pas normal. Tout avait été payé sauf ce repas le jour du match, selon Alioum Aladji, le premier vice-président de la Fecafoot",
+        "rouge1": 0.14705882352941177,
+        "rouge2": 0.030303030303030307,
+        "rougeL": 0.11764705882352941
+      },
+      "BARThez": {
+        "resume": "La fédération camerounaise de football a dénoncé un manque de transparence après la défaite des champions d'Afrique contre la Guinée.",
+        "rouge1": 0.1509433962264151,
+        "rouge2": 0.0784313725490196,
+        "rougeL": 0.11320754716981132
+      }
+    },
+    {
+      "document": 3,
+      "reference": "Liverpool a pris provisoirement la première place de la Premier League après une victoire difficile contre Crystal Palace, 4-3.",
+      "Lead": {
+        "resume": "Les joueurs de Liverpool célèbrent le but de Sadio Mané dans le temps additionnel. Deux buts de Mohamed Salah, un autre de Firmino et un dernier de Mané dans le temps additionnel ont permis à Liverpool de sortir vainqueur du match difficile contre Crystal Palace.",
+        "rouge1": 0.18461538461538463,
+        "rouge2": 0.09523809523809523,
+        "rougeL": 0.18461538461538463
+      },
+      "TF-IDF": {
+        "resume": "Deux buts de Mohamed Salah, un autre de Firmino et un dernier de Mané dans le temps additionnel ont permis à Liverpool de sortir vainqueur du match difficile contre Crystal Palace. Pour cette 23e journée, ils ont lutté pour se défaire d'une équipe qui a joué pleinement sa chance et profité de toutes les erreurs de l'arrière-garde de Liverpool.",
+        "rouge1": 0.1951219512195122,
+        "rouge2": 0.075,
+        "rougeL": 0.14634146341463414
+      },
+      "TextRank": {
+        "resume": "Pogba et ses coéquipiers sont à trois points de Chelsea, qui est en déplacement sur le terrain d'Arsenal. - 0 Manchester",
+        "rouge1": 0.04878048780487805,
+        "rouge2": 0.0,
+        "rougeL": 0.04878048780487805
+      },
+      "BARThez": {
+        "resume": "Les \"Reds\" sont toujours en course pour la Ligue des champions, après la victoire de l'équipe de Manchester City contre le rival de la cité phocéenne.",
+        "rouge1": 0.25531914893617025,
+        "rouge2": 0.044444444444444446,
+        "rougeL": 0.1702127659574468
+      }
+    },
+    {
+      "document": 4,
+      "reference": "Les dirigeants du Conseil militaire de transition ont rencontré dimanche des représentants de plusieurs partis politiques pour discuter de la désignation d'un Premier ministre et de la voie à suivre après le renversement du président Omar el-Béchir.",
+      "Lead": {
+        "resume": "Le général Abdel Fattah Abdelrahman Burhan a adopté un ton conciliant en s'adressant au peuple soudanais. Selon le porte-parole du Conseil, le général Yassir al-Ata, le but de la rencontre était de trouver un consensus sur la désignation d'un nouveau chef de gouvernement \"indépendant\" pour diriger un exécutif civil.",
+        "rouge1": 0.26086956521739135,
+        "rouge2": 0.1111111111111111,
+        "rougeL": 0.19565217391304346
+      },
+      "TF-IDF": {
+        "resume": "Lire aussi : Au Soudan, le général Awad Ibn Auf démissionne Au Soudan, le général Awad Ibn Auf démissionne Selon eux, le prochain gouvernement doit faire juger Omar el-Béchir, l'ex-président du pays, qui a été destitué jeudi par l'armée après 30 ans au pouvoir. Au Soudan, la police ménage les manifestants Coup d'État au Soudan : comment on en est arrivé là Des représentants du mouvement de protestation ont rencontré le Conseil militaire de transition pour exiger l'admission de civils au sein de cet organe.",
+        "rouge1": 0.359375,
+        "rouge2": 0.11111111111111109,
+        "rougeL": 0.140625
+      },
+      "TextRank": {
+        "resume": "Lire aussi : Au Soudan, le général Awad Ibn Auf démissionne Au Soudan, le général Awad Ibn Auf démissionne Selon eux, le prochain gouvernement doit faire juger Omar el-Béchir, l'ex-président du pays, qui a été destitué jeudi par l'armée après 30 ans au pouvoir. Pour Khalid Omar, secrétaire général du Congrès du peuple soudanais (opposition), les manifestants n'accepteront pas le maintien au pouvoir des membres du Conseil national de transition.",
+        "rouge1": 0.24778761061946902,
+        "rouge2": 0.07207207207207207,
+        "rougeL": 0.08849557522123894
+      },
+      "BARThez": {
+        "resume": "Le Conseil national de transition (CNRT) a rencontré jeudi 11 avril le président soudanais Omar el-Béchir pour discuter de la nomination d'un nouveau chef de gouvernement.",
+        "rouge1": 0.47761194029850745,
+        "rouge2": 0.2153846153846154,
+        "rougeL": 0.32835820895522383
+      }
+    },
+    {
+      "document": 5,
+      "reference": "Les logiciels de rançonnage ont rapporté plus 25 millions de dollars lors des deux précédentes années, selon Google.",
+      "Lead": {
+        "resume": "Les logiciels de rançonnage ont rapporté plus 25 millions de dollars lors des deux précédentes années, selon Google. Le géant de la recherche sur internet a créé des milliers de victimes virtuelles des logiciels de rançonnage pour les besoins d'une étude.",
+        "rouge1": 0.6,
+        "rouge2": 0.5862068965517241,
+        "rougeL": 0.6
+      },
+      "TF-IDF": {
+        "resume": "Le géant de la recherche sur internet a créé des milliers de victimes virtuelles des logiciels de rançonnage pour les besoins d'une étude. Un logiciel de rançonnage est un programme malveillant qui affecte un ordinateur puis il crypte les fichiers de manière à ce qu'ils ne puissent plus être utilisés ou lus.",
+        "rouge1": 0.19444444444444445,
+        "rouge2": 0.05714285714285715,
+        "rougeL": 0.1111111111111111
+      },
+      "TextRank": {
+        "resume": "Qu'est-ce qu'est un logiciel de rançonnage Les paiements se font souvent en Bitcoin, une monnaie virtuelle Les paiements se font souvent en Bitcoin, une monnaie virtuelle.",
+        "rouge1": 0.1276595744680851,
+        "rouge2": 0.044444444444444446,
+        "rougeL": 0.0851063829787234
+      },
+      "BARThez": {
+        "resume": "Selon une étude de Google, les logiciels de rançonnage ont rapporté plus de 25 millions de dollars en 2016.",
+        "rouge1": 0.7027027027027027,
+        "rouge2": 0.5142857142857143,
+        "rougeL": 0.5945945945945946
+      }
+    },
+    {
+      "document": 6,
+      "reference": "Souleymane Kamarate, chef du protocole du président de l'Assemblée Nationale, Guillaume Soro, a été écroué lundi à Abidjan.",
+      "Lead": {
+        "resume": "Guillaume Soro, le président de l'Assemblée Nationale s'était gardé d'intervenir officiellement sur cette affaire de cache d'armes. Il a été envoyé en prison après son audition dans le cadre de la découverte en mai dernier d'une cache d'armes lors d'une mutinerie à Bouaké, dans le centre du pays.",
+        "rouge1": 0.2972972972972973,
+        "rouge2": 0.16666666666666666,
+        "rougeL": 0.2162162162162162
+      },
+      "TF-IDF": {
+        "resume": "Il a été envoyé en prison après son audition dans le cadre de la découverte en mai dernier d'une cache d'armes lors d'une mutinerie à Bouaké, dans le centre du pays. Dimanche, ses camarades de l'Alliance des Forces Nouvelles avaient publié un communiqué dans lequel ils se réservent le droit de ''lancer des mots d'ordre afin de préserver les libertés des Ivoiriens acquises de haute lutte'', selon leur porte-parole Sekongo Félicien.",
+        "rouge1": 0.12499999999999999,
+        "rouge2": 0.0425531914893617,
+        "rougeL": 0.06249999999999999
+      },
+      "TextRank": {
+        "resume": "Guillaume Soro, le président de l'Assemblée Nationale s'était gardé d'intervenir officiellement sur cette affaire de cache d'armes. Il a été envoyé en prison après son audition dans le cadre de la découverte en mai dernier d'une cache d'armes lors d'une mutinerie à Bouaké, dans le centre du pays.",
+        "rouge1": 0.2972972972972973,
+        "rouge2": 0.16666666666666666,
+        "rougeL": 0.2162162162162162
+      },
+      "BARThez": {
+        "resume": "Le président de l'Assemblée Nationale, Guillaume Soro, a été envoyé en prison dans le cadre de la découverte d'armes lors d'une mutinerie à Bouaké.",
+        "rouge1": 0.43478260869565216,
+        "rouge2": 0.3636363636363637,
+        "rougeL": 0.43478260869565216
+      }
+    },
+    {
+      "document": 7,
+      "reference": "Il y a maintenant plus de 2,5 millions de cas confirmés de coronavirus dans 185 pays et la maladie continue de se propager. Au moins 178 000 personnes sont mortes.",
+      "Lead": {
+        "resume": "Les États-Unis comptent désormais quatre fois plus de cas confirmés que tout autre pays. Cette série de cartes et de graphiques suit la propagation du virus dans le monde depuis son apparition en Chine en décembre dernier.",
+        "rouge1": 0.2898550724637681,
+        "rouge2": 0.08955223880597014,
+        "rougeL": 0.20289855072463767
+      },
+      "TF-IDF": {
+        "resume": "Le virus, qui cause l'infection respiratoire Covid-19, a été détecté pour la première fois dans la ville de Wuhan, en Chine, fin 2019. Les États-Unis ont de loin le plus grand nombre de cas, avec plus de 825 000 infections confirmées, selon les chiffres rassemblés par l'Université Johns Hopkins.",
+        "rouge1": 0.2380952380952381,
+        "rouge2": 0.04878048780487805,
+        "rougeL": 0.14285714285714285
+      },
+      "TextRank": {
+        "resume": "Il se propage rapidement dans de nombreux pays et le nombre de morts continue d'augmenter. Les États-Unis ont également le nombre de morts le plus élevé au monde avec plus de 45 000 morts, dont près de 15 000 à New York.",
+        "rouge1": 0.3466666666666667,
+        "rouge2": 0.0547945205479452,
+        "rougeL": 0.21333333333333335
+      },
+      "BARThez": {
+        "resume": "Le virus a été détecté pour la première fois dans la ville de Wuhan, en Chine, fin 2019.",
+        "rouge1": 0.16326530612244897,
+        "rouge2": 0.0,
+        "rougeL": 0.16326530612244897
+      }
+    },
+    {
+      "document": 8,
+      "reference": "Au moins vingt-huit personnes ont été abattues par des hommes armés dans l'État de Zamfara, au nord-ouest du Nigeria, lors d'une série de raids sur plusieurs villages.",
+      "Lead": {
+        "resume": "Les villages du nord-Nigeria sont souvent victimes d'attaques Il s'agit de la dernière d'une vague d'attaques meurtrières perpétrées par des bandits armés présumés dans la région. Des centaines de personnes ont été tuées dans de telles attaques dans la région au cours de l'année écoulée, selon des groupes de défense des droits.",
+        "rouge1": 0.3820224719101123,
+        "rouge2": 0.09195402298850575,
+        "rougeL": 0.15730337078651688
+      },
+      "TF-IDF": {
+        "resume": "A lire aussi Au Nigeria, 8 morts dans l'effondrement d'un immeuble Des violences confessionnelles au Nigeria Nigeria: six policiers tués dans des violences inter-communautaires Mais certains résidents ont dit à la BBC que plus de quarante personnes ont été tuées par balles dans la série d'attaques. Selon les habitants du nord-ouest du Nigéria, les hommes armés reviennent généralement dans les forêts après avoir perpétré des attaques meurtrières contre des communautés rurales ou des voyageurs.",
+        "rouge1": 0.3272727272727273,
+        "rouge2": 0.1111111111111111,
+        "rougeL": 0.16363636363636366
+      },
+      "TextRank": {
+        "resume": "Le gouvernement de l'État affirme que vingt-huit personnes ont été tuées, sept autres blessées et de nombreux habitants ont fui lorsque les hommes armés ont attaqué leurs communautés. Un porte-parole du gouvernement a déclaré à la BBC que plusieurs villages ont été attaqués lors des dernières violences dans la région.",
+        "rouge1": 0.4047619047619047,
+        "rouge2": 0.17073170731707316,
+        "rougeL": 0.2380952380952381
+      },
+      "BARThez": {
+        "resume": "Cinq villages isolés ont été attaqués par des hommes armés dans la région de Shinkafi, dans l'État de Zamfara, ce week-end.",
+        "rouge1": 0.4814814814814815,
+        "rouge2": 0.34615384615384615,
+        "rougeL": 0.40740740740740744
+      }
+    },
+    {
+      "document": 9,
+      "reference": "Le gouvernement de l'État de Katsina, dans le nord du Nigeria, affirme que 340 élèves de l'école secondaire de Kankara ont été libérés ce jeudi soir.",
+      "Lead": {
+        "resume": "Policiers à l'école de Kankara. Le secrétaire du gouvernement de l'État, Alhaji Mustapha Inuwa, l'a confirmé à la BBC, en déclarant que des enfants étaient transportés à Katsina depuis Tsafe, la ville voisine de l'État de Zamfara et sont attendus aux petites heures du matin.",
+        "rouge1": 0.36363636363636365,
+        "rouge2": 0.18666666666666668,
+        "rougeL": 0.23376623376623376
+      },
+      "TF-IDF": {
+        "resume": "Le secrétaire du gouvernement de l'État, Alhaji Mustapha Inuwa, l'a confirmé à la BBC, en déclarant que des enfants étaient transportés à Katsina depuis Tsafe, la ville voisine de l'État de Zamfara et sont attendus aux petites heures du matin. M. Labaran a ajouté que la vidéo censée provenir de Boko Haram était authentique en ce qui concerne les images des garçons, mais que le message du chef de Boko Haram, Abubakar Shekau, n'était pas de lui, mais de quelqu'un qui l'imitait.",
+        "rouge1": 0.2413793103448276,
+        "rouge2": 0.08771929824561403,
+        "rougeL": 0.17241379310344826
+      },
+      "TextRank": {
+        "resume": "Quatre jours plus tard, le chef du Boko Haram, Abubakar Shekau, a revendiqué l'enlèvement des enfants. M. Labaran a ajouté que la vidéo censée provenir de Boko Haram était authentique en ce qui concerne les images des garçons, mais que le message du chef de Boko Haram, Abubakar Shekau, n'était pas de lui, mais de quelqu'un qui l'imitait.",
+        "rouge1": 0.24444444444444446,
+        "rouge2": 0.0,
+        "rougeL": 0.15555555555555556
+      },
+      "BARThez": {
+        "resume": "Le gouvernement de l'État de Katsina, dans le nord-est du pays, a annoncé jeudi soir que des enfants étaient emmenés à l'école, après l'enlèvement d'environ 400 garçons par des hommes armés.",
+        "rouge1": 0.5,
+        "rouge2": 0.3548387096774193,
+        "rougeL": 0.43750000000000006
+      }
+    },
+    {
+      "document": 10,
+      "reference": "Microsoft enquêtait sur son cofondateur Bill Gates à propos d'une liaison vieille de 20 ans, peu avant qu'il ne quitte le conseil d'administration de la société l'année dernière.",
+      "Lead": {
+        "resume": "Le géant de la technologie a confirmé qu'il avait lancé une enquête après que des préoccupations ont été signalées concernant son comportement. L'entreprise annonce avoir mené une enquête avec un cabinet d'avocats et apporté son soutien à l'employé qui a déposé la plainte.",
+        "rouge1": 0.25316455696202533,
+        "rouge2": 0.05194805194805195,
+        "rougeL": 0.12658227848101267
+      },
+      "TF-IDF": {
+        "resume": "Dans un message publié sur LinkedIn en mars de l'année dernière, M. Gates a déclaré qu'il avait pris cette décision afin de pouvoir consacrer plus de temps à ses activités caritatives avec la Fondation Bill & Melinda Gates. Le couple a consacré des milliards de dollars à des causes caritatives dans le monde entier et a promis de continuer à travailler ensemble au sein de la fondation une fois leur divorce prononcé.",
+        "rouge1": 0.26666666666666666,
+        "rouge2": 0.07766990291262135,
+        "rougeL": 0.13333333333333333
+      },
+      "TextRank": {
+        "resume": "Un porte-parole de M. Gates a nie que sa décision de se retirer avait un rapport avec l'enquête. Dans un message publié sur LinkedIn en mars de l'année dernière, M. Gates a déclaré qu'il avait pris cette décision afin de pouvoir consacrer plus de temps à ses activités caritatives avec la Fondation Bill & Melinda Gates.",
+        "rouge1": 0.26373626373626374,
+        "rouge2": 0.06741573033707866,
+        "rougeL": 0.13186813186813187
+      },
+      "BARThez": {
+        "resume": "Bill et Melinda Gates ont annoncé lundi qu'ils allaient divorcer après 27 ans de mariage. Cette décision a été prise trois mois après sa réélection.",
+        "rouge1": 0.1724137931034483,
+        "rouge2": 0.0,
+        "rougeL": 0.13793103448275862
+      }
+    },
+    {
+      "document": 11,
+      "reference": "Le député ougandais Bobi Wine a été libéré sous caution après deux semaines de détention.",
+      "Lead": {
+        "resume": "Les partisans de Bobi Wine ont appelé à sa kibération La star ougandaise et député Bobi Wine ainsi que son colistier Kassiano Wadri ont été libérés sous caution par un tribunal de la ville de Gulu, dans le nord du pays. Le tribunal a estimé qu'il n'y avait aucun risque que les deux hommes puissent s'enfuir.",
+        "rouge1": 0.27027027027027023,
+        "rouge2": 0.05555555555555555,
+        "rougeL": 0.18918918918918917
+      },
+      "TF-IDF": {
+        "resume": "Les partisans de Bobi Wine ont appelé à sa kibération La star ougandaise et député Bobi Wine ainsi que son colistier Kassiano Wadri ont été libérés sous caution par un tribunal de la ville de Gulu, dans le nord du pays. Cependant Kassiano Wadri, qui est le député élu d'Arua est interdit de séjourner dans la circonscription pour une période de trois mois sauf pour des \"circonstances exceptionnelles\" et sous réserve d'une décision de la justice.",
+        "rouge1": 0.17204301075268819,
+        "rouge2": 0.06593406593406594,
+        "rougeL": 0.15053763440860216
+      },
+      "TextRank": {
+        "resume": "Bobi lire aussi :Bobi Wine engage un avocat international A lire aussi :La torture de Bobi Wine",
+        "rouge1": 0.25,
+        "rouge2": 0.06666666666666667,
+        "rougeL": 0.25
+      },
+      "BARThez": {
+        "resume": "La star ougandaise et son colistier ont été libérés sous caution par un tribunal de la ville de Gulu, dans le nord du pays.",
+        "rouge1": 0.25641025641025644,
+        "rouge2": 0.05405405405405405,
+        "rougeL": 0.2051282051282051
+      }
+    },
+    {
+      "document": 12,
+      "reference": "Rihanna aurait refusé de jouer en première partie du spectacle du Super Bowl à la mi-temps afin de soutenir Colin Kaepernick.",
+      "Lead": {
+        "resume": "En soutien à Kaepernick, Rihanna ne chantera pas au Super Bowl Le quarterback de 30 ans a été le premier joueur à s'agenouiller lors de l'hymne national américain. Il a ainsi lancé un mouvement de boycott de l'hymne américain en 2016 pour dénoncer les violences policières visant la population noire.",
+        "rouge1": 0.24,
+        "rouge2": 0.027397260273972605,
+        "rougeL": 0.13333333333333336
+      },
+      "TF-IDF": {
+        "resume": "En soutien à Kaepernick, Rihanna ne chantera pas au Super Bowl Le quarterback de 30 ans a été le premier joueur à s'agenouiller lors de l'hymne national américain. Il a ainsi lancé un mouvement de boycott de l'hymne américain en 2016 pour dénoncer les violences policières visant la population noire.",
+        "rouge1": 0.24,
+        "rouge2": 0.027397260273972605,
+        "rougeL": 0.13333333333333336
+      },
+      "TextRank": {
+        "resume": "En soutien à Kaepernick, Rihanna ne chantera pas au Super Bowl Le quarterback de 30 ans a été le premier joueur à s'agenouiller lors de l'hymne national américain. Il a ainsi lancé un mouvement de boycott de l'hymne américain en 2016 pour dénoncer les violences policières visant la population noire.",
+        "rouge1": 0.24,
+        "rouge2": 0.027397260273972605,
+        "rougeL": 0.13333333333333336
+      },
+      "BARThez": {
+        "resume": "La star américaine du football américain Colin Kaepernick, qui s'est engagé contre les violences policières, ne participera pas au prochain match de football américain prévu le 3 février prochain.",
+        "rouge1": 0.1923076923076923,
+        "rouge2": 0.04,
+        "rougeL": 0.11538461538461538
+      }
+    },
+    {
+      "document": 13,
+      "reference": "Une étude médicale menée en Australie et aux Etats-Unis déconseille la prise quotidienne d'aspirine aux personnes âgées de plus de 70 ans et bien portantes.",
+      "Lead": {
+        "resume": "L'automédication à l'aspirine, largement répandue, est dangereuse, selon les médecins. L'étude prouve que l'aspirine présente des avantages pour les personnes ayant subi une crise cardiaque ou un accident vasculaire cérébral.",
+        "rouge1": 0.13114754098360654,
+        "rouge2": 0.0,
+        "rougeL": 0.09836065573770492
+      },
+      "TF-IDF": {
+        "resume": "De ce constat, le professeur John McNeil, de l'Université Monash, en Australie, donne l'explication suivante : \"Des millions de personnes âgées et en bonne santé (...) qui prennent de l'aspirine à faible dose, sans raison médicale, le seraient en train de faire inutilement, car l'étude n'a montré aucun avantage global pour compenser le risque de saignement. A lire aussi : Une femme sauvée d'un AVC par un appel vidéo L'étude a également révélé une hausse du nombre de décès causés par le cancer, même si les chercheurs pensent que cela nécessite encore des recherches plus approfondies, car allant à l'encontre des découvertes actuelles dans ce domaine.",
+        "rouge1": 0.18840579710144928,
+        "rouge2": 0.02941176470588235,
+        "rougeL": 0.08695652173913043
+      },
+      "TextRank": {
+        "resume": "Les médecins rappellent que l'aspirine est souvent prescrite après une crise cardiaque ou un accident vasculaire cérébral parce qu'elle agit sur le sang, réduisant les risques d'une nouvelle crise. A lire aussi :Un régime \"pour vivre plus longtemps\" Mais ces recommandations ne concernent pas les personnes qui prennent de l'aspirine en raison d'une crise cardiaque ou d'un accident vasculaire cérébral, précisent les auteurs de l'étude.",
+        "rouge1": 0.18181818181818182,
+        "rouge2": 0.0,
+        "rougeL": 0.10101010101010101
+      },
+      "BARThez": {
+        "resume": "L'étude publiée dans \"The New England Journal of Medicine\" montre que les pilules n'ont pas permis de réduire le risque de problèmes cardiaques. Au contraire, ils ont augmenté le nombre de saignements d'estomac chez les sujets étudiés.",
+        "rouge1": 0.11940298507462688,
+        "rouge2": 0.0,
+        "rougeL": 0.08955223880597014
+      }
+    },
+    {
+      "document": 14,
+      "reference": "L'huile de coco a longtemps été, et continue d'être, une alliée beauté naturelle pour la peau, les cheveux et les dents.",
+      "Lead": {
+        "resume": "Les ventes de cette huile sont en hausse, propulsées par les commentaires de célébrités qui affirment qu'en boisson, l'huile de coco peut guérir de tout, de la mauvaise haleine aux troubles digestifs. Selon ses dires, l'actrice Angelina Jolie-Pitt en consommerait même une cuillerée à soupe avec son petit-déjeuner presque tous les matins.",
+        "rouge1": 0.19999999999999998,
+        "rouge2": 0.07692307692307691,
+        "rougeL": 0.15
+      },
+      "TF-IDF": {
+        "resume": "Les ventes de cette huile sont en hausse, propulsées par les commentaires de célébrités qui affirment qu'en boisson, l'huile de coco peut guérir de tout, de la mauvaise haleine aux troubles digestifs. Voici ses résultats : À première vue, cela suggérerait que les personnes qui consomment de l'huile de noix de coco ont effectivement réduit leur risque de développer une maladie cardiaque ou un accident vasculaire cérébral.",
+        "rouge1": 0.17391304347826086,
+        "rouge2": 0.06666666666666667,
+        "rougeL": 0.13043478260869565
+      },
+      "TextRank": {
+        "resume": "Néanmoins, les allégations relatives aux bienfaits autour de l'huile de coco sont traitées avec beaucoup de scepticisme par les scientifiques. Le LDL est connu sous le nom de «mauvais cholestérol» parce que les niveaux élevés sont liés à un risque accru de maladie cardiaque.",
+        "rouge1": 0.1764705882352941,
+        "rouge2": 0.0909090909090909,
+        "rougeL": 0.1764705882352941
+      },
+      "BARThez": {
+        "resume": "L'huile de noix de coco est considérée par la communauté scientifique comme une graisse malsaine. Elle est très riche en graisses saturées, bien plus que le beurre (51 %) ou le saindoux (39 %).",
+        "rouge1": 0.21428571428571427,
+        "rouge2": 0.1111111111111111,
+        "rougeL": 0.17857142857142858
+      }
+    },
+    {
+      "document": 15,
+      "reference": "Les ventes de poisson frais au Kenya ont augmenté alors que les importations en provenance de Chine ont chuté en raison de la pandémie de coronavirus.",
+      "Lead": {
+        "resume": "Les vendeurs de Dunga Beach, sur les rives du lac Victoria, font état d'une hausse des ventes d'environ 40 % en deux semaines. \"Les pêcheurs ont vraiment retrouvé le sourire dans la région du lac Victoria car nous recevons plus d'acheteur.",
+        "rouge1": 0.2028985507246377,
+        "rouge2": 0.0,
+        "rougeL": 0.1739130434782609
+      },
+      "TF-IDF": {
+        "resume": "Dunga est vraiment très fréquentée par les habitants de Kisumu qui viennent acheter du poisson frais car les gens craignent les boîtes de poisson chinoises à cause du coronavirus\", explique Maurice Misodhi, pêcheur et responsable de l'unité de gestion de Dunga Beach. Le poisson venu de Chine représentait autrefois environ 50 % du marché, mais cette part a chuté depuis que les importations ont cessé en novembre et que l'épidémie de virus s'est ensuite installée.",
+        "rouge1": 0.29126213592233013,
+        "rouge2": 0.099009900990099,
+        "rougeL": 0.19417475728155337
+      },
+      "TextRank": {
+        "resume": "Caroline Ochieng, une vendeuse de poisson, dit qu'elle a du mal à faire un bénéfice décent parce que le poisson chinois est moins cher que le poisson du lac local. Il est à craindre que les pêcheurs locaux ne puissent pas répondre à la nouvelle demande de poisson frais.",
+        "rouge1": 0.18421052631578946,
+        "rouge2": 0.08108108108108107,
+        "rougeL": 0.15789473684210525
+      },
+      "BARThez": {
+        "resume": "Les pêcheurs locaux tirent le meilleur parti de l'essor de leur commerce en pleine crise sanitaire.",
+        "rouge1": 0.186046511627907,
+        "rouge2": 0.0,
+        "rougeL": 0.186046511627907
+      }
+    },
+    {
+      "document": 16,
+      "reference": "Une mère a représenté sa fille dans un livre d'images sur l'identité, l'amour et l'acceptation car durant son enfance, elle avait du mal à trouver des enfants noirs dans les livres.",
+      "Lead": {
+        "resume": "Vese Aghoghovbia Wolu déclare qu'elle ne voulait pas que sa fille ait l'expérience qu'elle avait avec les livres.",
+        "rouge1": 0.25,
+        "rouge2": 0.11111111111111112,
+        "rougeL": 0.25
+      },
+      "TF-IDF": {
+        "resume": "La Civilisation noire exposée à Dakar En 2018, les chiffres du Centre for Literacy in Primary Education (CLPE) ont montré que sur les 9115 livres pour enfants publiés au cours des 12 derniers mois, 4 % seulement mettaient en vedette des personnages noirs et des minorités ethniques (BAME). Le livre montre Philly avec des enfants de différents milieux dans des illustrations d'Irene Omiunu N'ayant jamais écrit de livre, Aghoghovbia Wolu expliqué que l'inspiration lui est venu un jour au réveil quand elle s'est regardée dans le miroir et qu'elle a réalisé qu'elle était unique, de ses cheveux frisés à ses jambes fortes.",
+        "rouge1": 0.23943661971830987,
+        "rouge2": 0.014285714285714287,
+        "rougeL": 0.08450704225352113
+      },
+      "TextRank": {
+        "resume": "Wolu déclare qu'elle ne voulait pas que sa fille ait l'expérience qu'elle avait avec les livres. \"Je voulais qu'elle se voie dans les livres comme elle méritait d'être appréciée pour ce qu'elle est\", a précisé Vese Aghoghovbia Wolu.",
+        "rouge1": 0.2531645569620253,
+        "rouge2": 0.1038961038961039,
+        "rougeL": 0.20253164556962025
+      },
+      "BARThez": {
+        "resume": "Un ingénieur agréé de Buckhurst Hill, dans l'Essex, a publié un livre pour enfants présentant des personnages noirs et des minorités ethniques.",
+        "rouge1": 0.3103448275862069,
+        "rouge2": 0.03571428571428571,
+        "rougeL": 0.17241379310344826
+      }
+    },
+    {
+      "document": 17,
+      "reference": "Plusieurs dizaines de personnes dont des fonctionnaires et des opérateurs économiques sont convoquées à la police. Ces personnes pourraient être impliquées dans une vaste affaire de corruption.",
+      "Lead": {
+        "resume": "Manifestation contre la corruption à Nairobi en 2016 Le directeur des enquêtes criminelles du Kenya, George Kinoti, a annoncé ce dimanche la convocation de plus de quarante personnes présumées coupables de malversations financières.",
+        "rouge1": 0.23333333333333334,
+        "rouge2": 0.0,
+        "rougeL": 0.13333333333333333
+      },
+      "TF-IDF": {
+        "resume": "Le directeur des enquêtes criminelles du Kenya, George Kinoti, a annoncé ce dimanche la convocation de plus de quarante personnes présumées coupables de malversations financières. Aux dires des observateurs, malgré les bonnes dispositions du président Uhuru Kenyatta, de sévir contre la corruption, la pratique continue dans toutes les couches de la société.",
+        "rouge1": 0.20253164556962028,
+        "rouge2": 0.0,
+        "rougeL": 0.15189873417721517
+      },
+      "TextRank": {
+        "resume": "Le directeur des enquêtes criminelles du Kenya, George Kinoti, a annoncé ce dimanche la convocation de plus de quarante personnes présumées coupables de malversations financières. Selon George Kinoti, elles ont été convoquées en relation avec ce qu'il a qualifié de ''vol massif de fonds publics''.",
+        "rouge1": 0.16438356164383558,
+        "rouge2": 0.0,
+        "rougeL": 0.1095890410958904
+      },
+      "BARThez": {
+        "resume": "Le directeur des enquêtes criminelles du Kenya, George Kinoti, a annoncé la convocation de plus de quarante personnes pour des malversations financières.",
+        "rouge1": 0.24489795918367346,
+        "rouge2": 0.0,
+        "rougeL": 0.12244897959183673
+      }
+    },
+    {
+      "document": 18,
+      "reference": "Deux semaines après la prestation de serment de l'ancien gouvernement, un \"réaménagement\" vient de s'opérer.",
+      "Lead": {
+        "resume": "Le Premier ministre et Chef du gouvernement Gabonais, Julien Nkoghe Bekale Le gouvernement gabonais a été remanié mercredi avec, en particulier, un changement à la tête du ministère de la Défense.",
+        "rouge1": 0.16666666666666666,
+        "rouge2": 0.0,
+        "rougeL": 0.125
+      },
+      "TF-IDF": {
+        "resume": "Etienne Massard Kabinda, cacique du clan Bongo en poste depuis 2016 après avoir été Secrétaire général de la présidence, est remplacé par la maire de Libreville, Rose Christiane Ossouka . Victime d'un accident cardio-vasculaire (AVC) le 24 octobre en Arabie saoudite, le président gabonais poursuit sa convalescence au Maroc après plusieurs semaines passées à l'hôpital de Ryad.",
+        "rouge1": 0.21052631578947367,
+        "rouge2": 0.0,
+        "rougeL": 0.13157894736842105
+      },
+      "TextRank": {
+        "resume": "Le Premier ministre et Chef du gouvernement Gabonais, Julien Nkoghe Bekale Le gouvernement gabonais prête serment devant Ali Bongo",
+        "rouge1": 0.1111111111111111,
+        "rouge2": 0.0,
+        "rougeL": 0.05555555555555555
+      },
+      "BARThez": {
+        "resume": "Le gouvernement gabonais a été remanié mercredi avec, en particulier, un changement à la tête du ministère de la Défense, un mois environ après la prestation de serment de l'ancien président, Ali Bongo Ondimba.",
+        "rouge1": 0.4230769230769231,
+        "rouge2": 0.28,
+        "rougeL": 0.3076923076923077
+      }
+    },
+    {
+      "document": 19,
+      "reference": "La magistrature kényane s'est indignée des \"menaces voilées\" formulées par le président Uhuru Kenyatta contre les juges de la Cour suprême.",
+      "Lead": {
+        "resume": "Les membres de la Cour suprême du Kenya qui ont statué vendredi sur l'annulation de la présidentielle du 8 août dernier L'Association des juges et magistrats du Kenya (KMJA) \"s'insurge contre les remarques\" de M. Kenyatta, \"qui ont eu pour effet de dénigrer les juges de la Cour Suprême\", a affirmé samedi soir Bryan Khaemba, secrétaire général de cette association.",
+        "rouge1": 0.2588235294117647,
+        "rouge2": 0.14457831325301204,
+        "rougeL": 0.21176470588235294
+      },
+      "TF-IDF": {
+        "resume": "L'Association des juges et magistrats du Kenya (KMJA) \"s'insurge contre les remarques\" de M. Kenyatta, \"qui ont eu pour effet de dénigrer les juges de la Cour Suprême\", a affirmé samedi soir Bryan Khaemba, secrétaire général de cette association. Après avoir dans un premier temps adopté un ton conciliant face au verdict rendu vendredi par la Cour suprême, le chef de l'Etat a rapidement durci le ton.",
+        "rouge1": 0.28260869565217395,
+        "rouge2": 0.13333333333333333,
+        "rougeL": 0.17391304347826086
+      },
+      "TextRank": {
+        "resume": "Les membres de la Cour suprême du Kenya qui ont statué vendredi sur l'annulation de la présidentielle du 8 août dernier Lors d'un rassemblement impromptu vendredi après-midi avec des partisans à Nairobi, il a d'abord qualifié les juges de la Cour suprême d'\"escrocs\".",
+        "rouge1": 0.2285714285714286,
+        "rouge2": 0.14705882352941177,
+        "rougeL": 0.2285714285714286
+      },
+      "BARThez": {
+        "resume": "Le président kényans Kenyatta s'est attiré les foudres de l'Association des juges et magistrats du Kenya, qui l'accuse d'avoir qualifié les juges de la Cour suprême d'\"escrocs\".",
+        "rouge1": 0.4444444444444444,
+        "rouge2": 0.2692307692307692,
+        "rougeL": 0.3333333333333333
+      }
+    },
+    {
+      "document": 20,
+      "reference": "Nike assigne en justice le collectif artistique MSCHF de Brooklyn pour une paire controversée de \"Satan Shoes\" dont les semelles contiennent une goutte de vrai sang humain.",
+      "Lead": {
+        "resume": "Les chaussures, d'une valeur de 1 018 dollars, sur lesquelles figurent une croix inversée, un pentagramme et les mots \"Luc 10:18\", ont été fabriquées à partir de Nike Air Max",
+        "rouge1": 0.20338983050847456,
+        "rouge2": 0.0,
+        "rougeL": 0.13559322033898305
+      },
+      "TF-IDF": {
+        "resume": "Chaque chaussure est dotée d'une semelle à bulles d'air signature de Nike, contenant 60 centimètres cubes d'encre rouge et une seule goutte de sang humain, donnée par les membres du collectif artistique. \"En fait, il existe déjà des preuves d'une confusion et d'une dilution importantes sur le marché, notamment des appels au boycott de Nike en réponse au lancement des Satan Shoes de MSCHF, fondés sur la croyance erronée que Nike a autorisé ou approuvé ce produit.",
+        "rouge1": 0.3119266055045872,
+        "rouge2": 0.07476635514018692,
+        "rougeL": 0.14678899082568808
+      },
+      "TextRank": {
+        "resume": "MSCHF a sorti 666 paires de chaussures lundi en collaboration avec le rappeur Lil Nas X et affirme qu'elles ont été vendues en moins d'une minute. Les chaussures Satan de Lil Nas X et MSCHF ont été vendues en moins d'une minute lundi.",
+        "rouge1": 0.2465753424657534,
+        "rouge2": 0.0,
+        "rougeL": 0.13698630136986303
+      },
+      "BARThez": {
+        "resume": "MSCHF a vendu 666 paires de chaussures, fabriquées à partir de Nike Air Max 97 modifiées. La marque affirme qu'il y a violation de marque déposée.",
+        "rouge1": 0.18518518518518517,
+        "rouge2": 0.0,
+        "rougeL": 0.14814814814814814
+      }
+    },
+    {
+      "document": 21,
+      "reference": "Les scientifiques affirment avoir découvert pourquoi certains légumes, notamment le chou, le brocoli et le chou-fleur peuvent réduire le risque de cancer du côlon.",
+      "Lead": {
+        "resume": "Ces légumes crucifères sont bons pour l'intestin. Cela n'a jamais été mis en doute, mais une explication détaillée n'a pourtant jamais été donnée.",
+        "rouge1": 0.0392156862745098,
+        "rouge2": 0.0,
+        "rougeL": 0.0392156862745098
+      },
+      "TF-IDF": {
+        "resume": "L'étude a montré que les régimes riches en indole-3-carbinol protégeaient les souris du cancer, même celles dont les gènes les exposaient à un risque très élevé de la maladie. Avec cette étude, nous avons les mécanismes moléculaires sur le fonctionnement de ce système \", déclare-t-elle à la BBC Selon le Professeur Tim Key, de Cancer Research UK, cette étude chez la souris suggère que ce n'est pas seulement la fibre contenue dans les légumes comme le brocoli et le chou qui aident à réduire le risque de cancer de l'intestin, mais aussi des molécules présentes dans ces légumes.",
+        "rouge1": 0.21705426356589147,
+        "rouge2": 0.12598425196850394,
+        "rougeL": 0.18604651162790697
+      },
+      "TextRank": {
+        "resume": "Research UK a déclaré qu'il y avait beaucoup de raisons de manger plus de légumes. Avec cette étude, nous avons les mécanismes moléculaires sur le fonctionnement de ce système \", déclare-t-elle à la BBC Selon le Professeur Tim Key, de Cancer Research UK, cette étude chez la souris suggère que ce n'est pas seulement la fibre contenue dans les légumes comme le brocoli et le chou qui aident à réduire le risque de cancer de l'intestin, mais aussi des molécules présentes dans ces légumes.",
+        "rouge1": 0.23008849557522126,
+        "rouge2": 0.14414414414414414,
+        "rougeL": 0.21238938053097342
+      },
+      "BARThez": {
+        "resume": "Selon une étude publiée dans la revue Immunity, les légumes riches en indole-3-carbinol protégeaient les souris du cancer.",
+        "rouge1": 0.17777777777777778,
+        "rouge2": 0.0,
+        "rougeL": 0.1333333333333333
+      }
+    },
+    {
+      "document": 22,
+      "reference": "Un nouveau vaccin appliqué à des singes leur a permis de développer une immunité \"à long terme\" au virus Ebola, ce qui suscite de l’espoir sur son application aux êtres humains, selon des chercheurs américains.",
+      "Lead": {
+        "resume": "La recherche de vaccins contre la fièvre Ebola se poursuit dans le monde médical. Une injection du vaccin, basé sur un virus du rhume des chimpanzés et administrée à des macaques, leur a procuré \"une protection complète à court terme et partielle à long terme\" contre Ebola, déclarent les auteurs de cette étude publiée dans la revue Nature Medicine.",
+        "rouge1": 0.33684210526315794,
+        "rouge2": 0.08602150537634408,
+        "rougeL": 0.23157894736842105
+      },
+      "TF-IDF": {
+        "resume": "Une injection du vaccin, basé sur un virus du rhume des chimpanzés et administrée à des macaques, leur a procuré \"une protection complète à court terme et partielle à long terme\" contre Ebola, déclarent les auteurs de cette étude publiée dans la revue Nature Medicine. L’immunité développée par les singes peut avoir une durée de vie de 10 mois, selon les National Institutes of Health (NIH), un groupe d’instituts gouvernementaux de recherche médicale et biomédicale, aux Etats-Unis.",
+        "rouge1": 0.3620689655172414,
+        "rouge2": 0.07017543859649122,
+        "rougeL": 0.22413793103448273
+      },
+      "TextRank": {
+        "resume": "La recherche de vaccins contre la fièvre Ebola se poursuit dans le monde médical. L’immunité développée par les singes peut avoir une durée de vie de 10 mois, selon les National Institutes of Health (NIH), un groupe d’instituts gouvernementaux de recherche médicale et biomédicale, aux Etats-Unis.",
+        "rouge1": 0.23529411764705882,
+        "rouge2": 0.0,
+        "rougeL": 0.09411764705882353
+      },
+      "BARThez": {
+        "resume": "L'immunité développée par les singes peut avoir une durée de vie de 10 mois selon une étude publiée dans la revue Nature Medicine.",
+        "rouge1": 0.2333333333333333,
+        "rouge2": 0.0,
+        "rougeL": 0.13333333333333333
+      }
+    },
+    {
+      "document": 23,
+      "reference": "Un jeune garçon d'origine suédoise a décidé d'adopter la culture des Masaï, une communauté de nomade en Tanzanie.",
+      "Lead": {
+        "resume": "Oscar, un jeune garçon suédois a décidé d'adopter la culture Maasaï Ce jeune garçon de 11 ans fait la fierté de sa famille et de sa communauté. Mais son choix a également attiré des critiques.",
+        "rouge1": 0.42857142857142855,
+        "rouge2": 0.25925925925925924,
+        "rougeL": 0.35714285714285715
+      },
+      "TF-IDF": {
+        "resume": "Sa mère travaillait pour une organisation caritative qui aide les enfants de la rue quand elle a rencontré Daudi Magwaya, à l'époque chargé de sa sécurité. Oscar et sa famille vivent à Dar Es Salaam Le jeune garçon a beaucoup d'amis mais il ajoute que beaucoup de personnes surtout de la communauté Masaï le critique souvent.",
+        "rouge1": 0.23076923076923075,
+        "rouge2": 0.02631578947368421,
+        "rougeL": 0.15384615384615385
+      },
+      "TextRank": {
+        "resume": "Oscar, un jeune garçon suédois a décidé d'adopter la culture Maasaï Ce jeune garçon de 11 ans fait la fierté de sa famille et de sa communauté. Oscar et sa famille vivent à Dar Es Salaam Le jeune garçon a beaucoup d'amis mais il ajoute que beaucoup de personnes surtout de la communauté Masaï le critique souvent.",
+        "rouge1": 0.3291139240506329,
+        "rouge2": 0.1818181818181818,
+        "rougeL": 0.2784810126582279
+      },
+      "BARThez": {
+        "resume": "A lire aussi: Au Kenya, des \"J.O\" Masai pour sauver le lion.",
+        "rouge1": 0.12121212121212123,
+        "rouge2": 0.0,
+        "rougeL": 0.12121212121212123
+      }
+    },
+    {
+      "document": 24,
+      "reference": "La petite fille de l'empereur du Japon a choisi de renoncer à son statut royal en annonçant ses fiançailles avec un roturier.",
+      "Lead": {
+        "resume": "La princesse Mako avec son père La princesse Mako, petite fille de l'empereur du Japon, a annoncé dimanche ses fiançailles avec Kei Komuro, jeune avocat rencontré à l'université.",
+        "rouge1": 0.5283018867924527,
+        "rouge2": 0.35294117647058826,
+        "rougeL": 0.4528301886792453
+      },
+      "TF-IDF": {
+        "resume": "La princesse Mako, petite fille de l'empereur du Japon, a annoncé dimanche ses fiançailles avec Kei Komuro, jeune avocat rencontré à l'université. Mako, 25 ans, s'est déclarée \"vraiment heureuse\" et a dit être \"consciente depuis l'enfance de devoir quitter tout statut royal dès le mariage\".",
+        "rouge1": 0.4444444444444445,
+        "rouge2": 0.28571428571428575,
+        "rougeL": 0.3333333333333333
+      },
+      "TextRank": {
+        "resume": "La princesse Mako avec son père Selon les termes d'une loi qui ne s'applique qu'aux femmes, son mariage l'exclura de la famille impériale.",
+        "rouge1": 0.19999999999999998,
+        "rouge2": 0.0,
+        "rougeL": 0.12
+      },
+      "BARThez": {
+        "resume": "La princesse Mako, petite fille de l'empereur du Japon, a annoncé dimanche ses fiançailles avec un jeune avocat rencontré à l'université.",
+        "rouge1": 0.6086956521739131,
+        "rouge2": 0.45454545454545453,
+        "rougeL": 0.5652173913043478
+      }
+    },
+    {
+      "document": 25,
+      "reference": "En Afrique du Sud, les corps des cinq mineurs portés disparus à la suite de l'effondrement partiel la semaine dernière d'une mine d'or ont été retrouvés morts jeudi.",
+      "Lead": {
+        "resume": "Le 25 août, un petit séisme avait provoqué l'effondrement d'une partie de la mine de Kusasalethu près de Carletonville, à 80 km au sud-ouest de Johannesburg. \"Les corps de tous les employés qui étaient piégés sous terre ont été retrouvés\", a affirmé la compagnie Harmony Gold dans un communiqué.",
+        "rouge1": 0.36144578313253006,
+        "rouge2": 0.12345679012345677,
+        "rougeL": 0.1927710843373494
+      },
+      "TF-IDF": {
+        "resume": "Le 25 août, un petit séisme avait provoqué l'effondrement d'une partie de la mine de Kusasalethu près de Carletonville, à 80 km au sud-ouest de Johannesburg. L'ex-ministre guinéen Mahmoud Thiam écope de 7 ans Ghana : 17 mineurs recherchés Les équipes de secours ont ramené à la surface ce week-end deux premiers corps et ont finalement trouvé cette semaine les trois autres mineurs morts.",
+        "rouge1": 0.31999999999999995,
+        "rouge2": 0.06122448979591837,
+        "rougeL": 0.13999999999999999
+      },
+      "TextRank": {
+        "resume": "Le 25 août, un petit séisme avait provoqué l'effondrement d'une partie de la mine de Kusasalethu près de Carletonville, à 80 km au sud-ouest de Johannesburg. Le 25 août, un petit séisme avait provoqué l'effondrement d'une partie de la mine de Kusasalethu près de Carletonville, à 80 km au sud-ouest de Johannesburg.",
+        "rouge1": 0.24719101123595505,
+        "rouge2": 0.04597701149425287,
+        "rougeL": 0.15730337078651688
+      },
+      "BARThez": {
+        "resume": "Les corps de tous les employés piégés sous terre ont été retrouvés, a annoncé la compagnie minière Harmony Gold.",
+        "rouge1": 0.28,
+        "rouge2": 0.125,
+        "rougeL": 0.24000000000000002
+      }
+    },
+    {
+      "document": 26,
+      "reference": "Une équipe de scientifiques a repéré une étoile des plus spéciales, l'étoile la plus éloignée jamais détectée.",
+      "Lead": {
+        "resume": "Icare est jusqu'à un million de fois plus lumineuses et environ deux fois plus chaudes que le soleil Cette \"supergéante\" bleue se situe à neuf milliards d'années",
+        "rouge1": 0.1276595744680851,
+        "rouge2": 0.0,
+        "rougeL": 0.1276595744680851
+      },
+      "TF-IDF": {
+        "resume": "L'étoile s'appelle officiellement MACS J1149 Lensed Star-1 (LS1) mais entre eux, les scientifiques l'on nommée Icare, d'après l'ancienne figure mythologique grecque du même nom. L'étoile la plus éloignée jamais observée 9 milliards d'années-lumière de la Terre 1 million de fois + lumineuse 2 fois + chaude que le soleil 11 000-14 000 degrés Celsius",
+        "rouge1": 0.22500000000000003,
+        "rouge2": 0.12820512820512822,
+        "rougeL": 0.17500000000000002
+      },
+      "TextRank": {
+        "resume": "Icare est jusqu'à un million de fois plus lumineuses et environ deux fois plus chaudes que le soleil L'étoile la plus éloignée jamais observée 9 milliards d'années-lumière de la Terre 1 million de fois + lumineuse 2 fois + chaude que le soleil 11 000-14 000 degrés Celsius",
+        "rouge1": 0.23188405797101447,
+        "rouge2": 0.14925373134328357,
+        "rougeL": 0.23188405797101447
+      },
+      "BARThez": {
+        "resume": "Les étoiles supergéantes, comme celle-ci, sont extrêmement lumineuses, jusqu'à un million de fois plus lumineuses et environ deux fois plus chaudes que le soleil.",
+        "rouge1": 0.13636363636363638,
+        "rouge2": 0.0,
+        "rougeL": 0.13636363636363638
+      }
+    },
+    {
+      "document": 27,
+      "reference": "Le malgache Ahmad est rétabli dans ses fonctions de président de la Confédération africaine de football (Caf) suite à une décision du Tribunal arbitral du sport (Tas).",
+      "Lead": {
+        "resume": "Ahmad a été suspendu par la Fifa pour cinq ans en novembre Ahmad a été suspendu par la Fifa en novembre pour cinq ans après que l'instance dirigeante du football mondial a constaté qu'il avait enfreint plusieurs de ses codes d'éthique. Le Malgache - qui va maintenant reprendre son rôle de vice-président de la Fifa",
+        "rouge1": 0.2588235294117647,
+        "rouge2": 0.07228915662650602,
+        "rougeL": 0.1411764705882353
+      },
+      "TF-IDF": {
+        "resume": "Lire aussi : \"En raison du risque de préjudice irréparable pour M. Ahmad si la sanction disciplinaire est maintenue pendant la période précédant les élections à la Caf, le panel du Tas a maintenu la demande de suspension temporaire des effets de l'interdiction de la Fifa\", indique le tribunal arbitral du sport, la plus haute instance juridique du sport, dans un communiqué. Cette semaine, quatre candidats ont été autorisés à se présenter aux élections pour diriger la Caf qui se tiendront le 12 mars : Jacques Anouma (Côte d'Ivoire), Patrice Motsepe (Afrique du Sud), Augustin Senghor (Sénégal), Ahmed Yahya (Mauritanie).",
+        "rouge1": 0.25196850393700787,
+        "rouge2": 0.064,
+        "rougeL": 0.14173228346456693
+      },
+      "TextRank": {
+        "resume": "Ahmad n'est toujours pas éligible aux élections à la présidence de la Caf en mars, car la décision du Tas est intervenue après que le Comité de gouvernance du Caf et le Comité d'examen de la Fifa se soient réunis plus tôt cette semaine pour discuter de l'éligibilité des candidats. Le Tas indique qu'elle étudiera l'appel d'Ahmad dans son intégralité le 2 mars, et rendra son verdict avant les élections à la présidence de la Caf le 12 mars.",
+        "rouge1": 0.25,
+        "rouge2": 0.03636363636363636,
+        "rougeL": 0.16071428571428573
+      },
+      "BARThez": {
+        "resume": "Le Malgache, suspendu par la Fifa pour cinq ans, a fait appel de sa décision auprès du Tas, qui a rendu une décision préliminaire ce vendredi.",
+        "rouge1": 0.3018867924528302,
+        "rouge2": 0.0784313725490196,
+        "rougeL": 0.2641509433962264
+      }
+    },
+    {
+      "document": 28,
+      "reference": "Une vingtaine de chefs d'Etat d'Afrique de l'Ouest et du Centre se réunissent à Brazzaville, la capitale de la République du Congo, pour étudier les moyens de protéger le bassin du Congo.",
+      "Lead": {
+        "resume": "La forêt du bassin du Congo menacée par la déforestation Ce bassin abrite la deuxième plus grande forêt tropicale du monde après l'Amazonie.",
+        "rouge1": 0.2711864406779661,
+        "rouge2": 0.07017543859649121,
+        "rougeL": 0.1694915254237288
+      },
+      "TF-IDF": {
+        "resume": "Des groupes de défense de l'environnement ont critiqué cette année la décision de la République démocratique du Congo d'accorder des licences d'exploitation forestière à des entreprises chinoises pour une superficie forestière de plus de six mille kilomètres carrés. Un fonds bleu d'un capital de 3 milliards d'euro a été lancé il y a deux ans pour protéger les ressources en eau du bassin et arrêter la déforestation.",
+        "rouge1": 0.37383177570093457,
+        "rouge2": 0.07619047619047618,
+        "rougeL": 0.24299065420560745
+      },
+      "TextRank": {
+        "resume": "La forêt du bassin du Congo menacée par la déforestation 415 espèces de mammifères, 11 000 espèces de plantes, 1 117 d'oiseaux et près de 1 000 poissons ont été recensés pour la seule République Démocratique du Congo (RDC) selon l'ONG Greenpeace.",
+        "rouge1": 0.4050632911392405,
+        "rouge2": 0.07792207792207792,
+        "rougeL": 0.20253164556962025
+      },
+      "BARThez": {
+        "resume": "415 espèces de mammifères, 11 000 espèces de plantes, 1 117 d'oiseaux et près de 1 000 poissons ont été recensés dans la seule République Démocratique du Congo.",
+        "rouge1": 0.28125,
+        "rouge2": 0.03225806451612904,
+        "rougeL": 0.25
+      }
+    },
+    {
+      "document": 29,
+      "reference": "Plusieurs dizaines de protestataires sont descendus dans la rue pour manifester contre les \"médias occidentaux\" à qui ils reprochent d'avoir donné une tribune aux opposants politiques du régime en place.",
+      "Lead": {
+        "resume": "Un lot de microphones dans un studio de radio. ( Photo d'illustration) Radio France internationale (RFI), TV5 Monde et Le Monde sont les groupes de presse en cause.",
+        "rouge1": 0.20338983050847456,
+        "rouge2": 0.0,
+        "rougeL": 0.13559322033898305
+      },
+      "TF-IDF": {
+        "resume": "Lundi, l'organisme de régulation des médias au burundais a déclaré qu'il prendrait des mesures contre RFI pour violation du principe d'impartialité journalistique au cours de l'entretien. Jeudi, la Commission internationale des droits de l'homme de la Chambre des communes du Canada a rendu hommage à Marguerite Barankitse et à deux autres personnes originaires des Philippines et du Bangladesh pour leur courage en tant que défenseurs des droits de l'homme.",
+        "rouge1": 0.169811320754717,
+        "rouge2": 0.0,
+        "rougeL": 0.09433962264150943
+      },
+      "TextRank": {
+        "resume": "Ces médias ont réalisé une interview avec Marguerite Barankitse, une militante des droits de l'homme vivant à l'étranger et opposée au régime burundais. La semaine dernière, RFI a interviewé Marguerite Barankitse qui, est depuis 2015, une des plus virulente critique du régime de Nkurunziza.",
+        "rouge1": 0.2077922077922078,
+        "rouge2": 0.026666666666666672,
+        "rougeL": 0.15584415584415587
+      },
+      "BARThez": {
+        "resume": "Radio France internationale (RFI), TV5 Monde et Le Monde sont les groupes de presse qui ont boycotté la radio burundaise pour protester contre le régime de Pierre Nkurunziza.",
+        "rouge1": 0.2711864406779661,
+        "rouge2": 0.0,
+        "rougeL": 0.1694915254237288
+      }
+    },
+    {
+      "document": 30,
+      "reference": "Les Rohingyas de Birmanie sont victimes d'\"apartheid\" dans une \"prison à ciel ouvert\", selon Amnesty International.",
+      "Lead": {
+        "resume": "L'organisation a enquêté sur les causes des violences ayant poussé plus de 600.000 de ces musulmans à fuir au Bangladesh depuis fin août. L'organisation a enquêté sur les causes des violences ayant poussé plus de 600.000 de ces musulmans à fuir au Bangladesh depuis fin août.",
+        "rouge1": 0.08955223880597014,
+        "rouge2": 0.0,
+        "rougeL": 0.08955223880597014
+      },
+      "TF-IDF": {
+        "resume": "En moins de trois mois, plus de la moitié de la population rohingya vivant dans l'Etat Rakhine, dans l'ouest de la Birmanie, s'est réfugiée au Bangladesh pour fuir une campagne de répression de l'armée birmane. \"Cette minorité musulmane, dans un pays très majoritairement bouddhiste, est prise au piège d'un système de discrimination cautionnée par l'Etat, institutionnalisée, qui s'apparente à de l'apartheid\", écrit l'ONG.",
+        "rouge1": 0.15730337078651685,
+        "rouge2": 0.0,
+        "rougeL": 0.0898876404494382
+      },
+      "TextRank": {
+        "resume": "L'organisation a enquêté sur les causes des violences ayant poussé plus de 600.000 de ces musulmans à fuir au Bangladesh depuis fin août. L'organisation a enquêté sur les causes des violences ayant poussé plus de 600.000 de ces musulmans à fuir au Bangladesh depuis fin août.",
+        "rouge1": 0.08955223880597014,
+        "rouge2": 0.0,
+        "rougeL": 0.08955223880597014
+      },
+      "BARThez": {
+        "resume": "Les Rohingyas sont la plus grande population apatride du monde depuis que la nationalité birmane leur a été retirée en 1982.",
+        "rouge1": 0.15789473684210528,
+        "rouge2": 0.05555555555555556,
+        "rougeL": 0.15789473684210528
+      }
+    },
+    {
+      "document": 31,
+      "reference": "Les forces irakiennes ont affirmé avoir pris le contrôle de de l'aéroport désaffecté de Mossoul, où elles combattent les djihadistes qui défendent les derniers quartiers sous leur contrôle dans la deuxième ville d'Irak.",
+      "Lead": {
+        "resume": "La reprise de l'aéroport va ouvrir la voie à un assaut sur la périphérie sud-ouest de Mossoul, à proximité des rives du Tigre, le fleuve qui coupe la ville en deux. L'assaut a été déclenché au cinquième jour de l'offensive pour finir de reprendre la totalité de Mossoul, dernier grand bastion du groupe Etat islamique (EI) en Irak.",
+        "rouge1": 0.2268041237113402,
+        "rouge2": 0.0631578947368421,
+        "rougeL": 0.18556701030927839
+      },
+      "TF-IDF": {
+        "resume": "L'assaut a été déclenché au cinquième jour de l'offensive pour finir de reprendre la totalité de Mossoul, dernier grand bastion du groupe Etat islamique (EI) en Irak. Si la reprise totale d'Al-Bab était confirmée par la Turquie, cela représenterait un succès majeur pour Ankara qui avait lancé fin août une opération militaire dans le nord de la Syrie pour chasser les djihadistes des environs de sa frontière.",
+        "rouge1": 0.24528301886792453,
+        "rouge2": 0.057692307692307696,
+        "rougeL": 0.13207547169811323
+      },
+      "TextRank": {
+        "resume": "La reprise de l'aéroport va ouvrir la voie à un assaut sur la périphérie sud-ouest de Mossoul, à proximité des rives du Tigre, le fleuve qui coupe la ville en deux. A Alep, trois groupes rebelles syriens pro-turcs ont annoncé jeudi avoir pris la ville d'Al-Bab, fief du groupe Etat islamique (EI) dans la province septentrionale d'Alep.",
+        "rouge1": 0.2857142857142857,
+        "rouge2": 0.125,
+        "rougeL": 0.1836734693877551
+      },
+      "BARThez": {
+        "resume": "L'armée irakienne a lancé jeudi un assaut sur la ville d'Al-Bab, dans le nord de l'Irak, au cinquième jour d'une offensive lancée par les forces gouvernementales.",
+        "rouge1": 0.303030303030303,
+        "rouge2": 0.09375000000000001,
+        "rougeL": 0.1515151515151515
+      }
+    },
+    {
+      "document": 32,
+      "reference": "Le nouveau ministre de l'Agriculture du Zimbabwe a ordonné jeudi l'évacuation des exploitations agricoles qui appartenaient à des fermiers blancs.",
+      "Lead": {
+        "resume": "Le nouveau ministre de l'Agriculture du Zimbabwe a ordonné jeudi l'évacuation des exploitations agricoles illégalement occupées. \"Tous ceux qui ont été installés illégalement sur ces terres doivent les quitter\", a déclaré Perence Shiri, nouveau ministre de l'Agriculture.",
+        "rouge1": 0.5483870967741935,
+        "rouge2": 0.5,
+        "rougeL": 0.5483870967741935
+      },
+      "TF-IDF": {
+        "resume": "Le ministre a précisé que seules les personnes détenant un permis officiel d'occuper seront autorisées à rester sur ces terres pour en assurer la production. \"Si nous voulons atteindre les objectifs fixés par le gouvernement et utiliser l'agriculture comme pilier de l'économie, nous devons garantir une bonne gestion des fermes\", a-t-il ajouté.",
+        "rouge1": 0.2278481012658228,
+        "rouge2": 0.051948051948051945,
+        "rougeL": 0.1518987341772152
+      },
+      "TextRank": {
+        "resume": "\"Tous ceux qui ont été installés illégalement sur ces terres doivent les quitter\", a déclaré Perence Shiri, nouveau ministre de l'Agriculture. Le ministre a précisé que seules les personnes détenant un permis officiel d'occuper seront autorisées à rester sur ces terres pour en assurer la production.",
+        "rouge1": 0.2571428571428571,
+        "rouge2": 0.1176470588235294,
+        "rougeL": 0.2
+      },
+      "BARThez": {
+        "resume": "Le nouveau gouvernement du Zimbabwe a ordonné l'évacuation des exploitations agricoles illégalement occupées.",
+        "rouge1": 0.6111111111111112,
+        "rouge2": 0.47058823529411764,
+        "rougeL": 0.6111111111111112
+      }
+    },
+    {
+      "document": 33,
+      "reference": "Le directeur en Ouganda de la compagnie de télécommunication a été expulsé vers son pays d'origine, la Belgique. Wim Vanhelleputte est le 4ème responsable de MTN à être expulsé de ce pays d'Afrique de l'Est.",
+      "Lead": {
+        "resume": "Les autorités ougandaises ont procédé à l'expulsion de 4 hauts dirigeants de MTN depuis le début de l'année. Wim Vanhelleputte a été conduit jusqu'à l'aéroport et obligé de prendre un vol pour la Belgique.",
+        "rouge1": 0.3684210526315789,
+        "rouge2": 0.13513513513513514,
+        "rougeL": 0.15789473684210525
+      },
+      "TF-IDF": {
+        "resume": "Expulsée de l'Ouganda, Elsa Mussolini, ex-directrice générale de la société pour les services financiers mobiles, a déclaré avoir été renvoyée à la suite d'accusations selon lesquelles elle aurait financé des activités de l'opposant ougandais Boby Wine. Après la réunion, le président ougandais avait écrit sur Twitter que la société devait inscrire ses actions à la Bourse des valeurs mobilières en Ouganda, pour s'assurer que certains de ses bénéfices restent dans le pays.",
+        "rouge1": 0.2782608695652174,
+        "rouge2": 0.05309734513274336,
+        "rougeL": 0.19130434782608693
+      },
+      "TextRank": {
+        "resume": "La même raison a été invoquée après l'expulsion en janvier de trois autres cadres supérieurs de MTN. Les autorités accusent la compagnie de télécommunication de vouloir saper la sécurité nationale ougandaise.",
+        "rouge1": 0.3714285714285715,
+        "rouge2": 0.14705882352941174,
+        "rougeL": 0.19999999999999998
+      },
+      "BARThez": {
+        "resume": "Le directeur général de la société de télécommunication ougandaise Wim Vanhelleputte a été renvoyé en Ouganda à la suite d'accusations selon lesquelles elle aurait financé des activités de l'opposant ougandais Boby Wine.",
+        "rouge1": 0.4722222222222222,
+        "rouge2": 0.20000000000000004,
+        "rougeL": 0.33333333333333337
+      }
+    },
+    {
+      "document": 34,
+      "reference": "L'Espagnol Rafael Nadal, N.1 mondial de tennis, originaire de Majorque, a pris position mardi contre la tenue d'un référendum d'autodétermination le 1er octobre en Catalogne.",
+      "Lead": {
+        "resume": "Ce scrutin voulu par les indépendantistes est interdit par les institutions espagnoles. \"Je me sens très proche des Catalans, mais je me sens très Espagnol également.",
+        "rouge1": 0.03636363636363637,
+        "rouge2": 0.0,
+        "rougeL": 0.03636363636363637
+      },
+      "TF-IDF": {
+        "resume": "Rafael Nadal remporte l'US Open \"Je crois que ce vote ne devrait pas se produire parce que, de mon point de vue, chacun doit respecter les lois\", a déclaré le tennisman dans une interview au quotidien espagnol El Mundo. Né à Manacor, sur l'île de Majorque aux Baléares, Nadal est membre du Real Club de Tenis Barcelona (RCTB), club qui organise chaque année le tournoi ATP 500 de Barcelone.",
+        "rouge1": 0.18,
+        "rouge2": 0.04081632653061224,
+        "rougeL": 0.12000000000000001
+      },
+      "TextRank": {
+        "resume": "Open d'Australie : Federer bat Nadal Open d'Australie : l'ascension de Nadal Tennis : Rafael Nadal remporte l'US Open \"Je crois que ce vote ne devrait pas se produire parce que, de mon point de vue, chacun doit respecter les lois\", a déclaré le tennisman dans une interview au quotidien espagnol El Mundo.",
+        "rouge1": 0.2650602409638554,
+        "rouge2": 0.024691358024691357,
+        "rougeL": 0.1686746987951807
+      },
+      "BARThez": {
+        "resume": "Le numéro un mondial du tennis Novak Djokovic s'est dit lundi \"très proche\" des Espagnols, lors d'un vote à l'US Open organisé à Barcelone.",
+        "rouge1": 0.2142857142857143,
+        "rouge2": 0.03703703703703704,
+        "rougeL": 0.14285714285714285
+      }
+    },
+    {
+      "document": 35,
+      "reference": "Facebook a indiqué ce vendredi qu'il va autoriser la publication d'images et de contenus potentiellement choquants s'ils présentent un intérêt dans l'actualité.",
+      "Lead": {
+        "resume": "Facebook change de politique et permettra la publication des images choquantes Dans un blog , les vice-présidents de Facebook Joel Kaplan et Justin Osofsky ont précisé que si les gens estiment que les contenus sont importants et \"qu'ils méritent d'être dans l'actualité ou qu'ils ont un intérêt public, même s'ils ne respectent pas nos critères\", ils seront diffusés.",
+        "rouge1": 0.3595505617977528,
+        "rouge2": 0.11494252873563218,
+        "rougeL": 0.22471910112359547
+      },
+      "TF-IDF": {
+        "resume": ", les vice-présidents de Facebook Joel Kaplan et Justin Osofsky ont précisé que si les gens estiment que les contenus sont importants et \"qu'ils méritent d'être dans l'actualité ou qu'ils ont un intérêt public, même s'ils ne respectent pas nos critères\", ils seront diffusés. Facebook interdit à ses 1,7 milliard d'utilisateurs de publier des images de nudité, à l'exception des œuvres d'art, des images d'allaitement et des contenus pédagogiques.",
+        "rouge1": 0.2666666666666667,
+        "rouge2": 0.07766990291262135,
+        "rougeL": 0.13333333333333336
+      },
+      "TextRank": {
+        "resume": "Le réseau social a plusieurs fois été critiqué pour avoir retiré des contenus jugés choquants alors qu'ils présentaient un intérêt particulier. Facebook interdit à ses 1,7 milliard d'utilisateurs de publier des images de nudité, à l'exception des œuvres d'art, des images d'allaitement et des contenus pédagogiques.",
+        "rouge1": 0.3333333333333333,
+        "rouge2": 0.02631578947368421,
+        "rougeL": 0.17948717948717946
+      },
+      "BARThez": {
+        "resume": "Dans un billet posté sur son compte Facebook, Joel Kaplan et Justin Osofsky ont indiqué que le réseau social proscrit aux utilisateurs de publier des images de nudité.",
+        "rouge1": 0.2592592592592593,
+        "rouge2": 0.0,
+        "rougeL": 0.14814814814814817
+      }
+    },
+    {
+      "document": 36,
+      "reference": "Des centaines de personnes se sont échappées de prison lors des affrontements meurtriers à Tripoli, la capitale libyenne.",
+      "Lead": {
+        "resume": "Des civils dans la capitale libyenne ont été pris entre deux feux lors des affrontements Quelque 400 prisonniers se sont échappés d'un établissement pénitencier situé près de la capitale libyenne, Tripoli, lors de violents heurts entre milices dans la ville, selon la police. \"Les détenus ont pu ouvrir les portes\" et ensuite quitter la prison d'Ain Zara, a indiqué la police locale.",
+        "rouge1": 0.3170731707317073,
+        "rouge2": 0.125,
+        "rougeL": 0.17073170731707318
+      },
+      "TF-IDF": {
+        "resume": "lire aussi : Libye : Haftar devient \"incontournable\" Le ministère libyen de la Santé signale que quelque 47 personnes, dont des civils, ont trouvé la mort dans des affrontements entre milices rivales à Tripoli au cours de la semaine passée, et que des dizaines d'autres ont été blessées. Au moins 39 personnes sont mortes lors des affrontements à Tripoli ces derniers jours Le GNA a qualifié les affrontements de \"tentative de faire dérailler la transition politique pacifique\" dans le pays, ajoutant qu'il \"ne pouvait rester silencieux face aux attaques contre Tripoli et sa banlieue, ce qui constitue une violation de la sécurité dans la capitale ainsi que celle des citoyens\" libyens.",
+        "rouge1": 0.18604651162790697,
+        "rouge2": 0.06299212598425197,
+        "rougeL": 0.17054263565891473
+      },
+      "TextRank": {
+        "resume": "Les affrontements entre les milices dans la ville ont conduit le gouvernement libyen soutenu par l'ONU à décréter l'état d'urgence. lire aussi : Libye : Haftar devient \"incontournable\" Le ministère libyen de la Santé signale que quelque 47 personnes, dont des civils, ont trouvé la mort dans des affrontements entre milices rivales à Tripoli au cours de la semaine passée, et que des dizaines d'autres ont été blessées.",
+        "rouge1": 0.20454545454545453,
+        "rouge2": 0.04651162790697675,
+        "rougeL": 0.1590909090909091
+      },
+      "BARThez": {
+        "resume": "Au moins 39 personnes sont mortes lors des affrontements avec les milices rivales à Tripoli ces derniers jours.",
+        "rouge1": 0.3888888888888889,
+        "rouge2": 0.17647058823529413,
+        "rougeL": 0.3888888888888889
+      }
+    },
+    {
+      "document": 37,
+      "reference": "Trois femmes sont nominées pour le prix du meilleur réalisateur aux Golden Globe Awards - la première fois qu'il y en a plus d'une en une seule année.",
+      "Lead": {
+        "resume": "Regina King, Chloe Zhao et Emerald Fennell sont en lice pour ce prix, qui n'avait auparavant nominé que cinq femmes au cours des 77 ans d'histoire des Golden Globes. Mank est en tête de la course aux prix du cinéma avec six nominations, tandis que The Crown est en tête",
+        "rouge1": 0.2716049382716049,
+        "rouge2": 0.025316455696202528,
+        "rougeL": 0.14814814814814817
+      },
+      "TF-IDF": {
+        "resume": "Emma Corrin et Josh O'Connor jouent le rôle de Diana et Charles dans la quatrième saison de The Crown Le créateur de la série, Peter Morgan, a déclaré que toutes les personnes engagées dans la série Netflix étaient \"ravies d'être reconnues de cette manière\". De gauche à droite : Emerald Fennell, Regina King et Chloe Zhao sont en lice pour le prix du meilleur réalisateur Les fans de cinéma et de télévision connaîtront également Regina King, qui a remporté un Oscar et un Golden Globe pour avoir joué dans If Beale Street Could Talk en 2018, et qui est maintenant derrière la caméra avec One Night in Miami.",
+        "rouge1": 0.20289855072463772,
+        "rouge2": 0.08823529411764706,
+        "rougeL": 0.14492753623188406
+      },
+      "TextRank": {
+        "resume": "Colman, qui a gagné le prix de la meilleure actrice dans un drame télévisé pour avoir joué la reine dans The Crown de Netflix l'année dernière, pourrait répéter cela cette année, et est également présélectionnée pour son prochain film The Father. Hugh Grant a été nominé pour le prix du meilleur acteur dans une série télévisée limitée pour The Undoing, le même prix qu'il a remporté en 2019 pour A Very English Scandal.",
+        "rouge1": 0.23076923076923078,
+        "rouge2": 0.09803921568627451,
+        "rougeL": 0.17307692307692307
+      },
+      "BARThez": {
+        "resume": "La série Mank est en tête de la course aux prix du cinéma avec six nominations.",
+        "rouge1": 0.22222222222222224,
+        "rouge2": 0.046511627906976744,
+        "rougeL": 0.08888888888888889
+      }
+    },
+    {
+      "document": 38,
+      "reference": "Les sept équipes nationales engagées sont reparties en deux poules pour une compétition qui commence ce mardi 9 juillet pour s'achever le 14 juillet.",
+      "Lead": {
+        "resume": "Le Cameroun champion en titre va tenter de défendre son trophée. La poule A est composée du Sénégal, du Maroc et de l'Egypte.",
+        "rouge1": 0.08163265306122448,
+        "rouge2": 0.0,
+        "rougeL": 0.04081632653061224
+      },
+      "TF-IDF": {
+        "resume": "Le Cameroun, le Botswana, l'Algérie et le Kenya évolueront dans la poule B. Pour la première journée, le Cameroun affronte le Botswana en match d'ouverture, suivi du Kenya qui sera face à l'Algérie puis l'Egypte va se mesurer au Sénégal. Le Cameroun champion en titre va tenter de défendre son trophée devant d'autres grosses pointures du volley-ball africain dont le Kenya, neuf fois vainqueur de la compétition, ou encore l'Egypte le pays hôte, triple championne.",
+        "rouge1": 0.09345794392523364,
+        "rouge2": 0.0,
+        "rougeL": 0.05607476635514018
+      },
+      "TextRank": {
+        "resume": "Le Cameroun champion en titre va tenter de défendre son trophée. En 2017, le Cameroun l'avait remporté à domicile en battant le Kenya.",
+        "rouge1": 0.08163265306122448,
+        "rouge2": 0.0,
+        "rougeL": 0.08163265306122448
+      },
+      "BARThez": {
+        "resume": "Les championnes d'Afrique du volley-ball féminin s'affrontent dans la poule A.",
+        "rouge1": 0.10256410256410256,
+        "rouge2": 0.0,
+        "rougeL": 0.10256410256410256
+      }
+    },
+    {
+      "document": 39,
+      "reference": "L'attentat de ce mercredi s'est produit après la rupture du jeûne, alors que mosquées et restaurants étaient pleins.",
+      "Lead": {
+        "resume": "Mogadiscio après une explosion de bombe ( Photo d'archive) \"Le kamikaze a fait exploser une voiture pleine d'explosifs dans le bâtiment\", qui abrite le restaurant \"Posh Treats\", a expliqué Ali Mohamed, un responsable de la police.",
+        "rouge1": 0.10526315789473685,
+        "rouge2": 0.0,
+        "rougeL": 0.07017543859649122
+      },
+      "TF-IDF": {
+        "resume": "après une explosion de bombe ( Photo d'archive) \"Le kamikaze a fait exploser une voiture pleine d'explosifs dans le bâtiment\", qui abrite le restaurant \"Posh Treats\", a expliqué Ali Mohamed, un responsable de la police. Ce jeudi matin, les forces de sécurité ont pris d'assaut les locaux du restaurant et ont mis fin au siège en tuant tous les assaillants.",
+        "rouge1": 0.14634146341463414,
+        "rouge2": 0.0,
+        "rougeL": 0.0975609756097561
+      },
+      "TextRank": {
+        "resume": "Ce jeudi matin, les forces de sécurité ont pris d'assaut les locaux du restaurant et ont mis fin au siège en tuant tous les assaillants. Ces dernières semaines, les forces de sécurité ont mené des opérations de désarmement dans la capitale.",
+        "rouge1": 0.16129032258064516,
+        "rouge2": 0.0,
+        "rougeL": 0.09677419354838708
+      },
+      "BARThez": {
+        "resume": "Un kamikaze a fait exploser une voiture pleine d'explosifs dans un restaurant de Mogadiscio ce jeudi matin. C'est la première attaque majeure depuis le début du mois sacré du Ramadan.",
+        "rouge1": 0.19230769230769232,
+        "rouge2": 0.0,
+        "rougeL": 0.19230769230769232
+      }
+    },
+    {
+      "document": 40,
+      "reference": "Le 30 mars, Lagos, la plus grande ville du Nigéria, accueillera un match de football masculin senior compétitif pour la première fois depuis 20 ans.",
+      "Lead": {
+        "resume": "Le sélectionneur du Nigéria, Gernot Rohr, inspecte les installations du stade Teslim Balogun avec d'autres officiels Les Super Eagles affronteront le Lesotho lors de leur dernier match de qualification pour la Coupe d'Afrique des Nations 2021 au stade Teslim Balogun.",
+        "rouge1": 0.20895522388059704,
+        "rouge2": 0.0923076923076923,
+        "rougeL": 0.20895522388059704
+      },
+      "TF-IDF": {
+        "resume": "A ne pas manquer sur BBC Afrique : Le match de mars pourrait voir Lagos redevenir un domicile permanent pour les Super Eagles, selon le ministre des sports Sunday Dare, qui tient à remettre en état le stade national délabré de Lagos. \"Cette ville est très enthousiaste à l'idée d'accueillir le premier match de compétition du pays depuis 20 ans dans un endroit où l'équipe perd rarement\", a confié Sola Aiyepeku, président de la commission des sports de l'État de Lagos, à BBC Sport Africa \"Tout est fait pour que Lagos redevienne la base, car il y a une présence que cet endroit a et une exigence que les fans ont envers les adversaires qui les met dans la peur\", dit-il. \"",
+        "rouge1": 0.1866666666666667,
+        "rouge2": 0.040540540540540536,
+        "rougeL": 0.12
+      },
+      "TextRank": {
+        "resume": "A ne pas manquer sur BBC Afrique : Le match de mars pourrait voir Lagos redevenir un domicile permanent pour les Super Eagles, selon le ministre des sports Sunday Dare, qui tient à remettre en état le stade national délabré de Lagos. Confiant malgré le Covid-19 Le ministre nigérian des sports Sunday Dare veut remettre en état le stade national délabré de Lagos",
+        "rouge1": 0.1590909090909091,
+        "rouge2": 0.023255813953488372,
+        "rougeL": 0.11363636363636363
+      },
+      "BARThez": {
+        "resume": "Le dernier match de compétition que le Nigéria a disputé à Lagos était une victoire 1-0 en qualification pour la Coupe des Nations contre la Zambie en janvier 2001.",
+        "rouge1": 0.2909090909090909,
+        "rouge2": 0.07547169811320754,
+        "rougeL": 0.1818181818181818
+      }
+    },
+    {
+      "document": 41,
+      "reference": "Spike Lee est de nouveau sollicité pour présider le jury du Festival du film de Cannes après l'annulation de l'événement de l'année dernière en raison de la pandémie.",
+      "Lead": {
+        "resume": "Spike Lee était initialement censé diriger le jury l'année dernière. Le réalisateur de \"Malcolm X\" et \"Do The Right Thing\" (Fais ce qui est juste) sera le premier cinéaste noir à endosser ce rôle prestigieux.",
+        "rouge1": 0.2686567164179105,
+        "rouge2": 0.12307692307692307,
+        "rougeL": 0.2388059701492537
+      },
+      "TF-IDF": {
+        "resume": "D'autres films de Lee ont été présentés à Cannes, notamment \"Summer of Sam\" et \"BlacKkKlansman\", tandis qu'il est également connu pour \"Malcolm X\" et son dernier film, \"Da 5 Bloods\", qui raconte l'histoire d'un groupe de vétérans de l'armée américaine retournant au Vietnam. L'auteur hongkongais Wong Kar-wai est le seul Asiatique à avoir été président du jury de Cannes, tandis que l'actrice franco-algérienne Isabelle Adjani a été la première personne d'origine africaine à présider le jury en 1997.",
+        "rouge1": 0.3025210084033614,
+        "rouge2": 0.06837606837606838,
+        "rougeL": 0.1680672268907563
+      },
+      "TextRank": {
+        "resume": "Première Africaine membre du jury du festival de Cannes Lee a présenté sept films au festival. Spike Lee, lors d'une interview avec Will Compertz de BBC, sur la mort de George Floyd.",
+        "rouge1": 0.34375,
+        "rouge2": 0.12903225806451615,
+        "rougeL": 0.21875
+      },
+      "BARThez": {
+        "resume": "Le réalisateur américain signe son grand retour à Cannes avec \"Do The Right Thing\", son dernier film sur la mort de George Floyd.",
+        "rouge1": 0.18518518518518517,
+        "rouge2": 0.0,
+        "rougeL": 0.1111111111111111
+      }
+    },
+    {
+      "document": 42,
+      "reference": "S'exprimant au début d'une semaine d'événements marquant les massacres, le chef de l'État rwandais a déclaré que le Rwanda était redevenu une \"famille\".",
+      "Lead": {
+        "resume": "Le président rwandais Paul Kagame Il a allumé une flamme du souvenir lors d'une cérémonie au Mémorial du génocide de Kigali, où plusieurs des quelque 800 000 victimes sont enterrées. Le Rwanda observera 100 jours de deuil national pour les victimes, des Tutsis pour la plupart, qui ont été massacrés par des extrémistes hutus.",
+        "rouge1": 0.2682926829268293,
+        "rouge2": 0.05,
+        "rougeL": 0.12195121951219513
+      },
+      "TF-IDF": {
+        "resume": "Paul Kagame a allumé la flamme du souvenir pour la mémoire des victimes, au Mémorial du génocide, à Kigali, aux côtés de son épouse Jeannette, de Moussa Faki, le président de la Commission de l'UA, et de celui de la Commission de l'UE, Jean-Claude Juncker. Les massacres n'ont pris fin que grâce à l'entrée, le 4 juillet, à Kigali, de la rébellion tutsi du Front patriotique rwandais (FPR), avec à sa tête un jeune chef militaire de 36 ans, Paul Kagame.",
+        "rouge1": 0.19469026548672566,
+        "rouge2": 0.036036036036036036,
+        "rougeL": 0.10619469026548672
+      },
+      "TextRank": {
+        "resume": "Le président rwandais Paul Kagame Il a allumé une flamme du souvenir lors d'une cérémonie au Mémorial du génocide de Kigali, où plusieurs des quelque 800 000 victimes sont enterrées. Lire aussi : Macron ne sera pas au Rwanda pour les 25 ans du Génocide Des experts pour examiner le rôle de la France dans le génocide rwandais Les cérémonies marquant le 25e anniversaire du génocide rwandais se sont ouvertes en présence de nombreux dirigeants africains.",
+        "rouge1": 0.23300970873786406,
+        "rouge2": 0.019801980198019806,
+        "rougeL": 0.13592233009708737
+      },
+      "BARThez": {
+        "resume": "Le Rwanda observera 100 jours de deuil national pour les victimes du génocide perpétré par les Tutsis.",
+        "rouge1": 0.1818181818181818,
+        "rouge2": 0.04761904761904762,
+        "rougeL": 0.0909090909090909
+      }
+    },
+    {
+      "document": 43,
+      "reference": "Pendant son temps libre, la juge nigériane Monica Dongban-Mensem contrôle la circulation dans la capitale, Abuja, huit ans après que son fils a été tué dans un accident avec délit de fuite.",
+      "Lead": {
+        "resume": "Le jour où je l'ai rencontrée, elle était vêtue de son gilet de circulation bleu, les pieds écartés, les bras en sueur coupant l'air à un rythme effréné, alors qu'elle dirigeait des voitures dans une chaleur de 38° alimentée par les voitures au ralenti. Autour d'elle se trouvait le chaos animé du rond",
+        "rouge1": 0.1111111111111111,
+        "rouge2": 0.0,
+        "rougeL": 0.08888888888888888
+      },
+      "TF-IDF": {
+        "resume": "lire aussi Kobe Bryant meurt dans un accident d'hélicoptère Manuel Cabit de Metz gravement blessé dans un accident de voiture Plusieurs morts et blessés dans un accident au Tchad Monica Dongban-Mensem (au centre) a reçu une formation des autorités pour se qualifier comme agent de la circulation Elle a commencé à se rendre dans les gares routières pour parler aux conducteurs de la sécurité routière au Nigeria. Les véhicules doivent être munis d'un certificat pour circuler sur les routes nigérianes, mais de nombreux propriétaires évitent le test qui n'est pas obligatoire Si les chauffeurs en délit de fuite sont pris, ils peuvent être accusés d'homicide involontaire et risquent jusqu'à 14 ans de prison s'ils sont reconnus coupables.",
+        "rouge1": 0.1910828025477707,
+        "rouge2": 0.0903225806451613,
+        "rougeL": 0.14012738853503187
+      },
+      "TextRank": {
+        "resume": "lire aussi Kobe Bryant meurt dans un accident d'hélicoptère Manuel Cabit de Metz gravement blessé dans un accident de voiture Plusieurs morts et blessés dans un accident au Tchad Monica Dongban-Mensem (au centre) a reçu une formation des autorités pour se qualifier comme agent de la circulation Elle a commencé à se rendre dans les gares routières pour parler aux conducteurs de la sécurité routière au Nigeria. \"Je ne peux me sentir comblée que si aucun Nigérian ne meurt dans un accident de la route\", a-t-elle déclaré.",
+        "rouge1": 0.22580645161290328,
+        "rouge2": 0.0819672131147541,
+        "rougeL": 0.1935483870967742
+      },
+      "BARThez": {
+        "resume": "La mère d'un juge de Lagos, au nord-est du Nigeria, s'est rendue sur les lieux de la mort de son fils, tué par un chauffeur de camion. Elle était déterminée à éduquer les automobilistes en matière de sécurité.",
+        "rouge1": 0.2162162162162162,
+        "rouge2": 0.02777777777777778,
+        "rougeL": 0.2162162162162162
+      }
+    },
+    {
+      "document": 44,
+      "reference": "Un garçon de deux ans est mort à la suite d'une hémorragie causée par une circoncision ratée dans un centre pour migrants en Italie.",
+      "Lead": {
+        "resume": "Les procédures illégales en matière de circoncision sont un sujet de préoccupation en Italie Le frère jumeau du garçon a également subi l'intervention à Monterondo, dans la banlieue nord-ouest de Rome, et il se remet actuellement à l'hôpital.",
+        "rouge1": 0.27272727272727276,
+        "rouge2": 0.03125,
+        "rougeL": 0.15151515151515152
+      },
+      "TF-IDF": {
+        "resume": "\"C'est une tragédie qui nous laisse sans voix \", a déclaré M. Arci dans une déclaration sur Facebook, ajoutant qu'il engagerait des poursuites civiles une fois que les responsables de la mort de l'enfant auraient été identifiés par la police. Les médias locaux affirment que la mère avait demandé les opérations dans le respect des traditions islamiques du Nigeria, bien qu'elle soit elle-même catholique.",
+        "rouge1": 0.17204301075268819,
+        "rouge2": 0.0,
+        "rougeL": 0.08602150537634409
+      },
+      "TextRank": {
+        "resume": "Les procédures illégales en matière de circoncision sont un sujet de préoccupation en Italie Islande : un imam défend la circoncision Circoncision: procès de médecins",
+        "rouge1": 0.2857142857142857,
+        "rouge2": 0.0425531914893617,
+        "rougeL": 0.20408163265306126
+      },
+      "BARThez": {
+        "resume": "Un homme de 66 ans a été arrêté en Italie après avoir subi une intervention chirurgicale dans un centre de réfugiés.",
+        "rouge1": 0.391304347826087,
+        "rouge2": 0.13636363636363635,
+        "rougeL": 0.30434782608695654
+      }
+    },
+    {
+      "document": 45,
+      "reference": "Un neurochirurgien du plus grand hôpital du Kenya a été suspendu après avoir opéré du cerveau un patient qui n'était pas le bon.",
+      "Lead": {
+        "resume": "Une vue de l'hôpital national Kenyatta de Nairobi Le scandale suscite des réactions indignées sur les réseaux sociaux.",
+        "rouge1": 0.0930232558139535,
+        "rouge2": 0.0,
+        "rougeL": 0.0930232558139535
+      },
+      "TF-IDF": {
+        "resume": "La ministre de la Santé, Sicily Kariuki, a également suspendu de ses fonctions le directeur du Kenyatta National Hospital, le plus grand hôpital du pays. L'un des patients avait besoin d'une opération du cerveau pour retirer un caillot de sang, tandis que le second ne devait recevoir qu'un traitement médicamenteux pour une raison bénigne.",
+        "rouge1": 0.2962962962962963,
+        "rouge2": 0.10126582278481013,
+        "rougeL": 0.22222222222222218
+      },
+      "TextRank": {
+        "resume": "Une vue de l'hôpital national Kenyatta de Nairobi Au cours de l'intervention chirurgicale, les médecins ont découvert qu'il n'y avait pas de caillot de sang dans le cerveau du patient qu'ils étaient en train d'opérer.",
+        "rouge1": 0.21538461538461542,
+        "rouge2": 0.0,
+        "rougeL": 0.12307692307692307
+      },
+      "BARThez": {
+        "resume": "Le chirurgien, deux infirmières et un anesthésiste ont été suspendus en attendant une enquête sur une intervention chirurgicale pratiquée sur un \"mauvais patient\".",
+        "rouge1": 0.2127659574468085,
+        "rouge2": 0.0,
+        "rougeL": 0.1702127659574468
+      }
+    },
+    {
+      "document": 46,
+      "reference": "L'ancien cycliste britannique du tour de France, Robert Millar, a révélé sa nouvelle identité. Il a terminé une transition pour devenir une femme du nom de Philippa York.",
+      "Lead": {
+        "resume": "L'ancien champion cycliste Robert Millar est devenu une femme qui s'appelle Philippa York L'homme de 58 ans a décidé de faire connaître le changement de genre car elle dit qu'il y a «une meilleure acceptation et compréhension». Millar était surtout connu pour avoir remporté le prix \"Roi des montagnes\" au Tour de France en 1984.",
+        "rouge1": 0.40909090909090917,
+        "rouge2": 0.1395348837209302,
+        "rougeL": 0.24999999999999994
+      },
+      "TF-IDF": {
+        "resume": "Les premiers mondiaux des transgenres organisés en 2006 à Montréal au Québec. (Illustration) \"Les mesures prises pendant une période prolongée sous l'œil vigilant du corps médical pour compléter la transition d'un genre à l'autre peuvent être difficiles et ne sont toujours prises qu'après beaucoup d'introspection et d'angoisse\", a-t-elle ajouté. Robert Millar, le Roi des Montagnes vainqueur du tour de France cycliste en 1984 La vie après le succès cycliste de Millar \"Bien qu'il y ait eu des spéculations concernant mon genre au cours de la dernière décennie, peut-être maintenant, on comprendra mieux pourquoi les mauvaises intentions et les intrusions dans cette transition ont été nocives non seulement pour moi mais pour ceux que j'adore\", a déclaré York.",
+        "rouge1": 0.21656050955414013,
+        "rouge2": 0.05161290322580645,
+        "rougeL": 0.12738853503184713
+      },
+      "TextRank": {
+        "resume": "Millar était surtout connu pour avoir remporté le prix \"Roi des montagnes\" au Tour de France en 1984. Robert Millar, le Roi des Montagnes vainqueur du tour de France cycliste en 1984 La vie après le succès cycliste de Millar \"Bien qu'il y ait eu des spéculations concernant mon genre au cours de la dernière décennie, peut-être maintenant, on comprendra mieux pourquoi les mauvaises intentions et les intrusions dans cette transition ont été nocives non seulement pour moi mais pour ceux que j'adore\", a déclaré York.",
+        "rouge1": 0.22033898305084745,
+        "rouge2": 0.06896551724137931,
+        "rougeL": 0.15254237288135594
+      },
+      "BARThez": {
+        "resume": "L'homme de 58 ans a fait connaître le changement de genre qu'il y a dans le monde cycliste.",
+        "rouge1": 0.2857142857142857,
+        "rouge2": 0.0,
+        "rougeL": 0.20408163265306123
+      }
+    },
+    {
+      "document": 47,
+      "reference": "La justice française a ordonné la libération des deux rappeurs.",
+      "Lead": {
+        "resume": "Booba et Kaaris, les 'frères ennemis' du rap français Les rappeurs Booba et Kaaris sont libres mais placés sous contrôle judiciaire pour le moment.",
+        "rouge1": 0.058823529411764705,
+        "rouge2": 0.0,
+        "rougeL": 0.058823529411764705
+      },
+      "TF-IDF": {
+        "resume": "Kiname Les deux ténors du rap français doivent être jugés devant le tribunal de Créteil le 6 septembre notamment pour violences aggravées. publication, 1 La cour a également ordonné la remise en liberté et le placement sous contrôle judiciaire des huit proches des rappeurs qui avaient participé à la bagarre collective à Orly.",
+        "rouge1": 0.22222222222222224,
+        "rouge2": 0.03278688524590165,
+        "rougeL": 0.1904761904761905
+      },
+      "TextRank": {
+        "resume": "Booba et Kaaris, les 'frères ennemis' du rap français Les rappeurs Booba et Kaaris sont libres mais placés sous contrôle judiciaire pour le moment.",
+        "rouge1": 0.058823529411764705,
+        "rouge2": 0.0,
+        "rougeL": 0.058823529411764705
+      },
+      "BARThez": {
+        "resume": "Les deux rappeurs doivent être jugés devant le tribunal de Créteil le 6 septembre notamment pour violences aggravées.",
+        "rouge1": 0.14285714285714285,
+        "rouge2": 0.07692307692307691,
+        "rougeL": 0.14285714285714285
+      }
+    },
+    {
+      "document": 48,
+      "reference": "Le cas a été confirmé par le ministère de la Santé et l'OMS après un test de laboratoire.",
+      "Lead": {
+        "resume": "Un patient transporté dans un centre de traitement Ebola en RDC Il s'agit d'un pasteur de 46 ans arrivé dimanche matin en provenance de Butembo, l'un des principaux foyers de la maladie. Le ministère de la santé demande à la population de garder son calme.",
+        "rouge1": 0.23880597014925375,
+        "rouge2": 0.12307692307692307,
+        "rougeL": 0.1791044776119403
+      },
+      "TF-IDF": {
+        "resume": "Un patient transporté dans un centre de traitement Ebola en RDC Il s'agit d'un pasteur de 46 ans arrivé dimanche matin en provenance de Butembo, l'un des principaux foyers de la maladie. Les 18 autres passagers du bus ont été identifiés et leur vaccination commencera dès ce lundi 15 juillet 2019, selon un communiqué du Ministère de la Santé",
+        "rouge1": 0.2222222222222222,
+        "rouge2": 0.07594936708860758,
+        "rougeL": 0.1234567901234568
+      },
+      "TextRank": {
+        "resume": "Le ministère de la santé demande à la population de garder son calme. Les 18 autres passagers du bus ont été identifiés et leur vaccination commencera dès ce lundi 15 juillet 2019, selon un communiqué du Ministère de la Santé",
+        "rouge1": 0.30508474576271183,
+        "rouge2": 0.14035087719298245,
+        "rougeL": 0.2711864406779661
+      },
+      "BARThez": {
+        "resume": "L'épidémie d'Ebola a déjà fait 1.655 morts en République Démocratique du Congo.",
+        "rouge1": 0.11764705882352941,
+        "rouge2": 0.0,
+        "rougeL": 0.058823529411764705
+      }
+    },
+    {
+      "document": 49,
+      "reference": "Gennady Golovkin et Saul Alvarez vont livrer le combat de boxe le plus attendu de l'année, samedi, à Las Vegas, aux Etats-Unis.",
+      "Lead": {
+        "resume": "Gennady Golovkin (à gauche) et Saul Alvarez, lors de leur combat du 16 septembre 2017 à Las Vegas. Les deux boxeurs de la catégorie des poids moyens ont déjà livré un combat qui s'est soldé par un nul controversé.",
+        "rouge1": 0.34374999999999994,
+        "rouge2": 0.16129032258064516,
+        "rougeL": 0.28125000000000006
+      },
+      "TF-IDF": {
+        "resume": "Le combat de ce samedi avait initialement été fixé au 5 mai 2018 avant d'être annulé, Alvarez étant suspendu six mois jusqu'au 30 août 2018, après un contrôle antidopage positif au clenbutérol. Le légendaire Jake LaMotta est mort Le Mexicain avait expliqué la présence de cette substance dans son organisme par la consommation de viande de bœuf traitée avec cette hormone de croissance dans les élevages de son pays.",
+        "rouge1": 0.14736842105263157,
+        "rouge2": 0.04301075268817204,
+        "rougeL": 0.10526315789473685
+      },
+      "TextRank": {
+        "resume": "Gennady Golovkin (à gauche) et Saul Alvarez, lors de leur combat du 16 septembre 2017 à Las Vegas. A lire aussi :Boxe:",
+        "rouge1": 0.4782608695652174,
+        "rouge2": 0.22727272727272724,
+        "rougeL": 0.3913043478260869
+      },
+      "BARThez": {
+        "resume": "L'affrontement entre les deux poids moyens s'est soldé par un nul controversé.",
+        "rouge1": 0.052631578947368425,
+        "rouge2": 0.0,
+        "rougeL": 0.052631578947368425
+      }
+    },
+    {
+      "document": 50,
+      "reference": "Les protestations des groupes religieux ont forcé les organisateurs d'une conférence académique sur la sorcellerie à changer le nom de leur évènement.",
+      "Lead": {
+        "resume": "On ne dira donc plus \"Conférence sur la sorcellerie\" mais conférence de \"dimensions du comportement humain\". Cette rencontre de deux jours est organisée par l'Université du Nigeria à Nsukka, dans l'état oriental d'Enugu, une région principalement chrétienne.",
+        "rouge1": 0.253968253968254,
+        "rouge2": 0.06557377049180327,
+        "rougeL": 0.15873015873015875
+      },
+      "TF-IDF": {
+        "resume": "Cette rencontre de deux jours est organisée par l'Université du Nigeria à Nsukka, dans l'état oriental d'Enugu, une région principalement chrétienne. Lire aussi: Un footballeur se remet d'une blessure attribuée \"à la sorcellerie\" 23 radios fermées pour \"promotion de la sorcellerie\" Les praticiens traditionnels de la sorcellerie sont largement consultés pour guérir divers maux et parce qu'on croit qu'ils ont des pouvoirs magiques pour protéger leurs clients d'un large éventail de malheurs et aussi, pour porter chance.",
+        "rouge1": 0.16822429906542055,
+        "rouge2": 0.038095238095238106,
+        "rougeL": 0.09345794392523364
+      },
+      "TextRank": {
+        "resume": "On ne dira donc plus \"Conférence sur la sorcellerie\" mais conférence de \"dimensions du comportement humain\". - s'opposent à la pratique de la sorcellerie.",
+        "rouge1": 0.2553191489361702,
+        "rouge2": 0.08888888888888888,
+        "rougeL": 0.2553191489361702
+      },
+      "BARThez": {
+        "resume": "Une \"Conférence sur la sorcellerie\" est organisée dans l'État d'Enugu, dans le sud-ouest du Nigeria. La pratique de la magie est très répandue dans la région.",
+        "rouge1": 0.3076923076923077,
+        "rouge2": 0.11999999999999998,
+        "rougeL": 0.2692307692307692
+      }
+    },
+    {
+      "document": 51,
+      "reference": "La Cour constitutionnelle sud-africaine a jugé que la loi électorale actuelle qui ne permet pas aux candidats indépendants de se présenter aux élections, est in constitutionnelle.",
+      "Lead": {
+        "resume": "En Afrique du sud, seuls les membres d'un parti peuvent se présenter aux élections. La Cour Constitutionnelle pense que la pratique est inconstitutionnelle",
+        "rouge1": 0.4313725490196078,
+        "rouge2": 0.24489795918367346,
+        "rougeL": 0.23529411764705882
+      },
+      "TF-IDF": {
+        "resume": "La décision de la Cour constitutionnelle pourrait donner aux électeurs une chance de tenir leurs élus pour responsables en cas d'échec, sans la protection d'un parti politique puissant soit-il. Certaines critiques disent que l'Afrique du Sud est devenue en fait une démocratie à trois partis, l'ANC au pouvoir et les partis d'opposition, l'Alliance démocratique et les combattants de la liberté économique.",
+        "rouge1": 0.1894736842105263,
+        "rouge2": 0.04301075268817204,
+        "rougeL": 0.12631578947368421
+      },
+      "TextRank": {
+        "resume": "En Afrique du sud, seuls les membres d'un parti peuvent se présenter aux élections. Jusqu'à présent, seuls les membres des partis politiques étaient autorisés à se présenter aux élections.",
+        "rouge1": 0.20689655172413793,
+        "rouge2": 0.10714285714285714,
+        "rougeL": 0.20689655172413793
+      },
+      "BARThez": {
+        "resume": "La Cour constitutionnelle a donné aux candidats indépendants une possibilité de tenir leurs élus pour responsables en cas d'échec.",
+        "rouge1": 0.3404255319148936,
+        "rouge2": 0.17777777777777778,
+        "rougeL": 0.3404255319148936
+      }
+    },
+    {
+      "document": 52,
+      "reference": "Les électeurs afro-américains, latinos, ainsi que la jeune génération n'ont pas soutenu Hillary Clinton.",
+      "Lead": {
+        "resume": "Contribution de Thione Niang, Sénégalais, vivant aux Etats-Unis et ancien membre de l'équipe de campagne de Barack Obama en 2008 Thione Niang était membre de l'équipe de campagne de Barack Obama en 2008.",
+        "rouge1": 0.0,
+        "rouge2": 0.0,
+        "rougeL": 0.0
+      },
+      "TF-IDF": {
+        "resume": "Le vote latino Mardi, Hillary Clinton a conquis 65% de l'électorat latino, un résultat inférieur aux soutiens de Barack Obama, soutenu par 67% des Hispaniques en 2008 et 71% en 2012. Les électeurs de Sanders, de Jill Stein, et tous ceux qui sont en colère, ont perdu espoir face à un processus électoral qu'ils jugent obsolète et au système à deux partis qu'ils rejettent. 4.",
+        "rouge1": 0.14285714285714285,
+        "rouge2": 0.048780487804878044,
+        "rougeL": 0.07142857142857142
+      },
+      "TextRank": {
+        "resume": "Le vote latino Mardi, Hillary Clinton a conquis 65% de l'électorat latino, un résultat inférieur aux soutiens de Barack Obama, soutenu par 67% des Hispaniques en 2008 et 71% en 2012. L'électorat afro-américain Environ 88% des électeurs afro-américains ont soutenu Clinton, contre 8% pour Donald Trump, selon les chiffres reçus mercredi.",
+        "rouge1": 0.22535211267605632,
+        "rouge2": 0.08695652173913045,
+        "rougeL": 0.16901408450704225
+      },
+      "BARThez": {
+        "resume": "Hillary Clinton a été largement battue par Donald Trump, mais l'ancienne équipe de campagne de Barack Obama, Thione Niang, n'a pas réussi à convaincre les électeurs noirs de voter pour la démocrate, selon un sondage de Harris Interactive publié mercredi.",
+        "rouge1": 0.24137931034482757,
+        "rouge2": 0.07142857142857142,
+        "rougeL": 0.10344827586206898
+      }
+    },
+    {
+      "document": 53,
+      "reference": "Le prince Charles, 71 ans, présente des symptômes légers \"mais reste en bonne santé\", a déclaré un porte-parole.",
+      "Lead": {
+        "resume": "La duchesse de Cornouailles, 72 ans, a également été testée mais n'a pas le virus. Clarence House a déclaré que Charles et Camilla s'isolaient désormais d'eux-mêmes à Balmoral, ajoutant que le prince \"a travaillé à la maison ces derniers jours\".",
+        "rouge1": 0.22222222222222218,
+        "rouge2": 0.06557377049180327,
+        "rougeL": 0.12698412698412698
+      },
+      "TF-IDF": {
+        "resume": "Clarence House a déclaré que Charles et Camilla s'isolaient désormais d'eux-mêmes à Balmoral, ajoutant que le prince \"a travaillé à la maison ces derniers jours\". \"Il n'est pas possible de déterminer de qui le prince a attrapé le virus en raison du nombre élevé de personnes qu'il rencontre en tant que personnalité publique au cours des dernières semaines\".",
+        "rouge1": 0.17073170731707318,
+        "rouge2": 0.049999999999999996,
+        "rougeL": 0.07317073170731707
+      },
+      "TextRank": {
+        "resume": "Clarence House a déclaré que Charles et Camilla s'isolaient désormais d'eux-mêmes à Balmoral, ajoutant que le prince \"a travaillé à la maison ces derniers jours\". Une déclaration officielle explique que \"conformément à l'avis du gouvernement et des médecins, le prince et la duchesse s'isolent désormais chez eux en Écosse.",
+        "rouge1": 0.19178082191780824,
+        "rouge2": 0.05633802816901408,
+        "rougeL": 0.1095890410958904
+      },
+      "BARThez": {
+        "resume": "Le prince Charles et Camilla ont contracté le nouveau coronavirus. Selon Clarence House, la duchesse et la duchesse de Cornouailles ont été testées positives au Covid-19.",
+        "rouge1": 0.13043478260869565,
+        "rouge2": 0.09090909090909093,
+        "rougeL": 0.13043478260869565
+      }
+    },
+    {
+      "document": 54,
+      "reference": "Au Tchad le désespoir a poussé une centaine de diplômés sans emploi à brûler lundi leurs diplômes devant l'assemblée nationale.",
+      "Lead": {
+        "resume": "Moussokdjim Berodjingar témoigne avoir lui-même brûlé son diplôme de Master en lettres modernes.",
+        "rouge1": 0.057142857142857134,
+        "rouge2": 0.0,
+        "rougeL": 0.057142857142857134
+      },
+      "TF-IDF": {
+        "resume": "''Au Tchad l'accès à l'emploi dans le secteur privé n'est pas chose facile faute d'industrialisation du pays'' dit-il, joint par BBC Afrique. Un diplôme qui est pourtant le couronnement de longues études mais '' il ne vaut rien, il ne peut pas me garantir un emploi'' regrette-t-il.",
+        "rouge1": 0.18918918918918917,
+        "rouge2": 0.027777777777777776,
+        "rougeL": 0.13513513513513511
+      },
+      "TextRank": {
+        "resume": "témoigne avoir lui-même brûlé son diplôme de Master en lettres modernes. Par ce geste ils voulaient se faire entendre et protester contre la rareté de l'emploi dans le pays.",
+        "rouge1": 0.15384615384615383,
+        "rouge2": 0.0,
+        "rougeL": 0.07692307692307691
+      },
+      "BARThez": {
+        "resume": "Un responsable du Mouvement des étudiants au Tchad a brûlé son diplôme de Master en lettres modernes pour protester contre la rareté de l'emploi dans le secteur privé.",
+        "rouge1": 0.28,
+        "rouge2": 0.041666666666666664,
+        "rougeL": 0.19999999999999998
+      }
+    },
+    {
+      "document": 55,
+      "reference": "Le président du Nigeria, Muhammadu Buhari, a inauguré un nouveau train reliant la capitale nigériane à la ville de Kaduna.",
+      "Lead": {
+        "resume": "Le premier TGV du Nigeria, construit par une société publique chinoise, a coûté environ 850 millions de dollars. L'infrastructure construite par une société publique chinoise a coûté environ 850 millions de dollars.",
+        "rouge1": 0.18867924528301888,
+        "rouge2": 0.0392156862745098,
+        "rougeL": 0.18867924528301888
+      },
+      "TF-IDF": {
+        "resume": "Le premier TGV du Nigeria, construit par une société publique chinoise, a coûté environ 850 millions de dollars. Elle va rendre moins complexe le travail de beaucoup de personnes qui, travaillant à Abuja, sont obligées de se rendre souvent à Kaduna, en raison du coût élevé de la vie dans la capitale.",
+        "rouge1": 0.2777777777777778,
+        "rouge2": 0.05714285714285714,
+        "rougeL": 0.19444444444444445
+      },
+      "TextRank": {
+        "resume": "Le premier TGV du Nigeria, construit par une société publique chinoise, a coûté environ 850 millions de dollars. L'infrastructure construite par une société publique chinoise a coûté environ 850 millions de dollars.",
+        "rouge1": 0.18867924528301888,
+        "rouge2": 0.0392156862745098,
+        "rougeL": 0.18867924528301888
+      },
+      "BARThez": {
+        "resume": "Le chemin de fer Abuja-Kaduna va faciliter le transport des passagers et des marchandises.",
+        "rouge1": 0.17142857142857143,
+        "rouge2": 0.0,
+        "rougeL": 0.17142857142857143
+      }
+    },
+    {
+      "document": 56,
+      "reference": "Le défenseur sénégalais Kalidou Koulibaly estime que le match de ce jeudi contre la Colombie est une occasion pour lui \"de rendre l'Afrique fière\". Il l'a déclaré mercredi lors d'une conférence de presse.",
+      "Lead": {
+        "resume": "Le Sénégal a besoin d'un match nul pour se qualifier pour les huitièmes de finale. En effet, le Sénégal est la seule équipe africaine encore en lice à la coupe du monde pour jouer un match de qualification pour les huitièmes de finale.",
+        "rouge1": 0.275,
+        "rouge2": 0.02564102564102564,
+        "rougeL": 0.17500000000000002
+      },
+      "TF-IDF": {
+        "resume": "Répondant à la question de savoir si jouer en étant la dernière équipe africaine encore en course est une pression supplémentaire, Kalidou Koulibaly a répondu: \"On doit le prendre positivement. Avec quatre points au compteur contre trois pour son adversaire, l'équipe d'Aliou Cissé a besoin d'au moins un match nul pour se qualifier au second tour.",
+        "rouge1": 0.27368421052631575,
+        "rouge2": 0.04301075268817204,
+        "rougeL": 0.16842105263157897
+      },
+      "TextRank": {
+        "resume": "Le Sénégal a besoin d'un match nul pour se qualifier pour les huitièmes de finale. En effet, le Sénégal est la seule équipe africaine encore en lice à la coupe du monde pour jouer un match de qualification pour les huitièmes de finale.",
+        "rouge1": 0.275,
+        "rouge2": 0.02564102564102564,
+        "rougeL": 0.17500000000000002
+      },
+      "BARThez": {
+        "resume": "Le Sénégal affronte la Colombie jeudi à Samara pour le compte de la dernière journée des phases de groupe.",
+        "rouge1": 0.2909090909090909,
+        "rouge2": 0.03773584905660377,
+        "rougeL": 0.2181818181818182
+      }
+    },
+    {
+      "document": 57,
+      "reference": "Au Japon, une entreprise a trouvé un moyen original pour réduire le stress et l'anxiété chez ses employés.",
+      "Lead": {
+        "resume": "Cette thérapie censée créer un trait d'union entre collègues utilise des chats. Cette thérapie censée créer un trait d'union entre collègues utilise des chats.",
+        "rouge1": 0.044444444444444446,
+        "rouge2": 0.0,
+        "rougeL": 0.044444444444444446
+      },
+      "TF-IDF": {
+        "resume": "Trois hommes condamnés à nettoyer le zoo de Dubaï Angleterre : un python anorexique avale 800£ D'autres sociétés ont également misé sur les animaux pour contribuer à réduire stress et anxiété. De son côté, la firme de ressources humaines et recrutement Pasona Group a \"embauché\" à plein temps deux chèvres en 2011 et deux alpagas en 2013, en partie à des fins thérapeutiques.",
+        "rouge1": 0.1951219512195122,
+        "rouge2": 0.024999999999999998,
+        "rougeL": 0.14634146341463414
+      },
+      "TextRank": {
+        "resume": "Cette thérapie censée créer un trait d'union entre collègues utilise des chats. Cette thérapie censée créer un trait d'union entre collègues utilise des chats.",
+        "rouge1": 0.044444444444444446,
+        "rouge2": 0.0,
+        "rougeL": 0.044444444444444446
+      },
+      "BARThez": {
+        "resume": "Hidenobu Fukuda, patron de l'entreprise informatique Ferray au Japon, donne 5.000 yens (40 euros) par mois à qui sauve un chat.",
+        "rouge1": 0.23809523809523808,
+        "rouge2": 0.049999999999999996,
+        "rougeL": 0.14285714285714288
+      }
+    },
+    {
+      "document": 58,
+      "reference": "Les sages-femmes appellent les autorités sanitaires à fixer le poids qu'une femme peut prendre pendant la grossesse, sans que cela comporte un risque pour sa santé.",
+      "Lead": {
+        "resume": "La prise de poids pendant la grossesse \"non mesurée\" Au Royaume",
+        "rouge1": 0.2051282051282051,
+        "rouge2": 0.10810810810810811,
+        "rougeL": 0.2051282051282051
+      },
+      "TF-IDF": {
+        "resume": "Lire aussi:Au Ghana, des pilules pour accoucher d'\"un bébé clair de peau\" L'Institut national pour l'excellence en matière de santé et de soins (NICE en anglais) est en train de revoir ses consignes de poids recommandé pendant la grossesse. Selon les résultats d'une nouvelle étude de l'ICR publiée dans la revue Diabetologie, une trop grande prise ou perte de poids pendant la grossesse est souvent la cause des malformations notés chez beaucoup d'enfants âgés de sept ans.",
+        "rouge1": 0.16071428571428573,
+        "rouge2": 0.03636363636363637,
+        "rougeL": 0.08928571428571429
+      },
+      "TextRank": {
+        "resume": ", une femme sur cinq est en surpoids en début de grossesse et il n'existe hélas pas encore d'étude officiel fixant le poids normal durant la grossesse. Recommandations de l'institut de médecine sur la prise de poids pendant la grossesse.",
+        "rouge1": 0.2,
+        "rouge2": 0.11764705882352941,
+        "rougeL": 0.14285714285714285
+      },
+      "BARThez": {
+        "resume": "Les autorités sanitaires britanniques sont en train d'étudier la possibilité de conserver ou non les mêmes recommandations que les femmes en phase de préparation.",
+        "rouge1": 0.2641509433962264,
+        "rouge2": 0.07843137254901962,
+        "rougeL": 0.1886792452830189
+      }
+    },
+    {
+      "document": 59,
+      "reference": "Les mutineries ont repris lundi matin en Côte d'Ivoire avec des tirs nourris de soldats mutins pour réclamer des primes non payées à Bouaké (centre) mais aussi à Abidjan, où la situation est très tendue.",
+      "Lead": {
+        "resume": "Des tirs nourris ont été entendus lundi matin à Abidjan, selon des habitants. Des tirs nourris ont été entendus lundi matin à Abidjan, selon des habitants.",
+        "rouge1": 0.3225806451612903,
+        "rouge2": 0.13333333333333333,
+        "rougeL": 0.2580645161290323
+      },
+      "TF-IDF": {
+        "resume": "Dans les autres villes du pays comme Daloa dans le centre-ouest ou Bouaké, seconde ville de la Côte d'Ivoire, c'est également la confusion. Le général Touré Sékou, chef d'Etat major de l'armée ivoirienne, a affirmé dans un communiqué que les actes des mutins sont contraires à l'éthique militaire.",
+        "rouge1": 0.26666666666666666,
+        "rouge2": 0.04545454545454545,
+        "rougeL": 0.15555555555555556
+      },
+      "TextRank": {
+        "resume": "Des tirs nourris ont été entendus lundi matin à Abidjan, selon des habitants. Des tirs nourris ont été entendus lundi matin à Abidjan, selon des habitants.",
+        "rouge1": 0.3225806451612903,
+        "rouge2": 0.13333333333333333,
+        "rougeL": 0.2580645161290323
+      },
+      "BARThez": {
+        "resume": "Les voies d'accès aux camps militaires et notamment une des principales artères de la zone sont fermées.",
+        "rouge1": 0.1851851851851852,
+        "rouge2": 0.0,
+        "rougeL": 0.1851851851851852
+      }
+    },
+    {
+      "document": 60,
+      "reference": "Nommé en mars dernier, Marc Wilmots a échoué dans sa mission, celle de qualifier la Côte d'Ivoire pour la Coupe du Monde 2018. Il a annoncé son départ hier.",
+      "Lead": {
+        "resume": "Marc Wilmots n'est plus le sélectionneur de la Côte d'Ivoire, qui a manqué la qualification pour la Coupe du monde. Sept mois après sa nomination, le Belge a annoncé son départ ce mardi.",
+        "rouge1": 0.5538461538461538,
+        "rouge2": 0.3492063492063492,
+        "rougeL": 0.4923076923076923
+      },
+      "TF-IDF": {
+        "resume": "En six mois de mandat, l'ancien sélectionneur des Diables a connu la plus lourde défaite de l'histoire de la Côte d'Ivoire en amical aux Pays-Bas en mai (0-5). Une défaite précédent dans la foulée un revers contre la Guinée pour le début des éliminatoires de la Can (2-3), avant de s'imposer en septembre au Gabon pour les qualifications de la Coupe du Monde (0-3), de s'incliner à la surprise générale contre le même adversaire à Bouaké trois jours plus tard puis d'être accroché au Mali (0-0) et pour finir, cet échec cuisant contre le Maroc (0-2).",
+        "rouge1": 0.18840579710144928,
+        "rouge2": 0.08823529411764706,
+        "rougeL": 0.1739130434782609
+      },
+      "TextRank": {
+        "resume": "Marc Wilmots n'est plus le sélectionneur de la Côte d'Ivoire, qui a manqué la qualification pour la Coupe du monde. Marc Wilmots, arrivé sur le banc des Eléphants en avril dernier, a annoncé son départ ce mardi.",
+        "rouge1": 0.5507246376811593,
+        "rouge2": 0.3283582089552239,
+        "rougeL": 0.463768115942029
+      },
+      "BARThez": {
+        "resume": "Sept mois après sa nomination, Marc Wilmots a annoncé son départ de la fédération ivoirienne de football.",
+        "rouge1": 0.3829787234042553,
+        "rouge2": 0.22222222222222224,
+        "rougeL": 0.25531914893617025
+      }
+    },
+    {
+      "document": 61,
+      "reference": "Tous les musiciens et artistes sénégalais ont fait de poignants témoignages sur le musicien décédé mercredi à Paris des suites d'une infection pulmonaire.",
+      "Lead": {
+        "resume": "Habib Faye, le défunt bassiste du Super étoile, était un \"virtuose\" de la guitare. Youssou Ndour, le leader du \"Super étoile\"",
+        "rouge1": 0.08888888888888889,
+        "rouge2": 0.0,
+        "rougeL": 0.08888888888888889
+      },
+      "TF-IDF": {
+        "resume": "Pour Omar Pène, le leader du Super Diamono, qui a partagé sa carrière avec Adama Faye, son grand-frère, Habib \"était un homme très poli, très disponible, très discipliné et très intelligent\". Se considérant comme un membre à part entière de la famille du défunt, Ismaila Lo a témoigné de la générosité, de la courtoisie et du respect d'Habib Faye.",
+        "rouge1": 0.1176470588235294,
+        "rouge2": 0.0,
+        "rougeL": 0.07058823529411765
+      },
+      "TextRank": {
+        "resume": "Habib Faye, le défunt bassiste du Super étoile, était un \"virtuose\" de la guitare. Habib Faye, \"un immense bassiste et musicien\" s'en est allé, selon Omar Pène du Super Diamono.",
+        "rouge1": 0.14545454545454548,
+        "rouge2": 0.0,
+        "rougeL": 0.07272727272727274
+      },
+      "BARThez": {
+        "resume": "De nombreux artistes ont rendu hommage à Habib Faye, bassiste du groupe \"Super étoile\", décédé à l'âge de 85 ans.",
+        "rouge1": 0.22222222222222224,
+        "rouge2": 0.0,
+        "rougeL": 0.17777777777777778
+      }
+    },
+    {
+      "document": 62,
+      "reference": "Une mesure des autorités administratives limitant les espaces de circulation des motos-taxis à Yaoundé en est la cause.",
+      "Lead": {
+        "resume": "Richard B Onanena, Yaoundé, BBC Afrique",
+        "rouge1": 0.08,
+        "rouge2": 0.0,
+        "rougeL": 0.08
+      },
+      "TF-IDF": {
+        "resume": "Lire aussi : HRW dénonce des cas de torture au Cameroun Le gouvernement camerounais réfute les allégations de HRW Des engins ont été saisis par la police municipale au quartier Nkolbisson, à une dizaine de kilomètres du centre-ville de Yaoundé. S'adressant à un délégué du syndicat des conducteurs de motos-taxis, M. Evouna soutient que l'arrêté préfectoral interdisant certains axes aux motos sera appliqué de gré ou de force.",
+        "rouge1": 0.2222222222222222,
+        "rouge2": 0.022727272727272724,
+        "rougeL": 0.13333333333333333
+      },
+      "TextRank": {
+        "resume": "Les conducteurs de motos-taxis, mécontents à cause de l'immobilisation d'une centaine de motos, ont envahi la voirie municipale. S'adressant à un délégué du syndicat des conducteurs de motos-taxis, M. Evouna soutient que l'arrêté préfectoral interdisant certains axes aux motos sera appliqué de gré ou de force.",
+        "rouge1": 0.2535211267605634,
+        "rouge2": 0.02898550724637681,
+        "rougeL": 0.16901408450704222
+      },
+      "BARThez": {
+        "resume": "Au moins une personne a été blessée dans des échauffourées entre des conducteurs de motos-taxis et les forces de sécurité camerounaises.",
+        "rouge1": 0.3414634146341463,
+        "rouge2": 0.05128205128205128,
+        "rougeL": 0.24390243902439024
+      }
+    },
+    {
+      "document": 63,
+      "reference": "Les députés nigérians ont décidé d'ouvrir une enquête sur les fonds destinés à l'hôpital \"présidentiel\" dans la capitale Abuja.",
+      "Lead": {
+        "resume": "Le PDP soupçonne des détournement de fonds sur les salaires du personnel de l'hôpital de la Villa présidentielle. Le principal parti d'opposition, le People's Democratic Party (PDP), a estimé qu'il fallait enquêter au vu de \"l'état déplorable de la clinique\".",
+        "rouge1": 0.21212121212121213,
+        "rouge2": 0.06250000000000001,
+        "rougeL": 0.15151515151515152
+      },
+      "TF-IDF": {
+        "resume": "lire aussi : Nigeria: retour de Muhammadu Buhari Nigeria : Muhammadu Buhari prolonge son congé médical Buhari apparaît en public Aisha Buhari a indiqué que les médecins de l'hôpital de la Villa lui ont récemment conseillé de se faire soigner à l'étranger. La semaine dernière, Zahra Buhari, une des filles du président a également appelé sur son compte Instagram à enquêter sur ce centre hospitalier, après avoir constaté une pénurie de médicaments les plus basiques comme le paracétamol.",
+        "rouge1": 0.18181818181818182,
+        "rouge2": 0.041237113402061855,
+        "rougeL": 0.10101010101010101
+      },
+      "TextRank": {
+        "resume": "Le PDP soupçonne des détournement de fonds sur les salaires du personnel de l'hôpital de la Villa présidentielle. Le PDP soupçonne des détournement de fonds sur les salaires du personnel.",
+        "rouge1": 0.2692307692307692,
+        "rouge2": 0.08,
+        "rougeL": 0.1923076923076923
+      },
+      "BARThez": {
+        "resume": "La Première Dame nigériane, Aisha Buhari, a appelé les parlementaires à enquêter sur le manque d'équipements dans la clinique de la Villa présidentielle, qui a reçu plus de 11 milliards d'euros de financements publics.",
+        "rouge1": 0.2105263157894737,
+        "rouge2": 0.03636363636363636,
+        "rougeL": 0.14035087719298245
+      }
+    },
+    {
+      "document": 64,
+      "reference": "Des jumelles siamoises qui devaient mourir dans les jours qui ont suivi leur naissance sont, près de quatre ans plus tard, en train de s'installer dans leur école de Cardiff.",
+      "Lead": {
+        "resume": "Les filles ont des cœurs et des épines séparés, mais partagent un foie, une vessie et un système digestif Marième et Ndèye Ndiaye ont été amenées au Royaume-Uni depuis le Sénégal en 2017 par leur père Ibrahima pour être soignées au Great Ormond Street Hospital de Londres. Les filles, qui ont maintenant quatre ans, apprennent à se tenir debout et leur père estime que leurs progrès étaient \"une réussite herculéenne\".",
+        "rouge1": 0.19607843137254904,
+        "rouge2": 0.04,
+        "rougeL": 0.1372549019607843
+      },
+      "TF-IDF": {
+        "resume": "Les filles ont des cœurs et des épines séparés, mais partagent un foie, une vessie et un système digestif Marième et Ndèye Ndiaye ont été amenées au Royaume-Uni depuis le Sénégal en 2017 par leur père Ibrahima pour être soignées au Great Ormond Street Hospital de Londres. M. Ndiaye a fait venir les filles au Royaume-Uni grâce au financement d'une fondation caritative gérée par la Première dame du Sénégal, Marième Faye Sall, avant de demander l'asile.",
+        "rouge1": 0.12612612612612611,
+        "rouge2": 0.0,
+        "rougeL": 0.09009009009009009
+      },
+      "TextRank": {
+        "resume": "Les filles ont des cœurs et des épines séparés, mais partagent un foie, une vessie et un système digestif Marième et Ndèye Ndiaye ont été amenées au Royaume-Uni depuis le Sénégal en 2017 par leur père Ibrahima pour être soignées au Great Ormond Street Hospital de Londres. \"Des caractères différents\" \"Les enfants disent soit 'je suis l'ami de Marième', soit 'je suis l'ami de Ndèye'",
+        "rouge1": 0.1616161616161616,
+        "rouge2": 0.0,
+        "rougeL": 0.12121212121212122
+      },
+      "BARThez": {
+        "resume": "Dans un entretien accordé à l'AFP, le père de deux jumelles sénégalaises, Ibrahima Ndiaye, estime que les progrès de sa fille sont \"une réussite herculéenne\".",
+        "rouge1": 0.21052631578947367,
+        "rouge2": 0.0,
+        "rougeL": 0.10526315789473684
+      }
+    },
+    {
+      "document": 65,
+      "reference": "Le choc des clubs anglais entre Tottenham et Manchester City a été spectaculaire avec cinq buts inscrits lors des vingt premières minutes.",
+      "Lead": {
+        "resume": "L'international sénégalais Sadio Mane, artisan de la qualification de Liverpool en demi-finales de la Ligue des champion Malgré sa victoire 4 buts à 3, Manchester City est éliminé, en raison de sa défaite un but à zéro au match aller à Tottenham. Dans l'autre match, Liverpool, déjà vainqueur 2-0 à Anfield à l'aller s'est qualifié en dominant le FC Porto sur ses installations par 4 buts à 0.",
+        "rouge1": 0.125,
+        "rouge2": 0.02127659574468085,
+        "rougeL": 0.08333333333333334
+      },
+      "TF-IDF": {
+        "resume": "L'international sénégalais Sadio Mane, artisan de la qualification de Liverpool en demi-finales de la Ligue des champion Malgré sa victoire 4 buts à 3, Manchester City est éliminé, en raison de sa défaite un but à zéro au match aller à Tottenham. L'international sénégalais Sadio Mané a ouvert le score à la 28e minute sur un centre de l'égyptien Mohamed Salah qui va doubler le score.",
+        "rouge1": 0.15217391304347827,
+        "rouge2": 0.022222222222222223,
+        "rougeL": 0.08695652173913043
+      },
+      "TextRank": {
+        "resume": "L'international sénégalais Sadio Mane, artisan de la qualification de Liverpool en demi-finales de la Ligue des champion Malgré sa victoire 4 buts à 3, Manchester City est éliminé, en raison de sa défaite un but à zéro au match aller à Tottenham. Dans l'autre match, Liverpool, déjà vainqueur 2-0 à Anfield à l'aller s'est qualifié en dominant le FC Porto sur ses installations par 4 buts à 0.",
+        "rouge1": 0.125,
+        "rouge2": 0.02127659574468085,
+        "rougeL": 0.08333333333333334
+      },
+      "BARThez": {
+        "resume": "Manchester City est qualifié pour les demi-finales de la Ligue des Champions, en raison de sa défaite un but à zéro contre le FC Porto.",
+        "rouge1": 0.16666666666666669,
+        "rouge2": 0.043478260869565216,
+        "rougeL": 0.12499999999999997
+      }
+    },
+    {
+      "document": 66,
+      "reference": "Le président soudanais Omar Hassan Al-Bachir se rend en Russie le mois prochain, sur invitation de son homologue Vladimir Poutine.",
+      "Lead": {
+        "resume": "Le président soudanais Omar al-Bachir lors d'une conférence de presse à Khartoum Les autorités de Khartoum qui ont donné la nouvelle lundi ont signalé que c'est l'un des rares voyages du président Al Bachir à l'étranger.",
+        "rouge1": 0.22580645161290325,
+        "rouge2": 0.13333333333333333,
+        "rougeL": 0.22580645161290325
+      },
+      "TF-IDF": {
+        "resume": "Le ministère des Affaires étrangères du Soudan a déclaré que le président Bachir était invité par son homologue russe Vladimir Poutine pour discuter des questions bilatérales, régionales et globales. Cette visite, prévue dans la deuxième quinzaine du mois d'août, survient au moment où le Soudan attend une décision des Etats-Unis de lever son embargo commercial de 20 ans et d'autres sanctions majeures.",
+        "rouge1": 0.23255813953488375,
+        "rouge2": 0.07142857142857142,
+        "rougeL": 0.1627906976744186
+      },
+      "TextRank": {
+        "resume": "Le président soudanais Omar al-Bachir lors d'une conférence de presse à Khartoum Les autorités de Khartoum qui ont donné la nouvelle lundi ont signalé que c'est l'un des rares voyages du président Al Bachir à l'étranger.",
+        "rouge1": 0.22580645161290325,
+        "rouge2": 0.13333333333333333,
+        "rougeL": 0.22580645161290325
+      },
+      "BARThez": {
+        "resume": "Le président soudanais est poursuivi par la Cour pénale internationale pour crimes contre humanité.",
+        "rouge1": 0.17142857142857143,
+        "rouge2": 0.12121212121212123,
+        "rougeL": 0.17142857142857143
+      }
+    },
+    {
+      "document": 67,
+      "reference": "Le Bayern Munich a limogé jeudi son entraîneur Carlo Ancelotti, au lendemain de la défaite (0-3) contre le",
+      "Lead": {
+        "resume": "Le Bayern Munich a limogé jeudi son entraîneur Carlo Ancelotti. Paris Saint-Germain",
+        "rouge1": 0.625,
+        "rouge2": 0.6,
+        "rougeL": 0.625
+      },
+      "TF-IDF": {
+        "resume": ". \"A la suite d'une analyse en interne de la défaite 0-3 en Ligue des champions à Paris, le FC Bayern a libéré son entraîneur en chef Carlo Ancelotti de ses fonctions\", a indiqué le club sur son site internet. A lire aussi : Le Bayern furieux contre l'arbitrage Willy Sagnol entraîneur-adjoint du Bayern Allemagne : le Bayern surclasse Dortmund Willy Sagnol, 40 ans, nommé jeudi entraineur par intérim du Bayern Munich.",
+        "rouge1": 0.34782608695652173,
+        "rouge2": 0.17777777777777776,
+        "rougeL": 0.21739130434782608
+      },
+      "TextRank": {
+        "resume": ". \"A la suite d'une analyse en interne de la défaite 0-3 en Ligue des champions à Paris, le FC Bayern a libéré son entraîneur en chef Carlo Ancelotti de ses fonctions\", a indiqué le club sur son site internet. A lire aussi : Le Bayern furieux contre l'arbitrage Willy Sagnol entraîneur-adjoint du Bayern Allemagne : le Bayern surclasse Dortmund Willy Sagnol, 40 ans, nommé jeudi entraineur par intérim du Bayern Munich.",
+        "rouge1": 0.34782608695652173,
+        "rouge2": 0.17777777777777776,
+        "rougeL": 0.21739130434782608
+      },
+      "BARThez": {
+        "resume": "L'entraîneur du Bayern Munich, Willy Sagnol, prendra les rênes de l'équipe par intérim dimanche.",
+        "rouge1": 0.22857142857142856,
+        "rouge2": 0.0606060606060606,
+        "rougeL": 0.17142857142857143
+      }
+    },
+    {
+      "document": 68,
+      "reference": "Le chef de l'Etat guinéen, nouveau président en exercice de l'Union africaine (UA), a servi une leçon de ponctualité et d'assiduité à ses pairs qui viennent en retard aux réunions ou repartent avant la fin.",
+      "Lead": {
+        "resume": "Alpha Condé a dénoncé les retards de certains de ses pairs aux réunion de l'Union africaine. Alpha Condé appelle ses pairs à la ponctualité.",
+        "rouge1": 0.41269841269841273,
+        "rouge2": 0.13114754098360656,
+        "rougeL": 0.25396825396825395
+      },
+      "TF-IDF": {
+        "resume": "Si nous disons 10h00, nous devons commencer à 10h00\", a lancé Alpha Condé en présidant, devant ses pairs, la cérémonie de clôture du 28e sommet de l'UA, à Addis-Abeba. Selon l'AFP, plusieurs chefs d'Etat avaient déjà quitté Addis-Abeba, sans attendre la fin des travaux du sommet, lorsque leur pair guinéen faisait ces remarques.",
+        "rouge1": 0.3125,
+        "rouge2": 0.06382978723404256,
+        "rougeL": 0.14583333333333334
+      },
+      "TextRank": {
+        "resume": "Alpha Condé a dénoncé les retards de certains de ses pairs aux réunion de l'Union africaine. Si nous disons 10h00, nous devons commencer à 10h00\", a lancé Alpha Condé en présidant, devant ses pairs, la cérémonie de clôture du 28e sommet de l'UA, à Addis-Abeba.",
+        "rouge1": 0.3488372093023256,
+        "rouge2": 0.11904761904761907,
+        "rougeL": 0.20930232558139536
+      },
+      "BARThez": {
+        "resume": "Le président guinéen a dénoncé les retards de certains de ses pairs lors des réunions de l'Union africaine.",
+        "rouge1": 0.45614035087719296,
+        "rouge2": 0.14545454545454545,
+        "rougeL": 0.24561403508771928
+      }
+    },
+    {
+      "document": 69,
+      "reference": "L'attaquant gabonais a déclaré avoir retrouvé sa confiance après la victoire d'Arsenal face à Watford.",
+      "Lead": {
+        "resume": "L'attaquant gabonais a déclaré avoir retrouvé sa confiance après la victoire face à Watford. Pierre-Emerick Aubameyang affirme que son but qui a contribué à la victoire d'Arsenal face à Watford (3-0) ce dimanche, a renforcé sa confiance après un début de saison difficile en Premier League.",
+        "rouge1": 0.5074626865671642,
+        "rouge2": 0.4923076923076923,
+        "rougeL": 0.5074626865671642
+      },
+      "TF-IDF": {
+        "resume": "Pierre-Emerick Aubameyang affirme que son but qui a contribué à la victoire d'Arsenal face à Watford (3-0) ce dimanche, a renforcé sa confiance après un début de saison difficile en Premier League. \"Je me sens vraiment mieux, en janvier je n'ai pas beaucoup joué, donc c'était difficile quand je suis arrivé ici, mais je me sens beaucoup mieux et j'essaie de faire mon maximum pour l'équipe et le club\" a-t-il déclaré à la BBC.",
+        "rouge1": 0.26,
+        "rouge2": 0.163265306122449,
+        "rougeL": 0.16
+      },
+      "TextRank": {
+        "resume": "L'attaquant gabonais a déclaré avoir retrouvé sa confiance après la victoire face à Watford. Pierre-Emerick Aubameyang affirme que son but qui a contribué à la victoire d'Arsenal face à Watford (3-0) ce dimanche, a renforcé sa confiance après un début de saison difficile en Premier League.",
+        "rouge1": 0.5074626865671642,
+        "rouge2": 0.4923076923076923,
+        "rougeL": 0.5074626865671642
+      },
+      "BARThez": {
+        "resume": "Au lendemain de la victoire d'Arsenal contre Watford, Pierre-Emerick Aubameyang a déclaré que sa confiance était de retour.",
+        "rouge1": 0.48648648648648646,
+        "rouge2": 0.2857142857142857,
+        "rougeL": 0.27027027027027023
+      }
+    },
+    {
+      "document": 70,
+      "reference": "Au Somaliland, la poétesse Naema Qorane a été inculpée pour propagande antipatriotique.",
+      "Lead": {
+        "resume": "La poétesse, connue pour sa position favorable à l'unité de la Somalie a été inculpée lundi par le procureur général du Somaliland pour \"activité antinationale d'une citoyenne et mépris de la nation ou de l'Etat\". Elle a été au premier rang dans la défense d'une Somalie unifiée.",
+        "rouge1": 0.25396825396825395,
+        "rouge2": 0.09836065573770492,
+        "rougeL": 0.19047619047619047
+      },
+      "TF-IDF": {
+        "resume": "La poétesse, connue pour sa position favorable à l'unité de la Somalie a été inculpée lundi par le procureur général du Somaliland pour \"activité antinationale d'une citoyenne et mépris de la nation ou de l'Etat\". La poétesse, connue pour sa position favorable à l'unité de la Somalie a été inculpée lundi par le procureur général du Somaliland pour \"activité antinationale d'une citoyenne et mépris de la nation ou de l'Etat\".",
+        "rouge1": 0.1590909090909091,
+        "rouge2": 0.06976744186046512,
+        "rougeL": 0.1590909090909091
+      },
+      "TextRank": {
+        "resume": "La poétesse, connue pour sa position favorable à l'unité de la Somalie a été inculpée lundi par le procureur général du Somaliland pour \"activité antinationale d'une citoyenne et mépris de la nation ou de l'Etat\". Elle a déjà eu à être reçue par le Président somalien Mohamed Abdullahi Mohamed Farmaajo.",
+        "rouge1": 0.21538461538461542,
+        "rouge2": 0.09523809523809523,
+        "rougeL": 0.18461538461538463
+      },
+      "BARThez": {
+        "resume": "La poétesse somalienne Naema Ahmed Qorane a été inculpée pour \"activité antinationale d'une citoyenne et mépris de la nation ou de l'Etat\".",
+        "rouge1": 0.4444444444444444,
+        "rouge2": 0.29411764705882354,
+        "rougeL": 0.4444444444444444
+      }
+    },
+    {
+      "document": 71,
+      "reference": "L'expédition d'un vaccin contre le coronavirus à travers le monde sera le «plus grand défi de transport jamais réalisé», selon l'industrie du transport aérien.",
+      "Lead": {
+        "resume": "L'équivalent de 8 000 Boeing 747 sera nécessaire, a déclaré l'Association du transport aérien international (IATA). Il n'y a pas encore de vaccin Covid-19, mais l'IATA travaille déjà avec les compagnies aériennes, les aéroports, les organismes de santé mondiaux et les sociétés pharmaceutiques sur un plan de transport aérien mondial.",
+        "rouge1": 0.24390243902439027,
+        "rouge2": 0.075,
+        "rougeL": 0.14634146341463414
+      },
+      "TF-IDF": {
+        "resume": "Il n'y a pas encore de vaccin Covid-19, mais l'IATA travaille déjà avec les compagnies aériennes, les aéroports, les organismes de santé mondiaux et les sociétés pharmaceutiques sur un plan de transport aérien mondial. Lire aussi : Même si les compagnies aériennes se sont concentrées sur la livraison de fret pendant le grave fléchissement des vols de passagers, l'expédition de vaccins est beaucoup plus complexe.",
+        "rouge1": 0.21052631578947367,
+        "rouge2": 0.06451612903225806,
+        "rougeL": 0.10526315789473684
+      },
+      "TextRank": {
+        "resume": "L'équivalent de 8 000 Boeing 747 sera nécessaire, a déclaré l'Association du transport aérien international (IATA). Il n'y a pas encore de vaccin Covid-19, mais l'IATA travaille déjà avec les compagnies aériennes, les aéroports, les organismes de santé mondiaux et les sociétés pharmaceutiques sur un plan de transport aérien mondial.",
+        "rouge1": 0.24390243902439027,
+        "rouge2": 0.075,
+        "rougeL": 0.14634146341463414
+      },
+      "BARThez": {
+        "resume": "L'Association du transport aérien international (IATA) travaille déjà avec les compagnies aériennes, les aéroports, les organismes de santé mondiaux et les sociétés pharmaceutiques sur un plan de transport aérien mondial.",
+        "rouge1": 0.24137931034482757,
+        "rouge2": 0.10714285714285714,
+        "rougeL": 0.17241379310344826
+      }
+    },
+    {
+      "document": 72,
+      "reference": "Les développeurs - Pfizer et BioNTech - l'ont décrit comme \"un grand jour pour la science et l'humanité\".",
+      "Lead": {
+        "resume": "Leur vaccin a été testé sur 43 500 personnes dans six pays et aucun problème de sécurité n'a été soulevé. Les laboratoires prévoient de demander une autorisation d'urgence pour utiliser le vaccin d'ici la fin du mois.",
+        "rouge1": 0.13793103448275865,
+        "rouge2": 0.0,
+        "rougeL": 0.10344827586206896
+      },
+      "TF-IDF": {
+        "resume": "Le premier vaccin efficace contre le coronavirus peut empêcher plus de 90 % des personnes de contracter Covid-19, selon des résultats préliminaires. Le Dr Albert Bourla, président de Pfizer, a déclaré : \"nous pensons que cette étape représente un pas en avant significatif pour le monde dans notre bataille contre le Covid-19.\"",
+        "rouge1": 0.08571428571428573,
+        "rouge2": 0.0,
+        "rougeL": 0.08571428571428573
+      },
+      "TextRank": {
+        "resume": "- ou plus couramment 'essais de phase 3' - mais ce dernier est le premier à montrer des résultats.",
+        "rouge1": 0.0,
+        "rouge2": 0.0,
+        "rougeL": 0.0
+      },
+      "BARThez": {
+        "resume": "Le premier vaccin efficace contre le coronavirus à avoir été testé en plus de 30 ans est considéré comme le meilleur moyen de sortir des restrictions qui ont été imposées à nos vies. Cependant, il y a des défis logistiques.",
+        "rouge1": 0.06896551724137932,
+        "rouge2": 0.0,
+        "rougeL": 0.03448275862068966
+      }
+    },
+    {
+      "document": 73,
+      "reference": "L'ancien joueur de Schalke 04 Hiannick Kamba aurait été retrouvé vivant en Allemagne, quatre ans après sa mort présumée.",
+      "Lead": {
+        "resume": "Kamba était dans l'équipe junior de Schalke L'arrière droit congolais serait mort dans un accident de voiture dans son pays natal, le Congo, en janvier 2016, selon un article de la publication allemande Bild.",
+        "rouge1": 0.21428571428571427,
+        "rouge2": 0.037037037037037035,
+        "rougeL": 0.14285714285714285
+      },
+      "TF-IDF": {
+        "resume": "Comment le Covid-19 affecte les revenus des athlètes africains Coronavirus: Al Ahly va verser l'intégralité des salaires de ses joueurs Ismaila Sarr: deux clubs sénégalais réclament des versements à Watford Kamba serait rentré en Allemagne il y a deux ans. Yaya Touré apporte son soutien à Didier Drogba \"Le retour des compétitions de football sera difficile à cause du coronavirus\" L'arrière droit était engagé chez les jeunes de Schalke 04 aux côtés du gardien de but numéro un allemand Manuel Neuer avant de quitter le club en 2007.",
+        "rouge1": 0.14414414414414417,
+        "rouge2": 0.05504587155963303,
+        "rougeL": 0.10810810810810811
+      },
+      "TextRank": {
+        "resume": "L'arrière droit congolais serait mort dans un accident de voiture dans son pays natal, le Congo, en janvier 2016, selon un article de la publication allemande Bild. Sa réapparition a maintenant conduit à l'ouverture d'une enquête de police en Allemagne, qui se concentre sur l'ex-femme de Kamba",
+        "rouge1": 0.19444444444444445,
+        "rouge2": 0.02857142857142857,
+        "rougeL": 0.1111111111111111
+      },
+      "BARThez": {
+        "resume": "L'arrière droit congolais a été retrouvé mort dans un accident de voiture en Allemagne en janvier 2016, selon une publication allemande Bild.",
+        "rouge1": 0.3255813953488372,
+        "rouge2": 0.0975609756097561,
+        "rougeL": 0.23255813953488372
+      }
+    },
+    {
+      "document": 74,
+      "reference": "Ayant remporté le premier prix du Sénégal il y a deux ans, le jockey Fallou Diop, âgé de 19 ans, espère réaliser son rêve de courir en France l'année prochaine.",
+      "Lead": {
+        "resume": "\"Je veux être le meilleur jockey dans un autre pays que le mien\", dit-il. \"Au Maroc ou en France, partout où il y a des courses de chevaux.",
+        "rouge1": 0.30000000000000004,
+        "rouge2": 0.10344827586206898,
+        "rougeL": 0.16666666666666669
+      },
+      "TF-IDF": {
+        "resume": "\" A lire aussi : Ayant déjà abandonné l'école, Diop avait 12 ans lorsqu'il a décidé de quitter un apprentissage de couture et de se lancer dans les courses de chevaux. Vêtu de jaune et bleu vif, Diop a récemment mis ses compétences à l'épreuve sur l'hippodrome de Thiès, la troisième plus grande ville du Sénégal.",
+        "rouge1": 0.22471910112359553,
+        "rouge2": 0.022988505747126436,
+        "rougeL": 0.13483146067415733
+      },
+      "TextRank": {
+        "resume": "Diop et d'autres jockeys de Niaga suivent les leçons d'Adama Bao, dont la famille a maintenu un haras pendant trois générations. \"[Diop] est très doué\", dit Bao. \"",
+        "rouge1": 0.09999999999999999,
+        "rouge2": 0.0,
+        "rougeL": 0.06666666666666667
+      },
+      "BARThez": {
+        "resume": "Dans une interview accordée à Reuters, Diop, un jockey originaire de la région de Thiès (Sénégal) est revenu sur l'entrainement de son père, Adama Bao, qu'il qualifie de \"meilleur jockey\".",
+        "rouge1": 0.25396825396825395,
+        "rouge2": 0.0,
+        "rougeL": 0.12698412698412698
+      }
+    },
+    {
+      "document": 75,
+      "reference": "Des hommes armés ont attaqué dimanche une église dans le nord du Burkina Faso.",
+      "Lead": {
+        "resume": "Depuis 2015 des centaines de personnes ont été tués lors d'attaques terroristes Le bilan est très lourd.",
+        "rouge1": 0.1875,
+        "rouge2": 0.0,
+        "rougeL": 0.1875
+      },
+      "TF-IDF": {
+        "resume": "C'est l'église catholique de Dablo, localité située dans la province du Sanmatenga dans le nord du pays qui a été attaquée dimanche matin. \"Après avoir échoué à opposer les communautés, les groupes terroristes s'attaquent maintenant à la religion dans le funeste dessein de nous diviser\" a rappelé le gouvernement dans un communiqué.",
+        "rouge1": 0.17391304347826086,
+        "rouge2": 0.08955223880597016,
+        "rougeL": 0.1449275362318841
+      },
+      "TextRank": {
+        "resume": "Depuis 2015 des centaines de personnes ont été tués lors d'attaques terroristes Six personnes tuées au Burkina Faso",
+        "rouge1": 0.24242424242424243,
+        "rouge2": 0.06451612903225808,
+        "rougeL": 0.24242424242424243
+      },
+      "BARThez": {
+        "resume": "Une église catholique de Dablo, dans le nord du Burkina Faso, a été attaquée par des assaillants armés. Six personnes ont été tuées.",
+        "rouge1": 0.5945945945945946,
+        "rouge2": 0.3428571428571428,
+        "rougeL": 0.4324324324324324
+      }
+    },
+    {
+      "document": 76,
+      "reference": "Les secouristes ont retrouvé le corps d'une jeune fille qui s'est noyée alors qu'elle tentait de secourir un homme dans la banlieue kenyane.",
+      "Lead": {
+        "resume": "Elle se noie en tentant de secourir un homme dans une rivière au Kenya. Agée de 19 ans, Ann Nduku s'est noyée dans la rivière Kandisi, dans la banlieue kenyane.",
+        "rouge1": 0.45614035087719296,
+        "rouge2": 0.3272727272727273,
+        "rougeL": 0.3157894736842105
+      },
+      "TF-IDF": {
+        "resume": "Au moins 24 morts dans des glissements de terrain au Kenya Au Kenya, l'Église catholique refuse l'argent des politiciens Au moins sept personnes se sont noyées dans la même rivière au cours des deux dernières années, d'après les riverains. La tante de la victime Maryam Zenneth accuse les autorités qui ne parviennent pas à terminer la construction d'un pont important reliant le village au marché de la ville de Rongai.",
+        "rouge1": 0.16,
+        "rouge2": 0.02040816326530612,
+        "rougeL": 0.08
+      },
+      "TextRank": {
+        "resume": "Interrogée par la BBC, sa maman Elizabeth Mutuku raconte comment elle a essayé d'aider sa fille sans succès. Un ancien pont a été enlevé, il y a deux ans, et la construction du nouveau pont est toujours en cours, et pour se rendre de l'autre coté de la rivière, les riverains utilisent des tremplins.",
+        "rouge1": 0.1951219512195122,
+        "rouge2": 0.0,
+        "rougeL": 0.12195121951219513
+      },
+      "BARThez": {
+        "resume": "Au moins sept personnes se sont noyées dans la même rivière au cours des deux dernières années.",
+        "rouge1": 0.0930232558139535,
+        "rouge2": 0.048780487804878044,
+        "rougeL": 0.0930232558139535
+      }
+    },
+    {
+      "document": 77,
+      "reference": "Le continent a été \"attristé par la mort d'un révolutionnaire\", a déclaré le président de la République démocratique du Congo (RDC), Felix Tshisekedi.",
+      "Lead": {
+        "resume": "M. Magufuli est décédé la semaine dernière à la suite de complications cardiaques, à l'âge de 61 ans. Son successeur, la présidente Samia Suluhu Hassan, s'est souvenue de lui comme d'un champion des pauvres et d'un homme religieux.",
+        "rouge1": 0.15151515151515152,
+        "rouge2": 0.03125000000000001,
+        "rougeL": 0.09090909090909091
+      },
+      "TF-IDF": {
+        "resume": "Les dirigeants tanzaniens qui ont assisté aux funérailles et la majorité des milliers de personnes présentes au stade de Dodoma n'ont pas porté de masque facial ni observé la distanciation sociale Dans son oraison funèbre, le président du Malawi, Lazarus Chakwera, a qualifié M. Magufuli de \"meilleur fils de l'Afrique\" dont la \"vie de service\" restera dans les mémoires.",
+        "rouge1": 0.16470588235294117,
+        "rouge2": 0.024096385542168676,
+        "rougeL": 0.1176470588235294
+      },
+      "TextRank": {
+        "resume": "Qu'ont dit les dirigeants africains ? \"Le swahili a été introduit dans les écoles sud-africaines en hommage au défunt président John Magufuli qui a insisté sur son utilisation\", a déclaré M. Ramaphosa.",
+        "rouge1": 0.2105263157894737,
+        "rouge2": 0.07272727272727272,
+        "rougeL": 0.1754385964912281
+      },
+      "BARThez": {
+        "resume": "L'ancien président de la République démocratique du Congo, M. Magufuli, est décédé la semaine dernière à l'âge de 61 ans. Ses funérailles ont eu lieu dimanche à Dar es Salaam, dans le nord-ouest de la Tanzanie.",
+        "rouge1": 0.2857142857142857,
+        "rouge2": 0.19672131147540983,
+        "rougeL": 0.22222222222222224
+      }
+    },
+    {
+      "document": 78,
+      "reference": "Les chefs d'État de l’Union du fleuve Mano ont décidé de lancer un plan zéro Ebola en 60 jours, à compter du \"15 février 2015\", en Guinée, en Sierra Leone et au Liberia, les trois pays les plus touchés par l'épidémie.",
+      "Lead": {
+        "resume": "Le président guinéen Alpha Condé (D), le président Ernest Bai Koroma de Sierra Leone (G) et de la présidente libérienne Ellen Johnson Sirleaf (C_ Ce sommet extraordinaire qui s’est tenu dimanche à Conakry, la capitale guinéenne, visait à trouver une stratégie commune et coordonnée pour vaincre Ebola, et à harmoniser un plan de relance économique post-Ebola.",
+        "rouge1": 0.19607843137254902,
+        "rouge2": 0.039999999999999994,
+        "rougeL": 0.11764705882352941
+      },
+      "TF-IDF": {
+        "resume": "Ce sommet extraordinaire qui s’est tenu dimanche à Conakry, la capitale guinéenne, visait à trouver une stratégie commune et coordonnée pour vaincre Ebola, et à harmoniser un plan de relance économique post-Ebola. Les dirigeants de l'Union du fleuve Mano comptent déposer un plan d'aide budgétaire à l'Union européenne (UE) en mars prochain afin de soutenir leur nouvelle stratégie.",
+        "rouge1": 0.29906542056074764,
+        "rouge2": 0.11428571428571428,
+        "rougeL": 0.205607476635514
+      },
+      "TextRank": {
+        "resume": "Trois chefs d’Etats ont assisté à ce sommet, le président guinéen Alpha Condé, le président Ernest Bai Koroma de Sierra Leone et de la présidente libérienne Ellen Johnson Sirleaf. Il a demandé aux représentants de l’Union du fleuve",
+        "rouge1": 0.3333333333333333,
+        "rouge2": 0.17073170731707318,
+        "rougeL": 0.1904761904761905
+      },
+      "BARThez": {
+        "resume": "Plus de 9 000 personnes ont été tuées en Afrique de l'Ouest depuis l’apparition de la maladie en Guinée en décembre 2013.",
+        "rouge1": 0.29411764705882354,
+        "rouge2": 0.09090909090909091,
+        "rougeL": 0.1764705882352941
+      }
+    },
+    {
+      "document": 79,
+      "reference": "Epinglé dans le cadre du fair-play financier (FPF), le Paris-SG a plaidé son cas vendredi lors d'une réunion au siège de l'UEFA à Nyon.",
+      "Lead": {
+        "resume": "Nasser Al -",
+        "rouge1": 0.0,
+        "rouge2": 0.0,
+        "rougeL": 0.0
+      },
+      "TF-IDF": {
+        "resume": "Ce dispositif a été mis en place par l'UEFA au début des années 2010 pour contraindre les clubs engagés dans les compétitions européennes à ne pas dépenser plus qu'ils ne gagnent. Le PSG encourt des sanctions de la part de l'UEFA, car le club avait déjà été puni en 2014 à la suite d'un contrat passé avec l'Office de tourisme du Qatar, que l'UEFA avait jugé surévalué.",
+        "rouge1": 0.21782178217821782,
+        "rouge2": 0.0404040404040404,
+        "rougeL": 0.1386138613861386
+      },
+      "TextRank": {
+        "resume": "Le patron du PSG soupçonné de corruption PSG, la vie sans Neymar PSG: Le PSG encourt des sanctions de la part de l'UEFA, car le club avait déjà été puni en 2014 à la suite d'un contrat passé avec l'Office de tourisme du Qatar, que l'UEFA avait jugé surévalué.",
+        "rouge1": 0.19753086419753085,
+        "rouge2": 0.05063291139240507,
+        "rougeL": 0.17283950617283952
+      },
+      "BARThez": {
+        "resume": "Le club parisien est visé depuis septembre par une \"enquête formelle\" diligentée par l'instance chargée de faire respecter le FPF.",
+        "rouge1": 0.24489795918367344,
+        "rouge2": 0.0,
+        "rougeL": 0.12244897959183672
+      }
+    },
+    {
+      "document": 80,
+      "reference": "Le Nigeria est le dernier d'une longue liste de pays à adopter des mesures de restriction contre les Crypto-monnaies. Voici 6 choses à savoir sur cette argent d'un nouveau genre.",
+      "Lead": {
+        "resume": "Différents types de crypto-monnaie Vendredi dernier, la Banque centrale du Nigeria a interdit le commerce de Crypto monnaie [Dogecoin, Bitcoin, Ethereum] dans le pays d'Afrique anglophone.",
+        "rouge1": 0.2950819672131148,
+        "rouge2": 0.0,
+        "rougeL": 0.16393442622950818
+      },
+      "TF-IDF": {
+        "resume": "Certains experts pensent que, puisque les transactions avec la cryptomonnaie sont largement non réglementées, anonymes et intraçables, elle est devenue une sorte d'aide pour des choses comme le blanchiment d'argent, le terrorisme, les activités criminelles, pour acheter des armes légères, des armes et même pour échapper à l'impôt. Mais une recherche effectuée et publiée par la Deutsche Bank allemande indique qu'il est possible qu'à terme l'inflation devienne courante et constitue un gros problème pour l'argent et que si cela se produisait, la demande de devises alternatives sera probablement élevée d'ici 2030.",
+        "rouge1": 0.21212121212121213,
+        "rouge2": 0.0,
+        "rougeL": 0.10606060606060606
+      },
+      "TextRank": {
+        "resume": "Qu'est-ce donc que la crypto-monnaie ? La crypto-monnaie est une monnaie numérique ou virtuelle.",
+        "rouge1": 0.12000000000000001,
+        "rouge2": 0.0,
+        "rougeL": 0.08
+      },
+      "BARThez": {
+        "resume": "Alors que certains pays comme l'Amérique ont adopté une position positive sur l'utilisation de la cryptomonnaie pour les transactions, d'autres sont toujours sur la sellette ou l'ont interdit à juste titre depuis 2017.",
+        "rouge1": 0.20000000000000004,
+        "rouge2": 0.0,
+        "rougeL": 0.11428571428571428
+      }
+    },
+    {
+      "document": 81,
+      "reference": "La Tunisie, la Côte d'Ivoire et le Maroc tiennent la corde.",
+      "Lead": {
+        "resume": "**** PLUS BAS LES DIFFERENTS GROUPES ET LES CLASSEMENTS",
+        "rouge1": 0.1,
+        "rouge2": 0.0,
+        "rougeL": 0.1
+      },
+      "TF-IDF": {
+        "resume": "Le Sénégal prend le pouvoir Cap-Verdiens et Sénégalais étaient au courant du résultat du match Afrique du Sud-Burkina Faso, soldé par une lourde défaite des Etalons au FNB Stadium de Johannesburg, 3-1. A l'ouverture de la marque de Diafra Sakho, à la 82e minute, Cheikh Ndoye, sorti du banc a porté l'estocade aux Requins Bleus du Cap Vert, sur une frappe bien enroulée des 25 mètres qui n'a laissé aucune chance au portier capverdien;",
+        "rouge1": 0.08695652173913045,
+        "rouge2": 0.0,
+        "rougeL": 0.04347826086956522
+      },
+      "TextRank": {
+        "resume": "Groupe B Groupe C Groupe D",
+        "rouge1": 0.1111111111111111,
+        "rouge2": 0.0,
+        "rougeL": 0.1111111111111111
+      },
+      "BARThez": {
+        "resume": "PLUS BAS LES DIFFERENTS GROUPES ET LES CLASSEMENTS  Les Nigérians ont décroché la qualification pour la CAN 2018 en disposant de la Zambie, 1-0, grâce à un but d'Alex Iwobi.",
+        "rouge1": 0.22727272727272727,
+        "rouge2": 0.0,
+        "rougeL": 0.13636363636363635
+      }
+    },
+    {
+      "document": 82,
+      "reference": "Isaias Afeworki a entamé samedi une visite historique en Ethiopie pour soutenir le processus de paix entre les deux voisins d'Afrique de l'Est, qui ont mis fin à vingt ans de guerre, la semaine dernière.",
+      "Lead": {
+        "resume": "Isaias Afeworki (à gauche) doit assister à la réouverture de l'ambassade de son pays à Addis Abeba. Le chef de l'Etat érythréen a été accueilli par le Premier ministre éthiopien Abiy Ahmed à son arrivée à Addis Abeba, pour une visite officielle de trois jours.",
+        "rouge1": 0.30952380952380953,
+        "rouge2": 0.07317073170731707,
+        "rougeL": 0.16666666666666666
+      },
+      "TF-IDF": {
+        "resume": "Le chef de l'Etat érythréen a été accueilli par le Premier ministre éthiopien Abiy Ahmed à son arrivée à Addis Abeba, pour une visite officielle de trois jours. LIRE AUSSI : L’Érythrée veut renouer le dialogue avec l’Éthiopie L'Erythrée répond à l'appel de l'Ethiopie L'Érythrée a déclaré son indépendance de l'Éthiopie en 1993, après avoir chassé les troupes éthiopiennes en 1991, au terme d'une guerre qui a duré trois ans.",
+        "rouge1": 0.29565217391304344,
+        "rouge2": 0.035398230088495575,
+        "rougeL": 0.1565217391304348
+      },
+      "TextRank": {
+        "resume": "Isaias Afeworki (à gauche) doit assister à la réouverture de l'ambassade de son pays à Addis Abeba. Selon les médias éthiopiens, Isaias Afeworki doit assister, durant sa visite, à la réouverture de l'ambassade d'Érythrée à Addis Abeba.",
+        "rouge1": 0.28571428571428575,
+        "rouge2": 0.05333333333333333,
+        "rougeL": 0.18181818181818182
+      },
+      "BARThez": {
+        "resume": "Le chef de l'Etat érythréen a été accueilli par le Premier ministre éthiopien Abiy Ahmed à son arrivée à Addis Abeba.",
+        "rouge1": 0.16949152542372883,
+        "rouge2": 0.03508771929824561,
+        "rougeL": 0.13559322033898308
+      }
+    },
+    {
+      "document": 83,
+      "reference": "Un système de métro léger sera opérationnel à l'île Maurice à partir de septembre 2019.",
+      "Lead": {
+        "resume": "Il sera financé par un don indien de 9,9 milliards de roupies (240 millions d'euros) et la différence par une ligne de crédit à des conditions avantageuses ouvertes par le même gouvernement indien. Selon le Premier ministre mauricien Pravind Jugnauth, le métro léger doit relier la capitale Port-Louis à la ville de Curepipe, dans le centre de l'île, sur un tracé de 26 km.",
+        "rouge1": 0.2380952380952381,
+        "rouge2": 0.048780487804878044,
+        "rougeL": 0.19047619047619047
+      },
+      "TF-IDF": {
+        "resume": "Il sera financé par un don indien de 9,9 milliards de roupies (240 millions d'euros) et la différence par une ligne de crédit à des conditions avantageuses ouvertes par le même gouvernement indien. Selon le Premier ministre mauricien Pravind Jugnauth, le métro léger doit relier la capitale Port-Louis à la ville de Curepipe, dans le centre de l'île, sur un tracé de 26 km.",
+        "rouge1": 0.2380952380952381,
+        "rouge2": 0.048780487804878044,
+        "rougeL": 0.19047619047619047
+      },
+      "TextRank": {
+        "resume": "Il sera financé par un don indien de 9,9 milliards de roupies (240 millions d'euros) et la différence par une ligne de crédit à des conditions avantageuses ouvertes par le même gouvernement indien. Il sera financé par un don indien de 9,9 milliards de roupies (240 millions d'euros) et la différence par une ligne de crédit à des conditions avantageuses ouvertes par le même gouvernement indien.",
+        "rouge1": 0.1395348837209302,
+        "rouge2": 0.0,
+        "rougeL": 0.09302325581395347
+      },
+      "BARThez": {
+        "resume": "Le projet de métro léger doit relier la capitale Port-Louis à la ville de Curepipe, dans le centre de l'île Maurice, sur un tracé de 26 km.",
+        "rouge1": 0.4,
+        "rouge2": 0.18604651162790697,
+        "rougeL": 0.35555555555555557
+      }
+    },
+    {
+      "document": 84,
+      "reference": "La France a nié avoir violé un embargo sur les armes décrété par l'ONU après que quatre de ses missiles antichars ont été retrouvés sur une base loyale à un général libyen rebelle.",
+      "Lead": {
+        "resume": "Les missiles ont été trouvés par des soldats du gouvernement soutenu par l'ONU. Le ministère français des Armées affirme que les missiles Javelin \"inutilisables\" de fabrication américaine n'ont jamais été destinés à être passés à un groupe quelconque, et qu'ils devaient être détruits.",
+        "rouge1": 0.275,
+        "rouge2": 0.10256410256410256,
+        "rougeL": 0.25
+      },
+      "TF-IDF": {
+        "resume": "Aucune autorité n'exerce un contrôle total sur la Libye et le pays est extrêmement instable, déchiré entre plusieurs factions politiques et militaires, dont les deux plus importantes sont le Premier ministre Fayez Mustafa al-Sarraj et le général Haftar. Le général est actif dans la politique libyenne depuis plus de quarante ans et a été l'un des proches alliés de Kadhafi jusqu'à ce qu'un conflit à la fin des années 1980 l'oblige à vivre en exil aux Etats-Unis.",
+        "rouge1": 0.18644067796610167,
+        "rouge2": 0.0,
+        "rougeL": 0.11864406779661017
+      },
+      "TextRank": {
+        "resume": "Cependant, ils ont été découverts dans un camp au sud de la capitale Tripoli, utilisé par les forces loyales au général Khalifa Haftar. lire aussi L'ONU renouvelle l'embargo sur les armes en Libye Des Turcs pris en otage en Libye",
+        "rouge1": 0.34210526315789475,
+        "rouge2": 0.13513513513513514,
+        "rougeL": 0.13157894736842105
+      },
+      "BARThez": {
+        "resume": "Selon le ministère français des Armées, les missiles Javelin \"inutilisables\" de fabrication américaine n'ont jamais été destinés à être passés à un groupe quelconque.",
+        "rouge1": 0.23728813559322035,
+        "rouge2": 0.03508771929824561,
+        "rougeL": 0.20338983050847456
+      }
+    },
+    {
+      "document": 85,
+      "reference": "Les avocats du maire de Dakar, Khalifa Sall, annoncent qu'ils vont interjeter appel après le verdict condamnant leur client à 5 ans de prison et 5 millions d'amende.",
+      "Lead": {
+        "resume": "Khalifa Sall est condamné à 5 ans de prison fermes et à 5 millions de FCFA d'amende. \"Nous allons interjeter appel.",
+        "rouge1": 0.576923076923077,
+        "rouge2": 0.32,
+        "rougeL": 0.4615384615384615
+      },
+      "TF-IDF": {
+        "resume": "Le parquet avait requis sept ans d'emprisonnement à l'encontre de Khalifa Sall, poursuivi avec sept de ses collaborateurs pour un détournement présumé de 1,83 milliard de FCFA entre 2011 et 2015. Khalifa Sall condamné à cinq ans de prison La mairie de Dakar se constitue partie civile Sénégal: la défense de Khalifa Sall a misé sa dernière carte Procès",
+        "rouge1": 0.23913043478260868,
+        "rouge2": 0.08888888888888889,
+        "rougeL": 0.15217391304347824
+      },
+      "TextRank": {
+        "resume": "Khalifa Sall est condamné à 5 ans de prison fermes et à 5 millions de FCFA d'amende. Khalifa Sall condamné à cinq ans de prison La mairie de Dakar se constitue partie civile Sénégal: la défense de Khalifa Sall a misé sa dernière carte Procès",
+        "rouge1": 0.3684210526315789,
+        "rouge2": 0.2162162162162162,
+        "rougeL": 0.31578947368421056
+      },
+      "BARThez": {
+        "resume": "Le parquet avait requis sept ans de prison à l'encontre de Khalifa Sall, poursuivi avec sept de ses collaborateurs pour un détournement présumé de 1,83 milliard de FCFA entre 2011 et 2015.",
+        "rouge1": 0.28125,
+        "rouge2": 0.0967741935483871,
+        "rougeL": 0.15625
+      }
+    },
+    {
+      "document": 86,
+      "reference": "Après avoir célébré la messe et rangé leurs aubes, \"des milliers\" de prêtres catholiques profiteraient de la vie gay de Rome.",
+      "Lead": {
+        "resume": "Par Lioman Lima, BBC Selon le journaliste français Frédéric Martel, la majorité des prêtres du Vatican sont homosexuels. C'est l'une des conclusions tirées par le journaliste français Frédéric Martel dans \"Sodoma, enquête au cœur du Vatican\", un livre paru jeudi dernier.",
+        "rouge1": 0.09374999999999999,
+        "rouge2": 0.0,
+        "rougeL": 0.09374999999999999
+      },
+      "TF-IDF": {
+        "resume": "\"J'ai découvert que le Vatican est une organisation gay à son plus haut niveau, une structure formée en grande partie par des homosexuels qui répriment leur sexualité pendant la journée, mais qui le soir, peuvent souvent prendre un taxi et se rendre dans un bar gay\", affirme l'auteur. Lire aussi : L'Eglise a détruit des preuves de cas d'abus sexuels L'Église catholique présente ses excuses Mais Martel, qui est gay, affirme que le problème au sein de l'Eglise ne réside pas dans les choix sexuels des prêtres, mais dans le \"double standard de morale\" de l'institution en matière de sexualité.",
+        "rouge1": 0.12598425196850394,
+        "rouge2": 0.0,
+        "rougeL": 0.11023622047244094
+      },
+      "TextRank": {
+        "resume": "Par Lioman Lima, BBC Selon le journaliste français Frédéric Martel, la majorité des prêtres du Vatican sont homosexuels. Le livre du journaliste français Frédéric Martel affirme que de nombreux prêtres du Vatican mènent une double vie.",
+        "rouge1": 0.17543859649122806,
+        "rouge2": 0.0,
+        "rougeL": 0.17543859649122806
+      },
+      "BARThez": {
+        "resume": "Dans \"Sodoma, enquête au cœur du Vatican\", le journaliste français Frédéric Martel révèle que la majorité des prêtres du Vatican sont homosexuels.",
+        "rouge1": 0.1395348837209302,
+        "rouge2": 0.0,
+        "rougeL": 0.1395348837209302
+      }
+    },
+    {
+      "document": 87,
+      "reference": "Les autorités chinoises ont annoncé l'interdiction des parodies illicites de chants patriotiques.",
+      "Lead": {
+        "resume": "Les jardins du temple Yu Yuan à Shanghai, vestiges du passé chinois. Le ministère chinois de la Culture a déclaré que les sites web doivent respecter l'histoire et les œuvres d'art classiques.",
+        "rouge1": 0.12765957446808512,
+        "rouge2": 0.0,
+        "rougeL": 0.0851063829787234
+      },
+      "TF-IDF": {
+        "resume": "Le ministère chinois de la Culture a déclaré que les sites web doivent respecter l'histoire et les œuvres d'art classiques. Les autorités ont déclaré qu'ils donnaient réponse aux plaintes des citoyens après qu'une vidéo a été diffusée en ligne par un groupe d'enseignants de la province orientale du Shandong en Chine.",
+        "rouge1": 0.17391304347826086,
+        "rouge2": 0.029850746268656716,
+        "rougeL": 0.14492753623188406
+      },
+      "TextRank": {
+        "resume": "-formes chinoises en ligne ont été sommées de supprimer près de 4000 clips vidéo et plus de 150 chansons. Les autorités ont déclaré qu'ils donnaient réponse aux plaintes des citoyens après qu'une vidéo a été diffusée en ligne par un groupe d'enseignants de la province orientale du Shandong en Chine.",
+        "rouge1": 0.18181818181818182,
+        "rouge2": 0.03125,
+        "rougeL": 0.15151515151515152
+      },
+      "BARThez": {
+        "resume": "Les sites web chinois ont été sommés de supprimer plus de 3000 clips vidéo et plus de 150 chansons.",
+        "rouge1": 0.18749999999999997,
+        "rouge2": 0.0,
+        "rougeL": 0.18749999999999997
+      }
+    },
+    {
+      "document": 88,
+      "reference": "Un commentaire de l'ancien international français, Daniel Bravo, s'exprimant mercredi sur la bonne saison réalisée par Nuno Da Costa, sur beIN Sports alimente le débat dans le monde du football.",
+      "Lead": {
+        "resume": "L'ancien joueur du PSG, consultant foot de beIN Sports s'est attiré les foudres des internautes. Daniel Bravo, l'ancien sociétaire du Paris Saint-Germain (PSG), par ailleurs consultant foot sur cette chaîne sportive, a déclaré que la performance de Nuno Da Costa était \"pas mal pour un noir\": \"Six buts, cinq passent décisives, c'est pas mal pour un noir... euh un joueur qui n'a été titulaire que 17 fois\".",
+        "rouge1": 0.30476190476190473,
+        "rouge2": 0.0970873786407767,
+        "rougeL": 0.17142857142857143
+      },
+      "TF-IDF": {
+        "resume": "Daniel Bravo, l'ancien sociétaire du Paris Saint-Germain (PSG), par ailleurs consultant foot sur cette chaîne sportive, a déclaré que la performance de Nuno Da Costa était \"pas mal pour un noir\": \"Six buts, cinq passent décisives, c'est pas mal pour un noir... euh un joueur qui n'a été titulaire que 17 fois\". Mais les excuses de Daniel Bravo, de sa chaîne ainsi que le tweet de Nuna Da Costa, n'ont pas calmé les ardeurs sur les réseaux sociaux, déjà en ébullition à cause de la polémique suscitée par les chants racistes contre Matuidi et Keane à Cagliari (Italie).",
+        "rouge1": 0.22222222222222224,
+        "rouge2": 0.06015037593984963,
+        "rougeL": 0.11851851851851852
+      },
+      "TextRank": {
+        "resume": "Les excuses de la chaîne La chaine de sport s'est vite excusée auprès de ses téléspectateurs à travers un communiqué condamnant la maladresse de Daniel Bravo. Nuno Da Costa, le jeune attaquant de Strasbourg est auteur d'une belle saison en club.",
+        "rouge1": 0.29333333333333333,
+        "rouge2": 0.0821917808219178,
+        "rougeL": 0.21333333333333332
+      },
+      "BARThez": {
+        "resume": "Daniel Bravo, consultant foot de beIN Sports, s'est attiré les foudres des internautes après la performance de Nuno Da Costa, l'attaquant de Strasbourg.",
+        "rouge1": 0.3859649122807018,
+        "rouge2": 0.14545454545454548,
+        "rougeL": 0.2456140350877193
+      }
+    },
+    {
+      "document": 89,
+      "reference": "Un député ukrainien s'est excusé après avoir été photographié en train de discuter avec une femme que l'on croit être une prostituée sur son téléphone au Parlement.",
+      "Lead": {
+        "resume": "Le député Bohdan Yaremenko a été photographié en train de ; qrchqnder les services d'une prostituée.",
+        "rouge1": 0.35555555555555557,
+        "rouge2": 0.23255813953488372,
+        "rougeL": 0.35555555555555557
+      },
+      "TF-IDF": {
+        "resume": "\"Un député, le chef de la commission des relations étrangères, un père de famille discute avec une prostituée au Parlement pour... faire des farces aux journalistes\", a déclaré sarcastique le journaliste Yuriy Butusov. Kokotyukha a écrit que \"pour les intérêts nationaux de l'Ukraine, des contacts comme celui-ci sont beaucoup plus sûrs que les initiatives de Yaremenko pour coordonner avec la Russie\", faisant référence au soutien du député aux initiatives de paix du gouvernement avec la Russie, que de nombreux Ukrainiens considèrent comme une capitulation.",
+        "rouge1": 0.19130434782608696,
+        "rouge2": 0.07079646017699115,
+        "rougeL": 0.1391304347826087
+      },
+      "TextRank": {
+        "resume": "Bohdan Yaremenko, marié et père de deux enfants, a été photographié par un journaliste du site Web de Bukvy en train de discuter des services sexuels et des prix. Le journaliste Viktor Trehubov a fait référence à une récente loi ukrainienne obligeant les fonctionnaires et les travailleurs du secteur public à utiliser l'ukrainien, plutôt que le russe, au travail.",
+        "rouge1": 0.2696629213483146,
+        "rouge2": 0.09195402298850575,
+        "rougeL": 0.20224719101123598
+      },
+      "BARThez": {
+        "resume": "Le député ukrainien Bohdan Yaremenko a présenté des excuses lundi après avoir été filmé en train de discuter avec une prostituée lors de sessions parlementaires en Ukraine.",
+        "rouge1": 0.4285714285714286,
+        "rouge2": 0.3333333333333333,
+        "rougeL": 0.4285714285714286
+      }
+    },
+    {
+      "document": 90,
+      "reference": "Après son nul face à Norwich, Arsenal espère retrouver le top 4 de la Premier League.",
+      "Lead": {
+        "resume": "Pierre-Emerick Aubameyang après son doublé Arsenal peut à \"100%\" faire partie du top quatre\" selon Freddie Ljungberg, dont le premier match en tant qu'entraîneur intérimaire s'est terminé par un match nul contre Norwich, en difficulté. Les Gunners, dirigés par le Suédois après le licenciement d'Unai Emery vendredi, n'ont pas gagné depuis huit matches.",
+        "rouge1": 0.24324324324324326,
+        "rouge2": 0.02777777777777778,
+        "rougeL": 0.13513513513513514
+      },
+      "TF-IDF": {
+        "resume": "Alors qu'Arsenal démarrait en force, des défaillances défensives assez courantes ont refait surface lorsque Teemu Pukki a mis fin à sa série de huit matches sans succès en envoyant un tir dévié sur Shkodran Mustafi. Ces dernières années, Arsenal s'est doté de défenseurs, mais aucun ne semble égaler Tony Adams, Sol Campbell ou Martin Keown, connus pour leur autorité et qui semblaient prendre plaisir à mettre en échec les offensives de leurs adversaires.",
+        "rouge1": 0.06593406593406594,
+        "rouge2": 0.0,
+        "rougeL": 0.06593406593406594
+      },
+      "TextRank": {
+        "resume": "Pierre-Emerick Aubameyang après son doublé Arsenal peut à \"100%\" faire partie du top quatre\" selon Freddie Ljungberg, dont le premier match en tant qu'entraîneur intérimaire s'est terminé par un match nul contre Norwich, en difficulté. Une défense mal organisée d'Arsenal a permis à Todd Cantwell de rétablir l'avance pour Norwich.",
+        "rouge1": 0.28169014084507044,
+        "rouge2": 0.028985507246376812,
+        "rougeL": 0.16901408450704225
+      },
+      "BARThez": {
+        "resume": "Les Gunners, dirigés par le Suédois après le licenciement d'Unai Emery, n'ont pas gagné depuis huit matches.",
+        "rouge1": 0.11428571428571428,
+        "rouge2": 0.0,
+        "rougeL": 0.11428571428571428
+      }
+    },
+    {
+      "document": 91,
+      "reference": "\"Nous avons été laissées en état de choc. Elle n'a rien fait de mal, ma sœur n'est pas une criminelle\", dit Rahma al-Adham, en parlant de sa jeune sœur, une influenceuse des médias sociaux en Egypte.",
+      "Lead": {
+        "resume": "Mawada al",
+        "rouge1": 0.048780487804878044,
+        "rouge2": 0.0,
+        "rougeL": 0.048780487804878044
+      },
+      "TF-IDF": {
+        "resume": "Adham était l'une des cinq stars des médias sociaux emprisonnées et condamnées à une amende Mawada, une étudiante universitaire de 22 ans, a été condamnée le mois dernier à deux ans de prison après avoir été reconnue coupable de violation des valeurs familiales égyptiennes. Lire aussi: Un adolescent arrêté pour avoir insulté le président zambien Ethiopie: 6 ans de prison pour un post Facebook Rahma explique que sa sœur était mannequin sur les médias sociaux pour plusieurs marques de mode connues.",
+        "rouge1": 0.23140495867768598,
+        "rouge2": 0.03361344537815126,
+        "rougeL": 0.13223140495867766
+      },
+      "TextRank": {
+        "resume": "Mawada Mawada",
+        "rouge1": 0.0,
+        "rouge2": 0.0,
+        "rougeL": 0.0
+      },
+      "BARThez": {
+        "resume": "Dans ce pays majoritairement musulman et conservateur, les militants des droits de l'homme dénoncent une nouvelle tentative des autorités de restreindre la liberté d'expression et comme un signe de ce qu'Amnesty a appelé \"de nouvelles tactiques répressives pour contrôler le cyberespace\".",
+        "rouge1": 0.14457831325301204,
+        "rouge2": 0.0,
+        "rougeL": 0.07228915662650602
+      }
+    },
+    {
+      "document": 92,
+      "reference": "La cheffe de la police d'Atlanta a démissionné après qu'un policier a mortellement blessé Rayshard Brooks, un suspect afro-américain au cours d'une tentative d'arrestation.",
+      "Lead": {
+        "resume": "Erika Shields La maire, Keisha Lance Bottoms a annoncé dans des déclarations télévisées la démission \"immédiate\" d'Erika Shields, qui dirigeait la police d'Atlanta depuis plus de 20 ans. Cette nouvelle affaire alimente la colère des manifestants aux Etats-Unis, tandis que la mobilisation contre le racisme s'est poursuivie dimanche à travers le monde.",
+        "rouge1": 0.18823529411764706,
+        "rouge2": 0.07228915662650602,
+        "rougeL": 0.11764705882352941
+      },
+      "TF-IDF": {
+        "resume": "Selon un rapport officiel, Rayshard Brooks, 27 ans, s'était endormi dans sa voiture sur l'allée du drive-in du restaurant Wendy's et des employés de l'établissement ont appelé la police parce que son véhicule bloquait les clients. Les images de surveillance vidéo montrent qu'\"au cours d'une lutte physique avec les agents, Brooks s'est emparé du Taser de l'un des agents et a pris la fuite\", ajoute le GBI.",
+        "rouge1": 0.26666666666666666,
+        "rouge2": 0.09708737864077668,
+        "rougeL": 0.15238095238095237
+      },
+      "TextRank": {
+        "resume": "\"Les agents ont poursuivi Brooks à pied\", mais l'homme \"s'est retourné et a pointé le Taser vers l'agent qui a utilisé son arme, touchant Brooks\". Il y avait d'autres options que de lui tirer dans le dos\", a-t-il déclaré aux journalistes.",
+        "rouge1": 0.13157894736842105,
+        "rouge2": 0.0,
+        "rougeL": 0.10526315789473682
+      },
+      "BARThez": {
+        "resume": "La démission de la cheffe de la police d'Atlanta a provoqué la colère des manifestants.",
+        "rouge1": 0.35555555555555557,
+        "rouge2": 0.32558139534883723,
+        "rougeL": 0.35555555555555557
+      }
+    },
+    {
+      "document": 93,
+      "reference": "L'opposition ivoirienne se rassemble pour faire barrage à la candidature pour un 3eme mandat de président Ouattara. Elle appelle à la désobéissance civile.",
+      "Lead": {
+        "resume": "La candidature d'Henri Konan Bédié a été acceptée par la Cour constitutionnelle Partis, plateformes politiques et organisations de la société civile avec à leur tête l'ex-président Henri Konan Bédié, se sont réunis dimanche à Abidjan. Ils exigent certaines conditions pour l'organisation des élections et appellent les militants a manifesté.",
+        "rouge1": 0.28571428571428575,
+        "rouge2": 0.026666666666666665,
+        "rougeL": 0.12987012987012989
+      },
+      "TF-IDF": {
+        "resume": "La candidature d'Henri Konan Bédié a été acceptée par la Cour constitutionnelle Partis, plateformes politiques et organisations de la société civile avec à leur tête l'ex-président Henri Konan Bédié, se sont réunis dimanche à Abidjan. Lors de manifestions contre la candidature d'Alassane Ouattara une quinzaine de personnes sont mortes au mois aout et la semaine dernière des heurts sporadiques ont opposés manifestants et force e l'ordre.",
+        "rouge1": 0.23157894736842108,
+        "rouge2": 0.02150537634408602,
+        "rougeL": 0.14736842105263157
+      },
+      "TextRank": {
+        "resume": "Ils exigent certaines conditions pour l'organisation des élections et appellent les militants a manifesté. L'opposition rejette les élections telles qu'elles sont organisées.",
+        "rouge1": 0.12244897959183673,
+        "rouge2": 0.0425531914893617,
+        "rougeL": 0.08163265306122448
+      },
+      "BARThez": {
+        "resume": "La candidature d'Henri Konan Bédié à un troisième mandat a été acceptée par la Cour constitutionnelle.",
+        "rouge1": 0.2926829268292683,
+        "rouge2": 0.05128205128205128,
+        "rougeL": 0.24390243902439027
+      }
+    },
+    {
+      "document": 94,
+      "reference": "La Tunisie est sûre d'avoir un représentant en demi-finale de la Ligue africaine des champions au terme du tirage au sort qui a eu lieu lundi au Caire.",
+      "Lead": {
+        "resume": "La Tunisie est sûre d'avoir un représentant en demi-finale L'Espérance de Tunis et l'Etoile du Sahel vont s'affronter lors des quarts de finale. Les huit derniers matchs de la compétition seront disputés avant la fin du mois de septembre pour permettre à la Confédération africaine de football (CAF) d'ajuster les dates pour la saison prochaine.",
+        "rouge1": 0.3516483516483517,
+        "rouge2": 0.24719101123595505,
+        "rougeL": 0.3076923076923077
+      },
+      "TF-IDF": {
+        "resume": "Les huit derniers matchs de la compétition seront disputés avant la fin du mois de septembre pour permettre à la Confédération africaine de football (CAF) d'ajuster les dates pour la saison prochaine. lire aussi : Football : les résultats de la Ligue africaine des champions A lire aussi : LDC : le WAC et Al Ahly en quarts de finale A lire aussi : LDC : cinq des quarts de finaliste connus Si le Wydad triomphe, il aura pour adversaire soit Al Ahly, soit le Horoya en demi-finale.",
+        "rouge1": 0.22807017543859648,
+        "rouge2": 0.125,
+        "rougeL": 0.15789473684210525
+      },
+      "TextRank": {
+        "resume": "La Tunisie est sûre d'avoir un représentant en demi-finale L'Espérance de Tunis et l'Etoile du Sahel vont s'affronter lors des quarts de finale. lire aussi : Football : les résultats de la Ligue africaine des champions A lire aussi : LDC : le WAC et Al Ahly en quarts de finale A lire aussi : LDC : cinq des quarts de finaliste connus Si le Wydad triomphe, il aura pour adversaire soit Al Ahly, soit le Horoya en demi-finale.",
+        "rouge1": 0.3486238532110092,
+        "rouge2": 0.28037383177570097,
+        "rougeL": 0.33027522935779813
+      },
+      "BARThez": {
+        "resume": "Les huit derniers matchs de la compétition seront disputés avant la fin du mois de septembre pour permettre à la Confédération africaine de football (CAF) d'ajuster les dates pour la saison prochaine.",
+        "rouge1": 0.1904761904761905,
+        "rouge2": 0.03278688524590164,
+        "rougeL": 0.126984126984127
+      }
+    },
+    {
+      "document": 95,
+      "reference": "Le leader de l'opposition kényane, Raila Odinga, declare qu'il envisage une action en justice contre le réseau social Facebook.",
+      "Lead": {
+        "resume": "Raila Odinga Il a accusé Facebook d'avoir coopéré avec des groupes comme Cambridge Analytica en faveur de son rival Uhuru Kenyatta.",
+        "rouge1": 0.2790697674418604,
+        "rouge2": 0.04878048780487805,
+        "rougeL": 0.18604651162790697
+      },
+      "TF-IDF": {
+        "resume": "LIRE AUSSI Kenya: elle accouche devant son bureau de vote Elections au Kenya: l'appel d'Obama Kenya : l'opposition rejette les résultats provisoires Le groupe est accusé d'avoir exploité les données de millions d'utilisateurs de Facebook en faveur du président Kenyatta en 2013 et en 2017.",
+        "rouge1": 0.1714285714285714,
+        "rouge2": 0.029411764705882353,
+        "rougeL": 0.14285714285714285
+      },
+      "TextRank": {
+        "resume": "Il a accusé Facebook d'avoir coopéré avec des groupes comme Cambridge Analytica en faveur de son rival Uhuru Kenyatta. Le groupe est accusé d'avoir exploité les données de millions d'utilisateurs de Facebook en faveur du président Kenyatta en 2013 et en 2017.",
+        "rouge1": 0.15151515151515152,
+        "rouge2": 0.0,
+        "rougeL": 0.12121212121212122
+      },
+      "BARThez": {
+        "resume": "Les patrons de Cambridge Analytica ont accusé Facebook d'avoir pris part à des campagnes électorales au Kenya, sans savoir qu'ils étaient filmés.",
+        "rouge1": 0.13333333333333333,
+        "rouge2": 0.0,
+        "rougeL": 0.08888888888888889
+      }
+    },
+    {
+      "document": 96,
+      "reference": "Ce groupe armé se bat pour instaurer un Etat islamique au Nigeria, pays le plus peuplé d’Afrique. Ses militants déclarent que leurs actions sont guidées par la charia, la loi islamique.",
+      "Lead": {
+        "resume": "Manifestation au Nigeria pour la libération de plus de 200 lycéennes enlevées par Boko Haram le 14 avril 2014 à Chibok, dans le Nord-est du pays Ils estiment que c'est \"haram\" (interdit) pour les musulmans de participer à des actions sociales et politiques \"à la mode occidentale\".",
+        "rouge1": 0.2716049382716049,
+        "rouge2": 0.02531645569620253,
+        "rougeL": 0.1481481481481481
+      },
+      "TF-IDF": {
+        "resume": "pour la libération de plus de 200 lycéennes enlevées par Boko Haram le 14 avril 2014 à Chibok, dans le Nord-est du pays Ils estiment que c'est \"haram\" (interdit) pour les musulmans de participer à des actions sociales et politiques \"à la mode occidentale\". En raison de l'escalade de la violence, le président nigérian, Goodluck Jonathan, déclare l'état d'urgence en mai 2013 dans trois Etats du Nord que les islamistes armés ne cessent d'écumer: Borno, Yobe et Adamawa.",
+        "rouge1": 0.17241379310344826,
+        "rouge2": 0.0,
+        "rougeL": 0.10344827586206898
+      },
+      "TextRank": {
+        "resume": "pour la libération de plus de 200 lycéennes enlevées par Boko Haram le 14 avril 2014 à Chibok, dans le Nord-est du pays Ils estiment que c'est \"haram\" (interdit) pour les musulmans de participer à des actions sociales et politiques \"à la mode occidentale\". Plus de 200 filles sont enlevées dans ces écoles par Boko Haram.",
+        "rouge1": 0.22222222222222224,
+        "rouge2": 0.0,
+        "rougeL": 0.13333333333333333
+      },
+      "BARThez": {
+        "resume": "L'état d'urgence est décrété dans trois Etats du Nord que les islamistes armés ne cessent d'écumer: Borno, Yobe et Adamawa.",
+        "rouge1": 0.07272727272727272,
+        "rouge2": 0.0,
+        "rougeL": 0.07272727272727272
+      }
+    },
+    {
+      "document": 97,
+      "reference": "Le président américain, Donald Trump s'entretiendra samedi par téléphone avec le président français François Hollande.",
+      "Lead": {
+        "resume": "Le président Trump a promis de déployer tous les efforts pour normaliser les relations avec la Russie Il aura également des entretiens téléphoniques avec la chancelière allemande, Angela Merkel, et le président Vladimir Poutine, a annoncé vendredi le porte-parole de la Maison Blanche. Le président russe avait qualifié Donald Trump d'\"homme brillant et plein de talent\".",
+        "rouge1": 0.1891891891891892,
+        "rouge2": 0.08333333333333333,
+        "rougeL": 0.16216216216216217
+      },
+      "TF-IDF": {
+        "resume": "Le président Trump a promis de déployer tous les efforts pour normaliser les relations avec la Russie Il aura également des entretiens téléphoniques avec la chancelière allemande, Angela Merkel, et le président Vladimir Poutine, a annoncé vendredi le porte-parole de la Maison Blanche. Donald Trump reçoit vendredi la Première ministre britannique, Theresa May, qui devient la première dirigeante étrangère à être reçue par le nouveau locataire de la Maison Blanche.",
+        "rouge1": 0.18390804597701152,
+        "rouge2": 0.07058823529411765,
+        "rougeL": 0.13793103448275862
+      },
+      "TextRank": {
+        "resume": "Le président Trump a promis de déployer tous les efforts pour normaliser les relations avec la Russie Il aura également des entretiens téléphoniques avec la chancelière allemande, Angela Merkel, et le président Vladimir Poutine, a annoncé vendredi le porte-parole de la Maison Blanche. Le président russe avait qualifié Donald Trump d'\"homme brillant et plein de talent\".",
+        "rouge1": 0.1891891891891892,
+        "rouge2": 0.08333333333333333,
+        "rougeL": 0.16216216216216217
+      },
+      "BARThez": {
+        "resume": "Donald Trump reçoit la Première ministre britannique Theresa May ce vendredi. Il aura des entretiens téléphoniques avec Angela Merkel et Vladimir Poutine.",
+        "rouge1": 0.15789473684210525,
+        "rouge2": 0.05555555555555555,
+        "rougeL": 0.15789473684210525
+      }
+    },
+    {
+      "document": 98,
+      "reference": "Le groupe de zouglou ivoirien Magic System a décidé de mener campagne contre la migration irrégulière.",
+      "Lead": {
+        "resume": "Le groupe de zouglou ivoirien Magic System La 11ème édition du Festival des Musiques Urbaines d'Anoumabo (FEMUA) a été l'occasion choisie par le groupe Magic System pour donner le ton quant à leur volonté d'œuvre pour endiguer le fléau de la migration clandestine.",
+        "rouge1": 0.3548387096774194,
+        "rouge2": 0.23333333333333334,
+        "rougeL": 0.3548387096774194
+      },
+      "TF-IDF": {
+        "resume": "lire aussi : 9000 Ivoiriens arrivés en Italie en 2017 Magic System a fait de son festival musical un espace de réflexion sur les grandes thématiques socio-économiques du moment \"Notre objectif n'est pas de décourager les jeunes qui veulent aller en Europe. Il faut trouver des solutions pour permettre à cette jeunesse de rester\" Depuis trois ans, les autorités ivoiriennes et leurs partenaires - dont l'Union européenne - ont établi un \"pont aérien\" avec Tripoli pour faciliter le retour des jeunes ivoiriens bloqués en Lybie.",
+        "rouge1": 0.11881188118811882,
+        "rouge2": 0.0404040404040404,
+        "rougeL": 0.07920792079207921
+      },
+      "TextRank": {
+        "resume": "A lire aussi : A lire aussi :",
+        "rouge1": 0.09090909090909091,
+        "rouge2": 0.0,
+        "rougeL": 0.09090909090909091
+      },
+      "BARThez": {
+        "resume": "A lire aussi : le Festival des Musiques Urbaines d'Anoumabo (FEMUA) a été l'occasion pour le groupe Magic System de sensibiliser quant à la réalité de la migration clandestine.",
+        "rouge1": 0.3913043478260869,
+        "rouge2": 0.13636363636363635,
+        "rougeL": 0.3043478260869565
+      }
+    },
+    {
+      "document": 99,
+      "reference": "La Fédération internationale de football (FIFA) a validé le principe d'une Coupe du monde disputée par 48 équipes contre 32 actuellement.",
+      "Lead": {
+        "resume": "La FIFA approuve le passage à 48 équipes en 2026 La nouvelle formule entrera en vigueur lors de l'édition 2026. Le continent africain devrait en bénéficier.",
+        "rouge1": 0.24489795918367346,
+        "rouge2": 0.0425531914893617,
+        "rougeL": 0.20408163265306123
+      },
+      "TF-IDF": {
+        "resume": "La FIFA approuve le passage à 48 équipes en 2026 La nouvelle formule entrera en vigueur lors de l'édition 2026. Les prochaines éditions Malgré les innombrables controverses liées notamment à des problèmes de racisme et de conditions et de travail, les prochaines éditions de la coupe du monde sont prévues en Russie (2018) et au Qatar (2022) En 2026, il y aura 16 groupes de 3, les 2 premiers se qualifiant pour les 16e de finale.",
+        "rouge1": 0.18181818181818182,
+        "rouge2": 0.06185567010309278,
+        "rougeL": 0.1212121212121212
+      },
+      "TextRank": {
+        "resume": "La FIFA approuve le passage à 48 équipes en 2026 La nouvelle formule entrera en vigueur lors de l'édition 2026. Le continent africain devrait en bénéficier.",
+        "rouge1": 0.24489795918367346,
+        "rouge2": 0.0425531914893617,
+        "rougeL": 0.20408163265306123
+      },
+      "BARThez": {
+        "resume": "L'Afrique aura au moins neuf représentants en phase finale de la Coupe du monde 2026.",
+        "rouge1": 0.2631578947368421,
+        "rouge2": 0.1111111111111111,
+        "rougeL": 0.2105263157894737
+      }
+    },
+    {
+      "document": 100,
+      "reference": "TikTok a riposté contre les allégations d'ingérence du gouvernement chinois sur le contenu de l'application de partage vidéo.",
+      "Lead": {
+        "resume": "TikTok a été lancé aux États-Unis l'année dernière et s'est avéré populaire auprès des célébrités et des jeunes. La plate-forme populaire, qui appartient à la société Bytedance, basée à Pékin",
+        "rouge1": 0.11111111111111112,
+        "rouge2": 0.038461538461538464,
+        "rougeL": 0.11111111111111112
+      },
+      "TF-IDF": {
+        "resume": "Le refoulement de TikTok intervient après que les sénateurs américains Tom Cotton et Chuck Schumer ont demandé aux responsables du renseignement d'évaluer les risques pour la sécurité nationale posés par la société et d'autres plateformes de contenu chinoises. Au cours de l'année passée, Washington a décidé de bloquer l'entreprise, le plus grand fabricant mondial d'équipements de télécommunications, pour des raisons de sécurité nationale.",
+        "rouge1": 0.22727272727272727,
+        "rouge2": 0.023255813953488372,
+        "rougeL": 0.1590909090909091
+      },
+      "TextRank": {
+        "resume": ", a déclaré qu'elle \" ne supprime pas de contenu \" sur la base des sensibilités chinoises. Le gouvernement chinois ne nous a jamais demandé de supprimer un contenu et nous ne le ferions pas si on nous le demandait \", a déclaré la société dans un communiqué.",
+        "rouge1": 0.24615384615384614,
+        "rouge2": 0.031746031746031744,
+        "rougeL": 0.12307692307692307
+      },
+      "BARThez": {
+        "resume": "Cette décision intervient dans le cadre d'un différend plus large sur les risques perçus pour la sécurité nationale que pose la technologie chinoise.",
+        "rouge1": 0.1818181818181818,
+        "rouge2": 0.0,
+        "rougeL": 0.0909090909090909
+      }
+    }
+  ]
+}

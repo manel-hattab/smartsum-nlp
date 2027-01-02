@@ -1,0 +1,156 @@
+{
+  "partie": "reglage",
+  "bonnes_reponses": "13/14",
+  "absences_detectees": "6/6",
+  "details": [
+    {
+      "question": "Quel est le nom scientifique de l'abeille ?",
+      "reponses": [
+        "Apis mellifera"
+      ],
+      "obtenu": "Apis mellifera",
+      "correct": true
+    },
+    {
+      "question": "Combien d'yeux possède l'abeille ?",
+      "reponses": [
+        "cinq"
+      ],
+      "obtenu": "cinq",
+      "correct": true
+    },
+    {
+      "question": "À quoi servent les antennes ?",
+      "reponses": [
+        "sentir les odeurs"
+      ],
+      "obtenu": "sentir les odeurs",
+      "correct": true
+    },
+    {
+      "question": "Combien d'abeilles compte une colonie en été ?",
+      "reponses": [
+        "50 000"
+      ],
+      "obtenu": "50 000",
+      "correct": true
+    },
+    {
+      "question": "Combien de côtés a une alvéole ?",
+      "reponses": [
+        "six"
+      ],
+      "obtenu": "six",
+      "correct": true
+    },
+    {
+      "question": "Que mangent les futures reines ?",
+      "reponses": [
+        "gelée royale"
+      ],
+      "obtenu": "gelée royale",
+      "correct": true
+    },
+    {
+      "question": "Comment s'appelle le départ de la vieille reine ?",
+      "reponses": [
+        "essaimage"
+      ],
+      "obtenu": "l'essaimage",
+      "correct": true
+    },
+    {
+      "question": "Combien de temps vit une ouvrière née en été ?",
+      "reponses": [
+        "six semaines"
+      ],
+      "obtenu": "six semaines",
+      "correct": true
+    },
+    {
+      "question": "Comment les butineuses communiquent-elles ?",
+      "reponses": [
+        "danse"
+      ],
+      "obtenu": "grâce à une danse",
+      "correct": true
+    },
+    {
+      "question": "Dans quoi la butineuse transporte-t-elle le nectar ?",
+      "reponses": [
+        "jabot",
+        "poche"
+      ],
+      "obtenu": "sa langue",
+      "correct": false
+    },
+    {
+      "question": "Qu'est-ce que la pollinisation ?",
+      "reponses": [
+        "transport du pollen"
+      ],
+      "obtenu": "le transport du pollen d'une fleur à une autre",
+      "correct": true
+    },
+    {
+      "question": "D'où vient le varroa ?",
+      "reponses": [
+        "Asie"
+      ],
+      "obtenu": "d'Asie",
+      "correct": true
+    },
+    {
+      "question": "Quel outil produit de la fumée ?",
+      "reponses": [
+        "enfumoir"
+      ],
+      "obtenu": "enfumoir",
+      "correct": true
+    },
+    {
+      "question": "Quel miel est clair et liquide ?",
+      "reponses": [
+        "acacia"
+      ],
+      "obtenu": "miel d'acacia",
+      "correct": true
+    },
+    {
+      "question": "Quelle est la capitale de l'Espagne ?",
+      "reponses": [],
+      "obtenu": null,
+      "correct": true
+    },
+    {
+      "question": "Qui a inventé le téléphone ?",
+      "reponses": [],
+      "obtenu": null,
+      "correct": true
+    },
+    {
+      "question": "Quel est le prix d'une ruche ?",
+      "reponses": [],
+      "obtenu": null,
+      "correct": true
+    },
+    {
+      "question": "Combien de dents possède le requin ?",
+      "reponses": [],
+      "obtenu": null,
+      "correct": true
+    },
+    {
+      "question": "Quel est le salaire d'un apiculteur ?",
+      "reponses": [],
+      "obtenu": null,
+      "correct": true
+    },
+    {
+      "question": "Quelle est la vitesse de vol d'une abeille ?",
+      "reponses": [],
+      "obtenu": null,
+      "correct": true
+    }
+  ]
+}
