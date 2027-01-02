@@ -513,6 +513,8 @@ Modèle français spécialisé pour la génération de résumés abstractifs.
                                 st.markdown('<div class="success-box">', unsafe_allow_html=True)
                                 st.markdown(f"**✓ Réponse** (Confiance: {result['confidence']:.1%})")
                                 st.markdown(f"**{result['answer']}**")
+                                if result.get("evidence"):
+                                    st.caption(f"Phrase source : {result['evidence']}")
                                 st.markdown('</div>', unsafe_allow_html=True)
                                 
                                 # Afficher les passages sources
@@ -537,8 +539,17 @@ Modèle français spécialisé pour la génération de résumés abstractifs.
                             else:
                                 # Pas de réponse
                                 st.markdown('<div class="warning-box">', unsafe_allow_html=True)
-                                st.markdown("**⚠️ Pas de réponse trouvée**")
-                                st.markdown(f"**Raison :** {result['reason']}")
+                                if result.get("answer_type") == "yes_no":
+                                    st.markdown("**ℹ️ Question fermée (oui/non)**")
+                                    st.markdown(
+                                        "Ce système extrait des passages du document : "
+                                        "il ne répond pas par oui ou non. "
+                                        "Phrase la plus pertinente :"
+                                    )  
+                                    st.markdown(f"> {result['evidence']}")
+                                else:
+                                    st.markdown("**⚠️ Pas de réponse trouvée**")
+                                    st.markdown(f"**Raison :** {result['reason']}")
                                 st.markdown('</div>', unsafe_allow_html=True)
                                 
                                 # Afficher quand même les passages récupérés s'il y en a

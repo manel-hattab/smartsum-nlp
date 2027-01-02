@@ -1,13 +1,9 @@
-
-import spacy
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 import numpy as np
 import networkx as nx
 
-
-# Chargement du modèle français spaCy
-nlp = spacy.load("fr_core_news_md")
+from src.preprocessing.sentence_splitter import split_sentences
 
 
 def lead3_summarize(text: str, num_sentences: int = 3) -> str:
@@ -26,13 +22,7 @@ def lead3_summarize(text: str, num_sentences: int = 3) -> str:
     if not text or not text.strip():
         return ""
 
-    doc = nlp(text)
-
-    sentences = [
-        sentence.text.strip()
-        for sentence in doc.sents
-        if sentence.text.strip()
-    ]
+    sentences = split_sentences(text)
 
     summary = " ".join(sentences[:num_sentences])
 
@@ -55,13 +45,7 @@ def tfidf_summarize(text: str, num_sentences: int = 3) -> str:
     if not text or not text.strip():
         return ""
 
-    doc = nlp(text)
-
-    sentences = [
-        sentence.text.strip()
-        for sentence in doc.sents
-        if sentence.text.strip()
-    ]
+    sentences = split_sentences(text)
 
     if len(sentences) == 0:
         return ""
@@ -111,14 +95,8 @@ def textrank_summarize(text: str, num_sentences: int = 3, similarity_threshold: 
 
     if not text or not text.strip():
         return ""
-
-    doc = nlp(text)
-
-    sentences = [
-        sentence.text.strip()
-        for sentence in doc.sents
-        if sentence.text.strip()
-    ]
+        
+    sentences = split_sentences(text)
 
     if len(sentences) == 0:
         return ""
